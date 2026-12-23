@@ -9,9 +9,7 @@ next:
   link: "/ch14/xa-hon"
 ---
 
-# 14.2 Guardrails
-
-<p class="chapter-subtitle-vi">Guardrails</p>
+# <span class="hh-en">14.2 Guardrails</span> <span class="hh-vi">14.2 Guardrails</span>
 
 <Parallel>
 <template #en>
@@ -60,7 +58,7 @@ Trong mục này, ta sẽ tích hợp guardrail tùy chỉnh vào node router c�
 </template>
 </Parallel>
 
-## 14.2.1 Implementing Guardrails to Reject Non-Travel-Related Questions
+## <span class="hh-en">14.2.1 Implementing Guardrails to Reject Non-Travel-Related Questions</span> <span class="hh-vi">14.2.1 Cài đặt guardrail để từ chối câu hỏi ngoài du lịch</span>
 
 <Parallel>
 <template #en>
@@ -85,7 +83,7 @@ Guardrail đầu tiên và rõ nhất cho trợ lý thông tin du lịch Anh là
 </template>
 </Parallel>
 
-### Defining the Guardrail Policy
+### <span class="hh-en">Defining the Guardrail Policy</span> <span class="hh-vi">Định nghĩa chính sách guardrail</span>
 
 <Parallel>
 <template #en>
@@ -163,7 +161,7 @@ llm_guardrail bọc LLM gốc bằng định dạng output có cấu trúc, cho 
 </template>
 </Parallel>
 
-### Updating the Router Graph
+### <span class="hh-en">Updating the Router Graph</span> <span class="hh-vi">Cập nhật đồ thị router</span>
 
 <Parallel>
 <template #en>
@@ -241,7 +239,7 @@ Như bạn thấy, node guardrail_refusal cố ý là một no-op — vai trò d
 </template>
 </Parallel>
 
-### Updating the Router Agent
+### <span class="hh-en">Updating the Router Agent</span> <span class="hh-vi">Cập nhật router agent</span>
 
 <Parallel>
 <template #en>
@@ -338,7 +336,7 @@ Trong logic sửa đổi này:
 </template>
 </Parallel>
 
-### Testing the Guardrail
+### <span class="hh-en">Testing the Guardrail</span> <span class="hh-vi">Kiểm thử guardrail</span>
 
 <Parallel>
 <template #en>
@@ -392,7 +390,7 @@ Tuy nhiên việc chưa xong. Hãy nhớ một agent của ta chỉ bao phủ Co
 </template>
 </Parallel>
 
-## 14.2.2 Implementing More Restrictive Guardrails at Agent Level
+## <span class="hh-en">14.2.2 Implementing More Restrictive Guardrails at Agent Level</span> <span class="hh-vi">14.2.2 Cài đặt guardrail chặt hơn ở cấp agent</span>
 
 <Parallel>
 <template #en>
@@ -431,7 +429,7 @@ Sao phải hai mức guardrail?
 </template>
 </Parallel>
 
-### Defining the Cornwall-Restricted Guardrail Policy
+### <span class="hh-en">Defining the Cornwall-Restricted Guardrail Policy</span> <span class="hh-vi">Định nghĩa chính sách guardrail giới hạn Cornwall</span>
 
 <Parallel>
 <template #en>
@@ -471,7 +469,7 @@ AGENT_REFUSAL_INSTRUCTION = (
 )
 ```
 
-### Creating the Agent-Level Guardrail Function
+### <span class="hh-en">Creating the Agent-Level Guardrail Function</span> <span class="hh-vi">Tạo hàm guardrail cấp agent</span>
 
 <Parallel>
 <template #en>
@@ -534,7 +532,7 @@ Hàm pre_model_guardrail() hoạt động như một bộ tiền lọc trước 
 </template>
 </Parallel>
 
-### Injecting the Guardrail into the Agents
+### <span class="hh-en">Injecting the Guardrail into the Agents</span> <span class="hh-vi">Tiêm guardrail vào các agent</span>
 
 <Parallel>
 <template #en>
@@ -590,7 +588,7 @@ accommodation_booking_agent = create_react_agent(  # A
 )
 ```
 
-### Testing the Cornwall Guardrail
+### <span class="hh-en">Testing the Cornwall Guardrail</span> <span class="hh-vi">Kiểm thử guardrail Cornwall</span>
 
 <Parallel>
 <template #en>
@@ -649,4 +647,3 @@ Toàn bộ workflow agentic của ta giờ được bảo vệ khỏi cả truy 
 
 </template>
 </Parallel>
-

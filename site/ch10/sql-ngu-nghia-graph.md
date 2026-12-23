@@ -9,9 +9,7 @@ next:
   link: "/ch10/dinh-tuyen-chain"
 ---
 
-# 10.4 Generating a Semantic SQL Query
-
-<p class="chapter-subtitle-vi">Sinh truy vấn SQL ngữ nghĩa</p>
+# <span class="hh-en">10.4 Generating a Semantic SQL Query</span> <span class="hh-vi">10.4 Sinh truy vấn SQL ngữ nghĩa</span>
 
 <Parallel>
 <template #en>
@@ -30,7 +28,7 @@ Nhưng nếu bạn muốn mở rộng tìm kiếm SQL để gồm các kết qu�
 </template>
 </Parallel>
 
-## 10.4.1 Standard SQL Query
+## <span class="hh-en">10.4.1 Standard SQL Query</span> <span class="hh-vi">10.4.1 Truy vấn SQL chuẩn</span>
 
 <Parallel>
 <template #en>
@@ -83,7 +81,7 @@ Truy vấn này sẽ trả các tên như Roberto, Robert, Rob, Robbie, Roby và
 </template>
 </Parallel>
 
-## 10.4.2 Semantic SQL Query
+## <span class="hh-en">10.4.2 Semantic SQL Query</span> <span class="hh-vi">10.4.2 Truy vấn SQL ngữ nghĩa</span>
 
 <Parallel>
 <template #en>
@@ -102,7 +100,7 @@ Trong mục này, tôi sẽ gọi cách này là tìm kiếm SQL ngữ nghĩa ha
 </template>
 </Parallel>
 
-## 10.4.3 Creating the Embeddings
+## <span class="hh-en">10.4.3 Creating the Embeddings</span> <span class="hh-vi">10.4.3 Tạo các embedding</span>
 
 <Parallel>
 <template #en>
@@ -190,7 +188,7 @@ Theo các bước này, bạn sẽ bật tìm kiếm ngữ nghĩa trên first_na
 </template>
 </Parallel>
 
-## 10.4.4 Performing a Semantic SQL Search
+## <span class="hh-en">10.4.4 Performing a Semantic SQL Search</span> <span class="hh-vi">10.4.4 Tìm kiếm SQL ngữ nghĩa</span>
 
 <Parallel>
 <template #en>
@@ -226,7 +224,7 @@ Truy vấn này trả các biến thể của "Roberto" gồm Roe, Bobby, Bob v�
 </template>
 </Parallel>
 
-## 10.4.5 Automating Semantic SQL Search
+## <span class="hh-en">10.4.5 Automating Semantic SQL Search</span> <span class="hh-vi">10.4.5 Tự động hóa tìm kiếm SQL ngữ nghĩa</span>
 
 <Parallel>
 <template #en>
@@ -241,7 +239,7 @@ Giờ bạn đã hiểu cách sinh embedding và tìm kiếm tương đồng tro
 </template>
 </Parallel>
 
-## 10.4.6 Benefits of Semantic SQL Search
+## <span class="hh-en">10.4.6 Benefits of Semantic SQL Search</span> <span class="hh-vi">10.4.6 Lợi ích của tìm kiếm SQL ngữ nghĩa</span>
 
 <Parallel>
 <template #en>
@@ -260,7 +258,7 @@ Sau này tôi sẽ chỉ bạn cách kết hợp lọc metadata và lọc ngữ 
 </template>
 </Parallel>
 
-## 10.5 Generating Queries for a Graph Database
+## <span class="hh-en">10.5 Generating Queries for a Graph Database</span> <span class="hh-vi">10.5 Sinh truy vấn cho cơ sở dữ liệu đồ thị</span>
 
 <Parallel>
 <template #en>

@@ -9,9 +9,7 @@ next:
   link: "/ch08/chien-luoc-chia-nho"
 ---
 
-# Chapter 8: Advanced Indexing
-
-<p class="chapter-subtitle-vi">Đánh chỉ mục nâng cao</p>
+# <span class="hh-en">Chapter 8: Advanced Indexing</span> <span class="hh-vi">Chương 8: Đánh chỉ mục nâng cao</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -57,7 +55,7 @@ Trong chương này, tôi sẽ chỉ bạn cách tránh các vấn đề đó v�
 </template>
 </Parallel>
 
-## 8.1 Improving RAG Accuracy
+## <span class="hh-en">8.1 Improving RAG Accuracy</span> <span class="hh-vi">8.1 Cải thiện độ chính xác RAG</span>
 
 <Parallel>
 <template #en>
@@ -72,7 +70,7 @@ To improve RAG (Retrieval-Augmented Generation) accuracy, analyze each step in b
 </template>
 </Parallel>
 
-### 8.1.1 Content Ingestion Stage
+### <span class="hh-en">8.1.1 Content Ingestion Stage</span> <span class="hh-vi">8.1.1 Giai đoạn nạp nội dung</span>
 
 <Parallel>
 <template #en>
@@ -105,7 +103,7 @@ Ngay cả khi câu hỏi rõ ràng, truy hồi vẫn có thể thất bại vớ
 </template>
 </Parallel>
 
-### 8.1.2 Question Answering Stage
+### <span class="hh-en">8.1.2 Question Answering Stage</span> <span class="hh-vi">8.1.2 Giai đoạn hỏi đáp</span>
 
 <Parallel>
 <template #en>
@@ -182,7 +180,7 @@ Chương này cùng hai chương tiếp sẽ lặn vào từng vấn đề và g
 </template>
 </Parallel>
 
-## 8.2 Advanced Document Indexing
+## <span class="hh-en">8.2 Advanced Document Indexing</span> <span class="hh-vi">8.2 Đánh chỉ mục tài liệu nâng cao</span>
 
 <Parallel>
 <template #en>

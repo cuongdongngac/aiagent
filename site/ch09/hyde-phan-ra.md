@@ -9,9 +9,7 @@ next:
   link: "/ch10/truy-van-csdl"
 ---
 
-# 9.4 Hypothetical Document Embeddings (HyDE)
-
-<p class="chapter-subtitle-vi">Nhúng tài liệu giả định (HyDE)</p>
+# <span class="hh-en">9.4 Hypothetical Document Embeddings (HyDE)</span> <span class="hh-vi">9.4 Nhúng tài liệu giả định (HyDE)</span>
 
 <Parallel>
 <template #en>
@@ -52,7 +50,7 @@ Ta hãy chuyển sang triển khai workflow này.
 </template>
 </Parallel>
 
-## 9.4.1 Generating a Hypothetical Document for the User Question
+## <span class="hh-en">9.4.1 Generating a Hypothetical Document for the User Question</span> <span class="hh-vi">9.4.1 Sinh tài liệu giả định cho câu hỏi người dùng</span>
 
 <Parallel>
 <template #en>
@@ -149,7 +147,7 @@ Tài liệu giả định sinh ra này sau đó có thể dùng trong chain RAG 
 </template>
 </Parallel>
 
-## 9.4.2 Integrating the HyDE Chain into the RAG Chain
+## <span class="hh-en">9.4.2 Integrating the HyDE Chain into the RAG Chain</span> <span class="hh-vi">9.4.2 Tích hợp chain HyDE vào chain RAG</span>
 
 <Parallel>
 <template #en>
@@ -243,7 +241,7 @@ Vậy là xong tích hợp HyDE vào chain RAG, giúp tăng cường quy trình 
 </template>
 </Parallel>
 
-## 9.5 Single-Step and Multi-Step Decomposition
+## <span class="hh-en">9.5 Single-Step and Multi-Step Decomposition</span> <span class="hh-vi">9.5 Phân rã một bước và nhiều bước</span>
 
 <Parallel>
 <template #en>
@@ -367,7 +365,7 @@ Vậy là xong khám phá các kỹ thuật biến đổi câu hỏi để tăng
 </template>
 </Parallel>
 
-## 9.6 Summary
+## <span class="hh-en">9.6 Summary</span> <span class="hh-vi">9.6 Tổng kết</span>
 
 <Parallel compact>
 <template #en>

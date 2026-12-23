@@ -9,9 +9,7 @@ next:
   link: "/ch08/nhung-tom-tat"
 ---
 
-# 8.4 Embedding Strategy
-
-<p class="chapter-subtitle-vi">Chiến lược nhúng</p>
+# <span class="hh-en">8.4 Embedding Strategy</span> <span class="hh-vi">8.4 Chiến lược nhúng</span>
 
 <Parallel>
 <template #en>
@@ -30,7 +28,7 @@ Chìa khóa của các chiến lược này là cấu trúc chunk hai lớp. L�
 </template>
 </Parallel>
 
-## 8.4.1 Embedding Child Chunks with ParentDocumentRetriever
+## <span class="hh-en">8.4.1 Embedding Child Chunks with ParentDocumentRetriever</span> <span class="hh-vi">8.4.1 Nhúng chunk con bằng ParentDocumentRetriever</span>
 
 <Parallel>
 <template #en>
@@ -80,7 +78,7 @@ from langchain_community.document_loaders import AsyncHtmlLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 ```
 
-### Setting Up the ParentDocumentRetriever
+### <span class="hh-en">Setting Up the ParentDocumentRetriever</span> <span class="hh-vi">Thiết lập ParentDocumentRetriever</span>
 
 <Parallel>
 <template #en>
@@ -120,7 +118,7 @@ parent_doc_retriever = ParentDocumentRetriever(  # F
 )
 ```
 
-### Ingesting Content into Document and Vector Stores
+### <span class="hh-en">Ingesting Content into Document and Vector Stores</span> <span class="hh-vi">Nạp nội dung vào document store và vector store</span>
 
 <Parallel>
 <template #en>
@@ -145,7 +143,7 @@ for destination_url in uk_destination_urls:
     parent_doc_retriever.add_documents(text_docs, ids=None)  # D
 ```
 
-### Verifying the In-Memory Document Store
+### <span class="hh-en">Verifying the In-Memory Document Store</span> <span class="hh-vi">Kiểm tra document store trong bộ nhớ</span>
 
 <Parallel>
 <template #en>
@@ -164,7 +162,7 @@ Bạn có thể kiểm tra xem các chunk thô đã được lưu đúng chưa:
 list(doc_store.yield_keys())
 ```
 
-### Performing a Search on Granular Information
+### <span class="hh-en">Performing a Search on Granular Information</span> <span class="hh-vi">Tìm kiếm trên thông tin mịn</span>
 
 <Parallel>
 <template #en>
@@ -201,7 +199,7 @@ Document(metadata={'source': 'https://en.wikivoyage.org/wiki/South_Cornwall', ..
          page_content='[...]')
 ```
 
-### Comparing with Direct Semantic Search on Child Chunks
+### <span class="hh-en">Comparing with Direct Semantic Search on Child Chunks</span> <span class="hh-vi">Đối chiếu với tìm kiếm ngữ nghĩa trực tiếp trên chunk con</span>
 
 <Parallel>
 <template #en>
@@ -255,7 +253,7 @@ Tiếp theo, tôi sẽ giới thiệu một kỹ thuật nữa tận dụng chi�
 </template>
 </Parallel>
 
-## 8.4.2 Embedding Child Chunks with MultiVectorRetriever
+## <span class="hh-en">8.4.2 Embedding Child Chunks with MultiVectorRetriever</span> <span class="hh-vi">8.4.2 Nhúng chunk con bằng MultiVectorRetriever</span>
 
 <Parallel>
 <template #en>
@@ -280,7 +278,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 import uuid
 ```
 
-### Setting Up the MultiVectorRetriever
+### <span class="hh-en">Setting Up the MultiVectorRetriever</span> <span class="hh-vi">Thiết lập MultiVectorRetriever</span>
 
 <Parallel>
 <template #en>
@@ -319,7 +317,7 @@ multi_vector_retriever = MultiVectorRetriever(  # F
 )
 ```
 
-### Ingesting Content into Document and Vector Stores
+### <span class="hh-en">Ingesting Content into Document and Vector Stores</span> <span class="hh-vi">Nạp nội dung vào document store và vector store</span>
 
 <Parallel>
 <template #en>
@@ -365,7 +363,7 @@ for destination_url in uk_destination_urls:
     multi_vector_retriever.docstore.mset(list(zip(coarse_chunks_ids, coarse_chunks)))  # I
 ```
 
-### Performing a search on granular information
+### <span class="hh-en">Performing a search on granular information</span> <span class="hh-vi">Tìm kiếm trên thông tin mịn</span>
 
 <Parallel>
 <template #en>
@@ -402,7 +400,7 @@ Document(metadata={'source': 'https://en.wikivoyage.org/wiki/South_Cornwall', ..
          page_content="Trains from London take about 3 hr 20 min to Plymouth.\n\n### [...]")
 ```
 
-### Comparing with Direct Semantic Search on Child Chunks
+### <span class="hh-en">Comparing with Direct Semantic Search on Child Chunks</span> <span class="hh-vi">Đối chiếu với tìm kiếm ngữ nghĩa trực tiếp trên chunk con</span>
 
 <Parallel>
 <template #en>

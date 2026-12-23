@@ -9,9 +9,7 @@ next:
   link: "/ch10/sql-ngu-nghia-graph"
 ---
 
-# 10.3 Generating a Structured SQL Query
-
-<p class="chapter-subtitle-vi">Sinh truy vấn SQL có cấu trúc</p>
+# <span class="hh-en">10.3 Generating a Structured SQL Query</span> <span class="hh-vi">10.3 Sinh truy vấn SQL có cấu trúc</span>
 
 <Parallel>
 <template #en>
@@ -62,7 +60,7 @@ Dùng lệnh CREATE TABLE cùng dữ liệu mẫu giúp LLM hiểu rõ hơn cấ
 </template>
 </Parallel>
 
-## 10.3.1 Installing SQLite
+## <span class="hh-en">10.3.1 Installing SQLite</span> <span class="hh-vi">10.3.1 Cài đặt SQLite</span>
 
 <Parallel>
 <template #en>
@@ -77,7 +75,7 @@ SQLite không cần cài đặt đầy đủ. Hãy giải nén gói, đặt vào
 </template>
 </Parallel>
 
-## 10.3.2 Setting Up and Connecting to the Database
+## <span class="hh-en">10.3.2 Setting Up and Connecting to the Database</span> <span class="hh-vi">10.3.2 Thiết lập và kết nối cơ sở dữ liệu</span>
 
 <Parallel>
 <template #en>
@@ -307,7 +305,7 @@ Giờ bạn đã dựng xong để truy vấn CSDL UkBooking bằng code qua Lan
 </template>
 </Parallel>
 
-## 10.3.3 Generating SQL Queries from Natural Language
+## <span class="hh-en">10.3.3 Generating SQL Queries from Natural Language</span> <span class="hh-vi">10.3.3 Sinh truy vấn SQL từ ngôn ngữ tự nhiên</span>
 
 <Parallel>
 <template #en>
@@ -450,7 +448,7 @@ Cách này bảo đảm câu lệnh SQL định dạng đúng và sẵn sàng ch
 </template>
 </Parallel>
 
-## 10.3.4 Executing the SQL Query
+## <span class="hh-en">10.3.4 Executing the SQL Query</span> <span class="hh-vi">10.3.4 Thực thi truy vấn SQL</span>
 
 <Parallel>
 <template #en>
@@ -528,4 +526,3 @@ Lớp SQLDatabaseChain của LangChain là cách gọn để sinh truy vấn SQL
 
 </template>
 </Parallel>
-

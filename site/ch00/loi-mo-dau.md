@@ -6,9 +6,7 @@ next:
   link: "/ch01/gioi-thieu-langchain"
 ---
 
-# Welcome
-
-<p class="chapter-subtitle-vi">Lời chào độc giả</p>
+# <span class="hh-en">Welcome</span> <span class="hh-vi">Lời chào độc giả</span>
 
 <Parallel>
 <template #en>
@@ -91,7 +89,7 @@ Thân mến,
 </template>
 </Parallel>
 
-## In this book
+## <span class="hh-en">In this book</span> <span class="hh-vi">Trong cuốn sách này</span>
 
 <Parallel>
 <template #en>

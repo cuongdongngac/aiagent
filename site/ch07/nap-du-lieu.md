@@ -9,11 +9,9 @@ next:
   link: "/ch07/bo-nho-hoi-thoai"
 ---
 
-# Vector Store Content Ingestion
+# <span class="hh-en">Vector Store Content Ingestion</span> <span class="hh-vi">Nạp nội dung vào vector store</span>
 
-<p class="chapter-subtitle-vi">Nạp nội dung vào vector store</p>
-
-## 7.2 Vector Store Content Ingestion
+## <span class="hh-en">7.2 Vector Store Content Ingestion</span> <span class="hh-vi">7.2 Nạp nội dung vào kho vector</span>
 
 <Parallel>
 <template #en>
@@ -98,7 +96,7 @@ OPENAI_API_KEY = getpass.getpass('Enter your OPENAI_API_KEY')
 </template>
 </Parallel>
 
-### 7.2.1 Splitting and Storing the Documents
+### <span class="hh-en">7.2.1 Splitting and Storing the Documents</span> <span class="hh-vi">7.2.1 Chia nhỏ và lưu tài liệu</span>
 
 <Parallel>
 <template #en>
@@ -329,7 +327,7 @@ Ingested chunks created by [… SHORTENED]
 </template>
 </Parallel>
 
-### 7.2.2 Ingesting Multiple Documents from a Folder
+### <span class="hh-en">7.2.2 Ingesting Multiple Documents from a Folder</span> <span class="hh-vi">7.2.2 Nạp nhiều tài liệu từ một thư mục</span>
 
 <Parallel>
 <template #en>
@@ -495,7 +493,7 @@ Dù code trên có trong repository GitHub, việc thực thi nó phụ thuộc 
 
 </CalloutBox>
 
-## 7.3 Q&A Across Stored Documents
+## <span class="hh-en">7.3 Q&A Across Stored Documents</span> <span class="hh-vi">7.3 Hỏi đáp trên các tài liệu đã lưu</span>
 
 <Parallel>
 <template #en>
@@ -510,7 +508,7 @@ Now that you have stored all the content about Paestum, let's query the vector s
 </template>
 </Parallel>
 
-### 7.3.1 Querying the vector store directly
+### <span class="hh-en">7.3.1 Querying the vector store directly</span> <span class="hh-vi">7.3.1 Truy vấn trực tiếp kho vector</span>
 
 <Parallel>
 <template #en>
@@ -553,7 +551,7 @@ Dù giờ bạn đã biết vector store trả tài liệu nào cho truy vấn, 
 </template>
 </Parallel>
 
-### 7.3.2 Asking a Question through a LangChain Chain
+### <span class="hh-en">7.3.2 Asking a Question through a LangChain Chain</span> <span class="hh-vi">7.3.2 Đặt câu hỏi qua một chain LangChain</span>
 
 <Parallel>
 <template #en>
@@ -626,7 +624,7 @@ rag_prompt = hub.pull("rlm/rag-prompt")
 </template>
 </Parallel>
 
-### 7.3.3 Completing the RAG Chain Setup
+### <span class="hh-en">7.3.3 Completing the RAG Chain Setup</span> <span class="hh-vi">7.3.3 Hoàn tất thiết lập chain RAG</span>
 
 <Parallel>
 <template #en>

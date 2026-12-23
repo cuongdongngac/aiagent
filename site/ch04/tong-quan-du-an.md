@@ -9,9 +9,7 @@ next:
   link: "/ch04/chuc-nang-loi"
 ---
 
-# Chapter 4: Building a Research Summarization Engine
-
-<p class="chapter-subtitle-vi">Xây dựng engine tóm tắt nghiên cứu</p>
+# <span class="hh-en">Chapter 4: Building a Research Summarization Engine</span> <span class="hh-vi">Chương 4: Xây dựng engine tóm tắt nghiên cứu</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -51,7 +49,7 @@ Xây trên các kỹ thuật tóm tắt nội dung ở chương 3, chương này
 </template>
 </Parallel>
 
-## 4.1 Overview of a research summarization engine
+## <span class="hh-en">4.1 Overview of a research summarization engine</span> <span class="hh-vi">4.1 Tổng quan engine tóm tắt nghiên cứu</span>
 
 <Parallel>
 <template #en>
@@ -93,7 +91,7 @@ Ta sẽ xây engine này bằng LangChain. Trước hết, ta cài đặt tìm k
   <figcaption><strong>Fig. 4.2</strong> Automated research summarization engine: Ask a question, and the engine performs a web search, returns URLs, scrapes and summarizes web pages, and compiles a research report for you.<br><strong>Hình 4.2</strong> Engine tóm tắt nghiên cứu tự động: Bạn đặt câu hỏi, engine tìm kiếm web, trả về URL, cào và tóm tắt các trang web rồi biên soạn báo cáo nghiên cứu cho bạn.</figcaption>
 </figure>
 
-## 4.2 Setting up the project
+## <span class="hh-en">4.2 Setting up the project</span> <span class="hh-vi">4.2 Thiết lập dự án</span>
 
 <Parallel>
 <template #en>

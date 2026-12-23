@@ -9,11 +9,9 @@ next:
   link: "/ch17/chon-mo-hinh"
 ---
 
-# Appendix C. Choosing an LLM
+# <span class="hh-en">Appendix C. Choosing an LLM</span> <span class="hh-vi">Phụ lục C. Chọn một LLM</span>
 
-<p class="chapter-subtitle-vi">Phụ lục C. Chọn một LLM</p>
-
-## C.1 Popular Large Language Models
+## <span class="hh-en">C.1 Popular Large Language Models</span> <span class="hh-vi">C.1 Các mô hình ngôn ngữ lớn phổ biến</span>
 
 <Parallel>
 <template #en>
@@ -28,7 +26,7 @@ Phụ lục này phác các tính năng chính của các mô hình ngôn ngữ 
 </template>
 </Parallel>
 
-### C.1.1 OpenAI GPT-4o and GPT-4.1 series
+### <span class="hh-en">C.1.1 OpenAI GPT-4o and GPT-4.1 series</span> <span class="hh-vi">C.1.1 Dòng OpenAI GPT-4o và GPT-4.1</span>
 
 <Parallel>
 <template #en>
@@ -55,7 +53,7 @@ LangChain tích hợp liền mạch với các mô hình OpenAI qua gói langcha
 </template>
 </Parallel>
 
-### C.1.2 OpenAI o1 and o3 series
+### <span class="hh-en">C.1.2 OpenAI o1 and o3 series</span> <span class="hh-vi">C.1.2 Dòng OpenAI o1 và o3</span>
 
 <Parallel>
 <template #en>
@@ -82,7 +80,7 @@ o3 được định vị là LLM đầu tiên tiệm cận năng lực cấp AGI
 </template>
 </Parallel>
 
-### C.1.3 Gemini
+### <span class="hh-en">C.1.3 Gemini</span> <span class="hh-vi">C.1.3 Gemini</span>
 
 <Parallel>
 <template #en>
@@ -113,7 +111,7 @@ LangChain cho truy cập liền mạch các mô hình Gemini qua gói langchain-
 </template>
 </Parallel>
 
-### C.1.4 Gemma
+### <span class="hh-en">C.1.4 Gemma</span> <span class="hh-vi">C.1.4 Gemma</span>
 
 <Parallel>
 <template #en>
@@ -128,7 +126,7 @@ Tháng 2/2024, Google tung Gemma, một bản mã nguồn mở tương ứng v�
 </template>
 </Parallel>
 
-### C.1.5 Claude
+### <span class="hh-en">C.1.5 Claude</span> <span class="hh-vi">C.1.5 Claude</span>
 
 <Parallel>
 <template #en>
@@ -151,7 +149,7 @@ Các mô hình Anthropic gồm họ Claude truy cập được bằng cách cài
 </template>
 </Parallel>
 
-### C.1.6 Cohere
+### <span class="hh-en">C.1.6 Cohere</span> <span class="hh-vi">C.1.6 Cohere</span>
 
 <Parallel>
 <template #en>
@@ -170,7 +168,7 @@ Cohere từng đạt độ chính xác cao nhất trong các mô hình ngôn ng�
 </template>
 </Parallel>
 
-### C.1.7 Llama
+### <span class="hh-en">C.1.7 Llama</span> <span class="hh-vi">C.1.7 Llama</span>
 
 <Parallel>
 <template #en>
@@ -185,7 +183,7 @@ Dòng mô hình ngôn ngữ lớn Llama của Meta đã đóng vai trò lớn th
 </template>
 </Parallel>
 
-### C.1.8 Falcon
+### <span class="hh-en">C.1.8 Falcon</span> <span class="hh-vi">C.1.8 Falcon</span>
 
 <Parallel>
 <template #en>
@@ -204,7 +202,7 @@ Falcon 3 ra mắt tháng 12/2024 cho hiệu năng mạnh so với các mô hình
 </template>
 </Parallel>
 
-### C.1.9 Mistral
+### <span class="hh-en">C.1.9 Mistral</span> <span class="hh-vi">C.1.9 Mistral</span>
 
 <Parallel>
 <template #en>
@@ -219,7 +217,7 @@ Thành lập năm 2023, Mistral AI đã nhanh chóng thành một tên tuổi h�
 </template>
 </Parallel>
 
-### C.1.10 Qwen
+### <span class="hh-en">C.1.10 Qwen</span> <span class="hh-vi">C.1.10 Qwen</span>
 
 <Parallel>
 <template #en>
@@ -234,7 +232,7 @@ Qwen mở mã trên GitHub tháng 8/2023, là một họ LLM do Alibaba Cloud ph
 </template>
 </Parallel>
 
-### C.1.11 Grok
+### <span class="hh-en">C.1.11 Grok</span> <span class="hh-vi">C.1.11 Grok</span>
 
 <Parallel>
 <template #en>
@@ -249,7 +247,7 @@ Grok do xAI phát triển đã tiến nhanh từ khi ra mắt cuối 2023. Ban �
 </template>
 </Parallel>
 
-### C.1.12 Phi
+### <span class="hh-en">C.1.12 Phi</span> <span class="hh-vi">C.1.12 Phi</span>
 
 <Parallel>
 <template #en>
@@ -268,7 +266,7 @@ Phi-3.5-MoE — thành viên mới nhất họ Phi — là một mô hình mở 
 </template>
 </Parallel>
 
-### C.1.13 DeepSeek
+### <span class="hh-en">C.1.13 DeepSeek</span> <span class="hh-vi">C.1.13 DeepSeek</span>
 
 <Parallel>
 <template #en>

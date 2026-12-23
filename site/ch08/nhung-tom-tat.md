@@ -9,9 +9,7 @@ next:
   link: "/ch08/mo-rong-da-dang"
 ---
 
-# 8.4.3 Embedding Document Summaries
-
-<p class="chapter-subtitle-vi">Nhúng bản tóm tắt tài liệu</p>
+# <span class="hh-en">8.4.3 Embedding Document Summaries</span> <span class="hh-vi">8.4.3 Nhúng bản tóm tắt tài liệu</span>
 
 <Parallel>
 <template #en>
@@ -62,7 +60,7 @@ from langchain_core.prompts import ChatPromptTemplate
 import uuid
 ```
 
-### Setting Up the MultiVectorRetriever
+### <span class="hh-en">Setting Up the MultiVectorRetriever</span> <span class="hh-vi">Thiết lập MultiVectorRetriever</span>
 
 <Parallel>
 <template #en>
@@ -100,7 +98,7 @@ multi_vector_retriever = MultiVectorRetriever(  # E
 )
 ```
 
-### Setting Up the Summarization Chain
+### <span class="hh-en">Setting Up the Summarization Chain</span> <span class="hh-vi">Thiết lập chain tóm tắt</span>
 
 <Parallel>
 <template #en>
@@ -125,7 +123,7 @@ summarization_chain = (
     | StrOutputParser())  # D
 ```
 
-### Ingesting Coarse Chunks and Summaries into Stores
+### <span class="hh-en">Ingesting Coarse Chunks and Summaries into Stores</span> <span class="hh-vi">Nạp chunk thô và bản tóm tắt vào các store</span>
 
 <Parallel>
 <template #en>
@@ -181,7 +179,7 @@ Khi chạy code trong liệt kê 8.6, bạn có thể thấy xử lý chậm hơ
 </template>
 </Parallel>
 
-### Performing a Search Using the MultiVectorRetriever
+### <span class="hh-en">Performing a Search Using the MultiVectorRetriever</span> <span class="hh-vi">Tìm kiếm bằng MultiVectorRetriever</span>
 
 <Parallel>
 <template #en>
@@ -213,7 +211,7 @@ Nếu bạn in kết quả đầu tiên (`retrieved_docs_only[0]`), bạn sẽ t
 </template>
 </Parallel>
 
-### Comparing with Direct Semantic Search on Summaries
+### <span class="hh-en">Comparing with Direct Semantic Search on Summaries</span> <span class="hh-vi">Đối chiếu với tìm kiếm ngữ nghĩa trực tiếp trên bản tóm tắt</span>
 
 <Parallel>
 <template #en>
@@ -268,7 +266,7 @@ Ta hãy khám phá thêm một kỹ thuật nhúng đa vector nâng cao nữa tr
 </template>
 </Parallel>
 
-## 8.4.4 Embedding Hypothetical Questions
+## <span class="hh-en">8.4.4 Embedding Hypothetical Questions</span> <span class="hh-vi">8.4.4 Nhúng câu hỏi giả định</span>
 
 <Parallel>
 <template #en>
@@ -321,7 +319,7 @@ from typing import List
 from pydantic import BaseModel, Field
 ```
 
-### Setting Up the MultiVectorRetriever
+### <span class="hh-en">Setting Up the MultiVectorRetriever</span> <span class="hh-vi">Thiết lập MultiVectorRetriever</span>
 
 <Parallel>
 <template #en>
@@ -359,7 +357,7 @@ multi_vector_retriever = MultiVectorRetriever(  # E
 )
 ```
 
-### Setting Up the Hypothetical Question Generation Chain
+### <span class="hh-en">Setting Up the Hypothetical Question Generation Chain</span> <span class="hh-vi">Thiết lập chain sinh câu hỏi giả định</span>
 
 <Parallel>
 <template #en>
@@ -415,7 +413,7 @@ hypothetical_questions_chain = (
 )
 ```
 
-### Ingesting Coarse Chunks and Related Hypothetical Questions
+### <span class="hh-en">Ingesting Coarse Chunks and Related Hypothetical Questions</span> <span class="hh-vi">Nạp chunk thô và câu hỏi giả định liên quan</span>
 
 <Parallel>
 <template #en>
@@ -459,7 +457,7 @@ for destination_url in uk_destination_urls:
     multi_vector_retriever.docstore.mset(list(zip(coarse_chunks_ids, coarse_chunks)))
 ```
 
-### Performing a Search Using the MultiVectorRetriever
+### <span class="hh-en">Performing a Search Using the MultiVectorRetriever</span> <span class="hh-vi">Tìm kiếm bằng MultiVectorRetriever</span>
 
 <Parallel>
 <template #en>
@@ -496,7 +494,7 @@ Tài liệu đầu tiên lấy được (`retrieved_docs[0]`) là câu trả l�
           page_content='[...]')]
 ```
 
-### Comparing with Direct Search on Hypothetical Questions
+### <span class="hh-en">Comparing with Direct Search on Hypothetical Questions</span> <span class="hh-vi">Đối chiếu với tìm kiếm trực tiếp trên câu hỏi giả định</span>
 
 <Parallel>
 <template #en>

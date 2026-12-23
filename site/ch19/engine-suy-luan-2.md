@@ -6,9 +6,7 @@ prev:
   link: "/ch19/engine-suy-luan-1"
 ---
 
-# E.4.4 llamafile
-
-<p class="chapter-subtitle-vi">E.4.4 llamafile</p>
+# <span class="hh-en">E.4.4 llamafile</span> <span class="hh-vi">E.4.4 llamafile</span>
 
 <Parallel>
 <template #en>
@@ -27,7 +25,7 @@ Trang GitHub llamafile có nhiều LLM dựng sẵn, gồm các bản LLaMA, Gem
 </template>
 </Parallel>
 
-### Server mode
+### <span class="hh-en">Server mode</span> <span class="hh-vi">Chế độ server</span>
 
 <Parallel>
 <template #en>
@@ -123,7 +121,7 @@ Ví dụ bạn có thể nhập cùng prompt đã nhập vào Ollama trước:
 >>> How many Greek temples are in Paestum?
 ```
 
-### OpenAI API compatible endpoints
+### <span class="hh-en">OpenAI API compatible endpoints</span> <span class="hh-vi">Endpoint tương thích OpenAI API</span>
 
 <Parallel>
 <template #en>
@@ -146,7 +144,7 @@ Muốn tìm hiểu thêm về llamafile — một project của Justine Tunney h
 </template>
 </Parallel>
 
-## E.4.5 LM Studio
+## <span class="hh-en">E.4.5 LM Studio</span> <span class="hh-vi">E.4.5 LM Studio</span>
 
 <Parallel>
 <template #en>
@@ -183,7 +181,7 @@ Khi đã tải, bạn có thể tương tác thẳng với mô hình qua màn h�
 </template>
 </Parallel>
 
-### Chat screen
+### <span class="hh-en">Chat screen</span> <span class="hh-vi">Màn hình chat</span>
 
 <Parallel>
 <template #en>
@@ -234,7 +232,7 @@ Khi bạn đã khám phá UI, đã tới lúc xem chế độ server API.
 </template>
 </Parallel>
 
-### Server mode
+### <span class="hh-en">Server mode</span> <span class="hh-vi">Chế độ server</span>
 
 <Parallel>
 <template #en>
@@ -336,7 +334,7 @@ Giờ bạn sẽ tương tác được với các endpoint REST API tương thí
 </template>
 </Parallel>
 
-## E.4.6 LocalAI
+## <span class="hh-en">E.4.6 LocalAI</span> <span class="hh-vi">E.4.6 LocalAI</span>
 
 <Parallel>
 <template #en>
@@ -360,7 +358,7 @@ Viết bằng Go, LocalAI đóng vai trò một engine suy luận bậc cao chuy
   <figcaption><strong>Fig. E.1</strong> LocalAI Architecture: LocalAI routes OpenAI-like REST API calls to inference engines like llama.cpp, vLLM, or other custom backends.<br><strong>Hình E.1</strong> Kiến trúc LocalAI: LocalAI chuyển các gọi REST API kiểu OpenAI tới các engine suy luận như llama.cpp, vLLM hay các backend tùy chỉnh khác.</figcaption>
 </figure>
 
-### Server mode
+### <span class="hh-en">Server mode</span> <span class="hh-vi">Chế độ server</span>
 
 <Parallel>
 <template #en>
@@ -421,7 +419,7 @@ Nếu bạn có một mô hình lượng tử tùy chỉnh ở định dạng GG
 docker run -p 8080:8080 -v $PWD/local_models:/local_models -ti --rm localai/localai:v2.7.0-ffmpeg-core
 ```
 
-### OpenAI REST API compatible endpoints
+### <span class="hh-en">OpenAI REST API compatible endpoints</span> <span class="hh-vi">Endpoint tương thích OpenAI REST API</span>
 
 <Parallel>
 <template #en>
@@ -436,7 +434,7 @@ Khi một mô hình khởi động bằng Docker, LocalAI mở một HTTP server
 </template>
 </Parallel>
 
-## E.4.7 GPT4All
+## <span class="hh-en">E.4.7 GPT4All</span> <span class="hh-vi">E.4.7 GPT4All</span>
 
 <Parallel>
 <template #en>
@@ -485,7 +483,7 @@ GPT4All gồm các thành phần sau, hiện và ẩn:
 </template>
 </Parallel>
 
-### Server mode
+### <span class="hh-en">Server mode</span> <span class="hh-vi">Chế độ server</span>
 
 <Parallel>
 <template #en>
@@ -500,7 +498,7 @@ Muốn bật HTTP server cục bộ cho truy cập REST API (cổng 4891), hãy 
 </template>
 </Parallel>
 
-### OpenAI REST API compatible endpoints
+### <span class="hh-en">OpenAI REST API compatible endpoints</span> <span class="hh-vi">Endpoint tương thích OpenAI REST API</span>
 
 <Parallel>
 <template #en>
@@ -515,7 +513,7 @@ Server phơi các endpoint tương thích OpenAI. Hãy dùng các ví dụ từ 
 </template>
 </Parallel>
 
-### GPT4All Python bindings
+### <span class="hh-en">GPT4All Python bindings</span> <span class="hh-vi">Binding Python của GPT4All</span>
 
 <Parallel>
 <template #en>
@@ -568,7 +566,7 @@ Khi bạn khởi tạo mô hình, file GGUF sẽ tự tải về một thư mụ
 </template>
 </Parallel>
 
-### LangChain GPT4all python library
+### <span class="hh-en">LangChain GPT4all python library</span> <span class="hh-vi">Thư viện python GPT4All của LangChain</span>
 
 <Parallel>
 <template #en>
@@ -647,7 +645,7 @@ Code này minh họa cách truy cập một mô hình mở cục bộ qua GPT4Al
 </template>
 </Parallel>
 
-## E.4.8 Comparing local inference engines
+## <span class="hh-en">E.4.8 Comparing local inference engines</span> <span class="hh-vi">E.4.8 So sánh các engine suy luận cục bộ</span>
 
 <Parallel>
 <template #en>
@@ -694,7 +692,7 @@ Tới đây, bạn hẳn đã hiểu rõ cách dùng các engine suy luận cụ
 </template>
 </Parallel>
 
-## E.4.9 Choosing a local inference engine
+## <span class="hh-en">E.4.9 Choosing a local inference engine</span> <span class="hh-vi">E.4.9 Chọn engine suy luận cục bộ</span>
 
 <Parallel>
 <template #en>
@@ -717,7 +715,7 @@ Với các giải pháp cấp production, vLLM là một lựa chọn mạnh. N�
 </template>
 </Parallel>
 
-## E.5 Inference via the HuggingFace Transformers library
+## <span class="hh-en">E.5 Inference via the HuggingFace Transformers library</span> <span class="hh-vi">E.5 Suy luận bằng thư viện HuggingFace Transformers</span>
 
 <Parallel>
 <template #en>
@@ -732,7 +730,7 @@ Muốn kiểm soát đầy đủ kiến trúc mô hình và khả năng sửa đ
 </template>
 </Parallel>
 
-### E.5.1 Hugging Face Transformers library
+### <span class="hh-en">E.5.1 Hugging Face Transformers library</span> <span class="hh-vi">E.5.1 Thư viện Hugging Face Transformers</span>
 
 <Parallel>
 <template #en>
@@ -802,7 +800,7 @@ Ta hãy xem bạn viết cùng code đó bằng LangChain ra sao.
 </template>
 </Parallel>
 
-### E.5.2 LangChain's HuggingFace Pipeline
+### <span class="hh-en">E.5.2 LangChain's HuggingFace Pipeline</span> <span class="hh-vi">E.5.2 Pipeline HuggingFace của LangChain</span>
 
 <Parallel>
 <template #en>
@@ -860,7 +858,7 @@ Giờ tôi đã bàn cách chạy một LLM mở cục bộ, bước tiếp là 
 </template>
 </Parallel>
 
-## E.6 Building a local summarization engine
+## <span class="hh-en">E.6 Building a local summarization engine</span> <span class="hh-vi">E.6 Xây engine tóm tắt cục bộ</span>
 
 <Parallel>
 <template #en>
@@ -879,7 +877,7 @@ Hãy nhớ rằng xử lý bằng LLM cục bộ sẽ tốn lâu hơn đáng k�
 </template>
 </Parallel>
 
-### E.6.1 Choosing the inference engine
+### <span class="hh-en">E.6.1 Choosing the inference engine</span> <span class="hh-vi">E.6.1 Chọn engine suy luận</span>
 
 <Parallel>
 <template #en>
@@ -898,7 +896,7 @@ Muốn ít đổi code, tránh viết lại ứng dụng bằng các binding Pyt
 </template>
 </Parallel>
 
-### E.6.2 Starting up the OpenAI compatible server
+### <span class="hh-en">E.6.2 Starting up the OpenAI compatible server</span> <span class="hh-vi">E.6.2 Khởi động server tương thích OpenAI</span>
 
 <Parallel>
 <template #en>
@@ -917,7 +915,7 @@ Giờ LM Studio sẽ nhận các request tương thích OpenAI.
 </template>
 </Parallel>
 
-### E.6.3 Modifying the original solution
+### <span class="hh-en">E.6.3 Modifying the original solution</span> <span class="hh-vi">E.6.3 Sửa giải pháp gốc</span>
 
 <Parallel>
 <template #en>
@@ -1022,7 +1020,7 @@ Bản này cho phép bạn chuyển qua lại giữa OpenAI và LLM cục bộ. 
 </template>
 </Parallel>
 
-### E.6.4 Running the summarization engine through the local LLM
+### <span class="hh-en">E.6.4 Running the summarization engine through the local LLM</span> <span class="hh-vi">E.6.4 Chạy engine tóm tắt qua LLM cục bộ</span>
 
 <Parallel>
 <template #en>
@@ -1037,7 +1035,7 @@ Muốn thử engine tóm tắt, hãy chạy chain_try_5_1.py. Panel log server L
 </template>
 </Parallel>
 
-### E.6.5 Comparison between OpenAI and local LLM
+### <span class="hh-en">E.6.5 Comparison between OpenAI and local LLM</span> <span class="hh-vi">E.6.5 So sánh OpenAI và LLM cục bộ</span>
 
 <Parallel>
 <template #en>
@@ -1062,7 +1060,7 @@ Việc này gợi ý rằng dù một LLM mở cục bộ lượng tử đủ ch
 </template>
 </Parallel>
 
-## E.7 Summary
+## <span class="hh-en">E.7 Summary</span> <span class="hh-vi">E.7 Tổng kết</span>
 
 <Parallel compact>
 <template #en>
@@ -1088,5 +1086,3 @@ Việc này gợi ý rằng dù một LLM mở cục bộ lượng tử đủ ch
 
 </template>
 </Parallel>
-
-

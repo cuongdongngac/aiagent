@@ -9,9 +9,7 @@ next:
   link: "/ch02/prompt-template"
 ---
 
-# Chapter 2: Executing Prompts Programmatically
-
-<p class="chapter-subtitle-vi">Thực thi prompt bằng code</p>
+# <span class="hh-en">Chapter 2: Executing Prompts Programmatically</span> <span class="hh-vi">Chương 2: Thực thi prompt bằng code</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -73,7 +71,7 @@ Trong chương này, bạn sẽ bắt đầu từ căn bản thiết kế prompt
 </template>
 </Parallel>
 
-## 2.1 Running prompts programmatically
+## <span class="hh-en">2.1 Running prompts programmatically</span> <span class="hh-vi">2.1 Chạy prompt bằng code</span>
 
 <Parallel>
 <template #en>
@@ -102,7 +100,7 @@ Nếu chưa quen các việc này, hãy xem hộp hướng dẫn "Creating an Op
 </template>
 </Parallel>
 
-### 2.1.1 Setting up an OpenAI Jupyter Notebook environment
+### <span class="hh-en">2.1.1 Setting up an OpenAI Jupyter Notebook environment</span> <span class="hh-vi">2.1.1 Dựng môi trường Jupyter Notebook với OpenAI</span>
 
 <Parallel>
 <template #en>
@@ -246,7 +244,7 @@ Nếu chưa quen Jupyter notebook, hãy nhớ nhấn Shift + Enter để thực 
 
 </CalloutBox>
 
-### 2.1.2 Minimal prompt execution
+### <span class="hh-en">2.1.2 Minimal prompt execution</span> <span class="hh-vi">2.1.2 Chạy prompt tối thiểu</span>
 
 <Parallel>
 <template #en>
@@ -458,7 +456,7 @@ Now that you've grasped the fundamentals of programmatically submitting prompts,
 </template>
 </Parallel>
 
-## 2.2 Running prompts with LangChain
+## <span class="hh-en">2.2 Running prompts with LangChain</span> <span class="hh-vi">2.2 Chạy prompt bằng LangChain</span>
 
 <Parallel>
 <template #en>

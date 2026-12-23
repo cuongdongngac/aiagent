@@ -9,11 +9,9 @@ next:
   link: "/ch03/tom-tat-van-ban-lon"
 ---
 
-# Prompt Structure and Summary
+# <span class="hh-en">Prompt Structure and Summary</span> <span class="hh-vi">Cấu trúc prompt và tóm tắt</span>
 
-<p class="chapter-subtitle-vi">Cấu trúc prompt và tóm tắt</p>
-
-## 2.6 Prompt structure
+## <span class="hh-en">2.6 Prompt structure</span> <span class="hh-vi">2.6 Cấu trúc prompt</span>
 
 <Parallel>
 <template #en>
@@ -138,7 +136,7 @@ Nếu muốn đào sâu hơn vào prompt engineering, tôi đặc biệt khuyên
 </template>
 </Parallel>
 
-## 2.7 Summary
+## <span class="hh-en">2.7 Summary</span> <span class="hh-vi">2.7 Tổng kết</span>
 
 <Parallel>
 <template #en>

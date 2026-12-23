@@ -9,9 +9,7 @@ next:
   link: "/ch11/mo-rong-prebuilt"
 ---
 
-# 11.3 Assembling the Agent Graph
-
-<p class="chapter-subtitle-vi">Ghép đồ thị agent</p>
+# <span class="hh-en">11.3 Assembling the Agent Graph</span> <span class="hh-vi">11.3 Ghép đồ thị agent</span>
 
 <Parallel>
 <template #en>
@@ -47,7 +45,7 @@ builder.set_entry_point("llm_node")  # E
 travel_info_agent = builder.compile()  # F
 ```
 
-## 11.3.1 Understanding the Agent Graph Structure
+## <span class="hh-en">11.3.1 Understanding the Agent Graph Structure</span> <span class="hh-vi">11.3.1 Hiểu cấu trúc đồ thị agent</span>
 
 <Parallel>
 <template #en>
@@ -98,7 +96,7 @@ Bằng cách biên dịch đồ thị với builder.compile(), ta chốt agent t
 </template>
 </Parallel>
 
-## 11.4 Running the Agent Chatbot: The REPL Loop
+## <span class="hh-en">11.4 Running the Agent Chatbot: The REPL Loop</span> <span class="hh-vi">11.4 Chạy chatbot agent: vòng lặp REPL</span>
 
 <Parallel>
 <template #en>
@@ -158,7 +156,7 @@ Có vậy là bạn đã sẵn sàng chạy chatbot agent đầu tiên. Hãy th�
 </template>
 </Parallel>
 
-## 11.5 Executing a Request
+## <span class="hh-en">11.5 Executing a Request</span> <span class="hh-vi">11.5 Thực thi một yêu cầu</span>
 
 <Parallel>
 <template #en>
@@ -173,7 +171,7 @@ Giờ agent thông tin du lịch đã sẵn sàng, ta hãy bước qua agent lú
 </template>
 </Parallel>
 
-### 11.5.1 Step-by-Step Debugging
+### <span class="hh-en">11.5.1 Step-by-Step Debugging</span> <span class="hh-vi">11.5.1 Debug từng bước</span>
 
 <Parallel>
 <template #en>
@@ -200,7 +198,7 @@ Sẵn sàng chưa? Hãy nhấn F5 (hay bấm biểu tượng play trong IDE), r�
 </template>
 </Parallel>
 
-### Vector Store Creation
+### <span class="hh-en">Vector Store Creation</span> <span class="hh-vi">Tạo kho vector</span>
 
 <Parallel>
 <template #en>
@@ -220,7 +218,7 @@ Khi bạn khởi động script, bạn sẽ thấy vector store được tạo v
   <figcaption><strong>Fig. 11.3</strong> Output at startup, during vector store creation<br><strong>Hình 11.3</strong> Kết quả lúc khởi động, trong khi tạo vector store</figcaption>
 </figure>
 
-### Chatbot Loop Launch
+### <span class="hh-en">Chatbot Loop Launch</span> <span class="hh-vi">Khởi động vòng lặp chatbot</span>
 
 <Parallel>
 <template #en>
@@ -257,7 +255,7 @@ Hãy nhập câu hỏi và nhấn Enter:
 You: Suggest three towns with a nice beach in Cornwall
 ```
 
-### LLM Node Activation
+### <span class="hh-en">LLM Node Activation</span> <span class="hh-vi">Kích hoạt node LLM</span>
 
 <Parallel>
 <template #en>
@@ -311,7 +309,7 @@ Here, the LLM has generated three tool calls—each targeting your semantic sear
 </template>
 </Parallel>
 
-### Tools Execution Node
+### <span class="hh-en">Tools Execution Node</span> <span class="hh-vi">Node thực thi tool</span>
 
 <Parallel>
 <template #en>
@@ -371,7 +369,7 @@ Hãy bước qua dòng này để xem search_travel_info() chạy. Mỗi kết q
 </template>
 </Parallel>
 
-### Tool Call Results Passed Back to LLM
+### <span class="hh-en">Tool Call Results Passed Back to LLM</span> <span class="hh-vi">Kết quả gọi tool trả về LLM</span>
 
 <Parallel>
 <template #en>
@@ -442,7 +440,7 @@ Giờ trường content đã có đáp án của LLM. Trường tool_calls đã 
 </template>
 </Parallel>
 
-### Completing the Request
+### <span class="hh-en">Completing the Request</span> <span class="hh-vi">Hoàn tất yêu cầu</span>
 
 <Parallel>
 <template #en>
@@ -520,4 +518,3 @@ Bạn đã quan sát từng bước cách agent xử lý một yêu cầu: diễ
 
 </template>
 </Parallel>
-

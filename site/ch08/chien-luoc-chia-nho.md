@@ -9,9 +9,7 @@ next:
   link: "/ch08/nhung-retriever"
 ---
 
-# 8.3 Splitting Strategy
-
-<p class="chapter-subtitle-vi">Chiến lược chia nhỏ</p>
+# <span class="hh-en">8.3 Splitting Strategy</span> <span class="hh-vi">8.3 Chiến lược chia nhỏ</span>
 
 <Parallel>
 <template #en>
@@ -56,7 +54,7 @@ Tìm đúng thế cân bằng giữa chunk mịn và chunk thô tùy thuộc use
 </template>
 </Parallel>
 
-### Splitting strategies
+### <span class="hh-en">Splitting strategies</span> <span class="hh-vi">Các chiến lược chia nhỏ</span>
 
 <Parallel>
 <template #en>
@@ -77,7 +75,7 @@ Kích thước chunk không phải yếu tố duy nhất. Bạn còn phải quy�
 </template>
 </Parallel>
 
-### Factors to Consider
+### <span class="hh-en">Factors to Consider</span> <span class="hh-vi">Các yếu tố cần cân nhắc</span>
 
 <Parallel>
 <template #en>
@@ -98,7 +96,7 @@ Với mỗi chiến lược chia, hãy lưu ý:
 </template>
 </Parallel>
 
-### Choosing the Right Strategy
+### <span class="hh-en">Choosing the Right Strategy</span> <span class="hh-vi">Chọn chiến lược phù hợp</span>
 
 <Parallel>
 <template #en>
@@ -135,7 +133,7 @@ Mỗi phương pháp có use case của nó, và lựa chọn tùy nhu cầu c�
 </template>
 </Parallel>
 
-## 8.3.1 Splitting by HTML Header
+## <span class="hh-en">8.3.1 Splitting by HTML Header</span> <span class="hh-vi">8.3.1 Chia nhỏ theo tiêu đề HTML</span>
 
 <Parallel>
 <template #en>
@@ -198,7 +196,7 @@ import getpass
 OPENAI_API_KEY = getpass.getpass('Enter your OPENAI_API_KEY')
 ```
 
-### Setting Up Chroma DB Collections
+### <span class="hh-en">Setting Up Chroma DB Collections</span> <span class="hh-vi">Thiết lập collection Chroma DB</span>
 
 <Parallel>
 <template #en>
@@ -257,7 +255,7 @@ cornwall_coarse_collection = Chroma(  # A
 cornwall_coarse_collection.reset_collection()  # B
 ```
 
-### Loading HTML Content with AsyncHtmlLoader
+### <span class="hh-en">Loading HTML Content with AsyncHtmlLoader</span> <span class="hh-vi">Tải nội dung HTML bằng AsyncHtmlLoader</span>
 
 <Parallel>
 <template #en>
@@ -292,7 +290,7 @@ This snippet fetches the Cornwall page content, which we'll use to create both g
 </template>
 </Parallel>
 
-### Splitting Content into Granular Chunks Using HTMLSectionSplitter
+### <span class="hh-en">Splitting Content into Granular Chunks Using HTMLSectionSplitter</span> <span class="hh-vi">Chia nội dung thành chunk mịn bằng HTMLSectionSplitter</span>
 
 <Parallel>
 <template #en>
@@ -360,7 +358,7 @@ Giờ hãy chèn các chunk mịn vào collection Chroma:
 cornwall_granular_collection.add_documents(documents=granular_chunks)
 ```
 
-### Searching Granular Chunks
+### <span class="hh-en">Searching Granular Chunks</span> <span class="hh-vi">Tìm kiếm trên chunk mịn</span>
 
 <Parallel>
 <template #en>
@@ -381,7 +379,7 @@ for doc in results:
     print(doc)
 ```
 
-### Splitting Content into Coarse Chunks Using RecursiveCharacterTextSplitter
+### <span class="hh-en">Splitting Content into Coarse Chunks Using RecursiveCharacterTextSplitter</span> <span class="hh-vi">Chia nội dung thành chunk thô bằng RecursiveCharacterTextSplitter</span>
 
 <Parallel>
 <template #en>
@@ -460,7 +458,7 @@ Hãy chèn các chunk này vào collection Chroma tương ứng:
 cornwall_coarse_collection.add_documents(documents=coarse_chunks)
 ```
 
-### Searching Coarse Chunks
+### <span class="hh-en">Searching Coarse Chunks</span> <span class="hh-vi">Tìm kiếm trên chunk thô</span>
 
 <Parallel>
 <template #en>
@@ -481,7 +479,7 @@ for doc in results:
     print(doc)
 ```
 
-### Ingesting Content from Multiple URLs
+### <span class="hh-en">Ingesting Content from Multiple URLs</span> <span class="hh-vi">Nạp nội dung từ nhiều URL</span>
 
 <Parallel>
 <template #en>

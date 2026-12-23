@@ -9,11 +9,9 @@ next:
   link: "/ch04/tong-quan-du-an"
 ---
 
-# Summarizing Across Documents
+# <span class="hh-en">Summarizing Across Documents</span> <span class="hh-vi">Tóm tắt đa tài liệu</span>
 
-<p class="chapter-subtitle-vi">Tóm tắt đa tài liệu</p>
-
-## 3.2 Summarizing across documents
+## <span class="hh-en">3.2 Summarizing across documents</span> <span class="hh-vi">3.2 Tóm tắt đa tài liệu</span>
 
 <Parallel>
 <template #en>
@@ -68,7 +66,7 @@ Với phương pháp này, bạn dựng dần bản tóm tắt cuối bằng cá
 </template>
 </Parallel>
 
-### 3.2.1 Creating a list of Document objects
+### <span class="hh-en">3.2.1 Creating a list of Document objects</span> <span class="hh-vi">3.2.1 Tạo danh sách đối tượng Document</span>
 
 <Parallel>
 <template #en>
@@ -83,7 +81,7 @@ Khi tóm tắt một tài liệu lớn, bạn thường bắt đầu bằng vi�
 </template>
 </Parallel>
 
-### 3.2.2 Wikipedia content
+### <span class="hh-en">3.2.2 Wikipedia content</span> <span class="hh-vi">3.2.2 Nội dung Wikipedia</span>
 
 <Parallel>
 <template #en>
@@ -161,7 +159,7 @@ WikipediaLoader có thể nạp cả nội dung từ các siêu liên kết Wiki
 
 </CalloutBox>
 
-### 3.2.3 File based content
+### <span class="hh-en">3.2.3 File based content</span> <span class="hh-vi">3.2.3 Nội dung từ file</span>
 
 <Parallel>
 <template #en>
@@ -239,7 +237,7 @@ Bạn có thể để ý rằng đối tượng Document được tạo thẳng 
 
 </CalloutBox>
 
-### 3.2.4 Creating the Document list
+### <span class="hh-en">3.2.4 Creating the Document list</span> <span class="hh-vi">3.2.4 Tạo danh sách Document</span>
 
 <Parallel>
 <template #en>
@@ -307,7 +305,7 @@ https://python.langchain.com/docs/integrations/document_loaders
 
 </CalloutBox>
 
-### 3.2.5 Progressively refining the final summary
+### <span class="hh-en">3.2.5 Progressively refining the final summary</span> <span class="hh-vi">3.2.5 Tinh chỉnh dần bản tóm tắt cuối</span>
 
 <Parallel>
 <template #en>
@@ -486,7 +484,7 @@ Ta đã bao quát vài kỹ thuật tóm tắt, vậy hãy dừng một nhịp �
 </template>
 </Parallel>
 
-## 3.3 Summarization flowchart
+## <span class="hh-en">3.3 Summarization flowchart</span> <span class="hh-vi">3.3 Lưu đồ tóm tắt</span>
 
 <Parallel>
 <template #en>
@@ -519,7 +517,7 @@ Như sơ đồ trong <FigRef figs="3.4">Hình 3.4</FigRef> cho thấy, quyết �
 </template>
 </Parallel>
 
-## 3.4 Summary
+## <span class="hh-en">3.4 Summary</span> <span class="hh-vi">3.4 Tổng kết</span>
 
 <Parallel>
 <template #en>

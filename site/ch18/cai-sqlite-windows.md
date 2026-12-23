@@ -9,9 +9,7 @@ next:
   link: "/ch19/loi-ich-llm-mo"
 ---
 
-# Appendix D. Installing SQLite on Windows
-
-<p class="chapter-subtitle-vi">Phụ lục D. Cài SQLite trên Windows</p>
+# <span class="hh-en">Appendix D. Installing SQLite on Windows</span> <span class="hh-vi">Phụ lục D. Cài SQLite trên Windows</span>
 
 <Parallel>
 <template #en>

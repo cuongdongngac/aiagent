@@ -9,9 +9,7 @@ next:
   link: "/ch01/use-case-va-thich-ung-llm"
 ---
 
-# 1.3 Building LLM Applications and AI Agents
-
-<p class="chapter-subtitle-vi">Xây dựng ứng dụng LLM và AI Agent</p>
+# <span class="hh-en">1.3 Building LLM Applications and AI Agents</span> <span class="hh-vi">1.3 Xây dựng ứng dụng LLM và AI Agent</span>
 
 <Parallel>
 <template #en>
@@ -46,7 +44,7 @@ Chúng ta sẽ lần lượt xem xét từng nhóm trước khi khám phá LangC
 </template>
 </Parallel>
 
-## 1.3.1 LLM-based applications: summarization and Q&A engines
+## <span class="hh-en">1.3.1 LLM-based applications: summarization and Q&A engines</span> <span class="hh-vi">1.3.1 Ứng dụng dựa trên LLM: engine tóm tắt và hỏi đáp</span>
 
 <Parallel>
 <template #en>
@@ -164,7 +162,7 @@ Nhưng một khi con người trực tiếp tương tác với hệ thống theo
 </template>
 </Parallel>
 
-## 1.3.2 LLM-based chatbots
+## <span class="hh-en">1.3.2 LLM-based chatbots</span> <span class="hh-vi">1.3.2 Chatbot dựa trên LLM</span>
 
 <Parallel>
 <template #en>
@@ -236,7 +234,7 @@ Sự qua lại này khiến quá trình mang tính cộng tác — cho ra đáp 
 </template>
 </Parallel>
 
-## 1.3.3 AI agents
+## <span class="hh-en">1.3.3 AI agents</span> <span class="hh-vi">1.3.3 AI agent</span>
 
 <Parallel>
 <template #en>

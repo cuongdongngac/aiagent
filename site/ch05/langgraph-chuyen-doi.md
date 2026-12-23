@@ -9,11 +9,9 @@ next:
   link: "/ch06/tim-kiem-ngu-nghia"
 ---
 
-# LangGraph Core Components and Conversion
+# <span class="hh-en">LangGraph Core Components and Conversion</span> <span class="hh-vi">Thành phần lõi và chuyển đổi sang LangGraph</span>
 
-<p class="chapter-subtitle-vi">Thành phần lõi và chuyển đổi sang LangGraph</p>
-
-## 5.4 LangGraph Core Components
+## <span class="hh-en">5.4 LangGraph Core Components</span> <span class="hh-vi">5.4 Các thành phần lõi của LangGraph</span>
 
 <Parallel>
 <template #en>
@@ -58,7 +56,7 @@ Các mục sau sẽ dắt bạn qua cách định nghĩa và nối các thành p
 </template>
 </Parallel>
 
-### 5.4.1 StateGraph Structure
+### <span class="hh-en">5.4.1 StateGraph Structure</span> <span class="hh-vi">5.4.1 Cấu trúc StateGraph</span>
 
 <Parallel>
 <template #en>
@@ -97,7 +95,7 @@ graph = StateGraph(ResearchState) #B
 </template>
 </Parallel>
 
-### 5.4.2 State Management and Typing
+### <span class="hh-en">5.4.2 State Management and Typing</span> <span class="hh-vi">5.4.2 Quản lý state và kiểu dữ liệu</span>
 
 <Parallel>
 <template #en>
@@ -160,7 +158,7 @@ def process_node(state: dict) -> dict:
 </template>
 </Parallel>
 
-### 5.4.3 Node Functions and Edge Definitions
+### <span class="hh-en">5.4.3 Node Functions and Edge Definitions</span> <span class="hh-vi">5.4.3 Hàm node và định nghĩa edge</span>
 
 <Parallel>
 <template #en>
@@ -233,7 +231,7 @@ graph.add_conditional_edge("perform_searches", should_refine_queries)
 </template>
 </Parallel>
 
-### 5.4.4 Entry Points and End Conditions
+### <span class="hh-en">5.4.4 Entry Points and End Conditions</span> <span class="hh-vi">5.4.4 Điểm vào và điều kiện kết thúc</span>
 
 <Parallel>
 <template #en>
@@ -266,7 +264,7 @@ Ta hãy khám phá một ứng dụng thực tế của LangGraph.
 </template>
 </Parallel>
 
-## 5.5 Turning the Web Research Assistant into an AI Agent
+## <span class="hh-en">5.5 Turning the Web Research Assistant into an AI Agent</span> <span class="hh-vi">5.5 Biến trợ lý nghiên cứu web thành AI agent</span>
 
 <Parallel>
 <template #en>
@@ -281,7 +279,7 @@ To demonstrate how LangGraph works, I'll show you how to transform the web resea
 </template>
 </Parallel>
 
-### 5.5.1 Original LangChain Implementation Overview
+### <span class="hh-en">5.5.1 Original LangChain Implementation Overview</span> <span class="hh-vi">5.5.1 Tổng quan bản cài đặt LangChain gốc</span>
 
 <Parallel>
 <template #en>
@@ -386,7 +384,7 @@ Cách này chạy được nhưng có giới hạn rõ ràng:
 </template>
 </Parallel>
 
-### 5.5.2 Identifying Components for Conversion
+### <span class="hh-en">5.5.2 Identifying Components for Conversion</span> <span class="hh-vi">5.5.2 Xác định thành phần cần chuyển đổi</span>
 
 <Parallel>
 <template #en>
@@ -439,7 +437,7 @@ Cách tiếp cận mô-đun và có điều kiện này khiến hệ thống lin
 </template>
 </Parallel>
 
-### 5.5.3 Step-by-Step Transformation Process
+### <span class="hh-en">5.5.3 Step-by-Step Transformation Process</span> <span class="hh-vi">5.5.3 Quy trình chuyển đổi từng bước</span>
 
 <Parallel>
 <template #en>
@@ -788,7 +786,7 @@ Bằng cách đưa vào edge có điều kiện và đánh giá liên quan, quy 
 </template>
 </Parallel>
 
-### 5.5.4 Code Comparison and Benefits Realized
+### <span class="hh-en">5.5.4 Code Comparison and Benefits Realized</span> <span class="hh-vi">5.5.4 Đối chiếu code và lợi ích đạt được</span>
 
 <Parallel>
 <template #en>
@@ -823,7 +821,7 @@ Nghiên cứu tình huống này demo LangGraph tăng cường linh hoạt, ki�
 </template>
 </Parallel>
 
-## 5.6 Summary
+## <span class="hh-en">5.6 Summary</span> <span class="hh-vi">5.6 Tổng kết</span>
 
 <Parallel>
 <template #en>

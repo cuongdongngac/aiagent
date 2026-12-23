@@ -9,9 +9,7 @@ next:
   link: "/ch19/engine-suy-luan-2"
 ---
 
-# E.4 Local inference engines
-
-<p class="chapter-subtitle-vi">E.4 Các engine suy luận cục bộ</p>
+# <span class="hh-en">E.4 Local inference engines</span> <span class="hh-vi">E.4 Các engine suy luận cục bộ</span>
 
 <Parallel>
 <template #en>
@@ -52,7 +50,7 @@ Ta hãy bắt đầu tour với llama.cpp.
 </template>
 </Parallel>
 
-## E.4.1 Llama.cpp
+## <span class="hh-en">E.4.1 Llama.cpp</span> <span class="hh-vi">E.4.1 Llama.cpp</span>
 
 <Parallel>
 <template #en>
@@ -67,7 +65,7 @@ llama.cpp là một trong các engine đầu tiên thiết kế để chạy mô
 </template>
 </Parallel>
 
-### Setting up llama.cpp
+### <span class="hh-en">Setting up llama.cpp</span> <span class="hh-vi">Thiết lập llama.cpp</span>
 
 <Parallel>
 <template #en>
@@ -111,7 +109,7 @@ For detailed instructions, refer to the official GitHub page: `https://github.co
 </template>
 </Parallel>
 
-### Python bindings
+### <span class="hh-en">Python bindings</span> <span class="hh-vi">Binding Python</span>
 
 <Parallel>
 <template #en>
@@ -206,7 +204,7 @@ Bạn được kết quả sau:
 }
 ```
 
-### LangChain integration
+### <span class="hh-en">LangChain integration</span> <span class="hh-vi">Tích hợp LangChain</span>
 
 <Parallel>
 <template #en>
@@ -226,7 +224,7 @@ from langchain_community.llms import LlamaCpp
 llm = LlamaCpp(model_path="./models/llama-2-7b-chat.ggmlv3.q2_K.bin")
 ```
 
-### OpenAI API compatible endpoints
+### <span class="hh-en">OpenAI API compatible endpoints</span> <span class="hh-vi">Endpoint tương thích OpenAI API</span>
 
 <Parallel>
 <template #en>
@@ -245,7 +243,7 @@ Dù hướng dẫn cài và dựng chi tiết cho llama.cpp không có ở đây
 </template>
 </Parallel>
 
-## E.4.2 Ollama
+## <span class="hh-en">E.4.2 Ollama</span> <span class="hh-vi">E.4.2 Ollama</span>
 
 <Parallel>
 <template #en>
@@ -260,7 +258,7 @@ Ollama là một môi trường host cho LLM mở, có cho Windows, macOS và Li
 </template>
 </Parallel>
 
-### Interactive mode
+### <span class="hh-en">Interactive mode</span> <span class="hh-vi">Chế độ tương tác</span>
 
 <Parallel>
 <template #en>
@@ -338,7 +336,7 @@ Ollama hỗ trợ gốc vài LLM mở phổ biến, gồm Llama, Phi và Gemma. 
 </template>
 </Parallel>
 
-### Server mode
+### <span class="hh-en">Server mode</span> <span class="hh-vi">Chế độ server</span>
 
 <Parallel>
 <template #en>
@@ -501,7 +499,7 @@ Các gọi API này cho phép tương tác với LLM bằng bất kỳ ngôn ng�
 </template>
 </Parallel>
 
-### Native Python library
+### <span class="hh-en">Native Python library</span> <span class="hh-vi">Thư viện Python gốc</span>
 
 <Parallel>
 <template #en>
@@ -610,7 +608,7 @@ async def chat():
 asyncio.run(chat())
 ```
 
-### LangChain integration
+### <span class="hh-en">LangChain integration</span> <span class="hh-vi">Tích hợp LangChain</span>
 
 <Parallel>
 <template #en>
@@ -669,7 +667,7 @@ Ollama thiết kế để giúp bạn khám phá các mô hình mở cục bộ.
 </template>
 </Parallel>
 
-## E.4.3 vLLM
+## <span class="hh-en">E.4.3 vLLM</span> <span class="hh-vi">E.4.3 vLLM</span>
 
 <Parallel>
 <template #en>
@@ -718,7 +716,7 @@ vLLM hỗ trợ nhiều kiến trúc, gồm BLOOM, Falcon, GPT-J, GPT-NeoX, Vicu
 </template>
 </Parallel>
 
-### Installation
+### <span class="hh-en">Installation</span> <span class="hh-vi">Cài đặt</span>
 
 <Parallel>
 <template #en>
@@ -750,7 +748,7 @@ Khi đã cài, bạn có thể bật chế độ server.
 </template>
 </Parallel>
 
-### Server mode
+### <span class="hh-en">Server mode</span> <span class="hh-vi">Chế độ server</span>
 
 <Parallel>
 <template #en>
@@ -782,7 +780,7 @@ Lệnh này sẽ tải mô hình từ Hugging Face (nếu chưa tải) và bật
 </template>
 </Parallel>
 
-### OpenAI REST API compatible endpoints
+### <span class="hh-en">OpenAI REST API compatible endpoints</span> <span class="hh-vi">Endpoint tương thích OpenAI REST API</span>
 
 <Parallel>
 <template #en>
@@ -797,7 +795,7 @@ Hãy xem mục E.3.3 để có ví dụ code curl, Python và LangChain dùng đ
 </template>
 </Parallel>
 
-### Offline batched inference
+### <span class="hh-en">Offline batched inference</span> <span class="hh-vi">Suy luận offline theo batch</span>
 
 <Parallel>
 <template #en>
@@ -849,4 +847,3 @@ Sau khi trình bày các năng lực nâng cao của vLLM vốn thiết kế đ�
 
 </template>
 </Parallel>
-

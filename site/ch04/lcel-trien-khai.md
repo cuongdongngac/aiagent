@@ -9,11 +9,9 @@ next:
   link: "/ch05/workflow-va-agent"
 ---
 
-# Reimplementing the Engine in LCEL
+# <span class="hh-en">Reimplementing the Engine in LCEL</span> <span class="hh-vi">Triển khai lại engine bằng LCEL</span>
 
-<p class="chapter-subtitle-vi">Triển khai lại engine bằng LCEL</p>
-
-## 4.7 Reimplementing the research summary engine in LCEL
+## <span class="hh-en">4.7 Reimplementing the research summary engine in LCEL</span> <span class="hh-vi">4.7 Triển khai lại engine tóm tắt nghiên cứu bằng LCEL</span>
 
 <Parallel>
 <template #en>
@@ -158,7 +156,7 @@ With this overview of the chain-based approach, we'll now explore the individual
 </template>
 </Parallel>
 
-### 4.7.1 Assistant Instructions chain
+### <span class="hh-en">4.7.1 Assistant Instructions chain</span> <span class="hh-vi">4.7.1 Chain Assistant Instructions</span>
 
 <Parallel>
 <template #en>
@@ -313,7 +311,7 @@ Chạy lệnh này sẽ cho output mong đợi:
 </template>
 </Parallel>
 
-### 4.7.2 Web Searches chain
+### <span class="hh-en">4.7.2 Web Searches chain</span> <span class="hh-vi">4.7.2 Chain Web Searches</span>
 
 <Parallel>
 <template #en>
@@ -432,7 +430,7 @@ Output mong đợi:
 </template>
 </Parallel>
 
-### 4.7.3 Search and Summarization chain
+### <span class="hh-en">4.7.3 Search and Summarization chain</span> <span class="hh-vi">4.7.3 Chain Search and Summarization</span>
 
 <Parallel>
 <template #en>
@@ -805,7 +803,7 @@ Ngoài ra, sub-chain Joined Summaries được tích hợp thẳng trong chain S
 </template>
 </Parallel>
 
-### 4.7.4 Web Research chain
+### <span class="hh-en">4.7.4 Web Research chain</span> <span class="hh-vi">4.7.4 Chain Web Research</span>
 
 <Parallel>
 <template #en>
@@ -961,7 +959,7 @@ Engine tóm tắt nghiên cứu bạn đã xây lấy cảm hứng từ một d�
 
 </CalloutBox>
 
-## 4.8 Summary
+## <span class="hh-en">4.8 Summary</span> <span class="hh-vi">4.8 Tổng kết</span>
 
 <Parallel>
 <template #en>

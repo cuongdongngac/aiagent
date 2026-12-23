@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vitepress dev .",
-    "build": "vitepress build .",
+    "build": "vitepress build . && node scripts/stamp-build.mjs",
     "preview": "vitepress preview .",
     "sync-figs": "node ../_tools/sync-figs.mjs",
     "check-site": "node ../_tools/check-site.mjs",

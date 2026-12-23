@@ -9,9 +9,7 @@ next:
   link: "/ch16/cai-dat-jupyter"
 ---
 
-# Appendix A. Trying out LangChain
-
-<p class="chapter-subtitle-vi">Phụ lục A. Trải nghiệm LangChain</p>
+# <span class="hh-en">Appendix A. Trying out LangChain</span> <span class="hh-vi">Phụ lục A. Trải nghiệm LangChain</span>
 
 <Parallel>
 <template #en>
@@ -26,7 +24,7 @@ Trong phụ lục này, bạn sẽ có trải nghiệm thực hành đầu tiên
 </template>
 </Parallel>
 
-## A.1 Trying out LangChain in a Jupyter Notebook environment
+## <span class="hh-en">A.1 Trying out LangChain in a Jupyter Notebook environment</span> <span class="hh-vi">A.1 Trải nghiệm LangChain trong môi trường Jupyter Notebook</span>
 
 <Parallel>
 <template #en>
@@ -59,7 +57,7 @@ Nếu bạn chưa quen các việc này, hãy xem khung bên để được hư�
 </template>
 </Parallel>
 
-### Creating an OpenAI key
+### <span class="hh-en">Creating an OpenAI key</span> <span class="hh-vi">Tạo OpenAI key</span>
 
 <Parallel>
 <template #en>
@@ -195,7 +193,7 @@ Nếu bạn đã clone repository Github và muốn dùng thẳng notebook, hãy
 (env_ch01) C:\Github\building-llm-applications\ch01>jupyter notebook 01-langchain_examples.ipynb
 ```
 
-## A.1.1 Sentence completion example
+## <span class="hh-en">A.1.1 Sentence completion example</span> <span class="hh-vi">A.1.1 Ví dụ hoàn thành câu</span>
 
 <Parallel>
 <template #en>
@@ -244,7 +242,7 @@ Giờ hãy thêm và chạy một cell để lấy OpenAI API key (chỉ cần n
 OPENAI_API_KEY = getpass.getpass('Enter your OPENAI_API_KEY')
 ```
 
-### Setting the OpenAI API key with an environment variable
+### <span class="hh-en">Setting the OpenAI API key with an environment variable</span> <span class="hh-vi">Đặt OpenAI API key bằng biến môi trường</span>
 
 <Parallel>
 <template #en>
@@ -333,7 +331,7 @@ Như bạn thấy trong thuộc tính content, phần hoàn thành do LLM sinh l
 </template>
 </Parallel>
 
-## A.1.2 Prompt engineering examples
+## <span class="hh-en">A.1.2 Prompt engineering examples</span> <span class="hh-vi">A.1.2 Ví dụ prompt engineering</span>
 
 <Parallel>
 <template #en>
@@ -373,7 +371,7 @@ Kết quả:
 Just a friendly reminder to stay vigilant against phishing attacks. Be cautious [...]
 ```
 
-### Prompt template
+### <span class="hh-en">Prompt template</span> <span class="hh-vi">Mẫu prompt</span>
 
 <Parallel>
 <template #en>
@@ -437,7 +435,7 @@ In the next chapter, I'll show you how to replicate the examples we've just impl
 </template>
 </Parallel>
 
-## A.1.3 Creating chains and executing them with LCEL
+## <span class="hh-en">A.1.3 Creating chains and executing them with LCEL</span> <span class="hh-vi">A.1.3 Tạo chain và thực thi bằng LCEL</span>
 
 <Parallel>
 <template #en>

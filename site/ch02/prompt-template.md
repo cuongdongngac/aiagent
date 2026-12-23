@@ -9,11 +9,9 @@ next:
   link: "/ch02/suy-luan-chi-tiet"
 ---
 
-# Prompt Templates and Types of Prompt
+# <span class="hh-en">Prompt Templates and Types of Prompt</span> <span class="hh-vi">Mẫu prompt và các loại prompt</span>
 
-<p class="chapter-subtitle-vi">Mẫu prompt và các loại prompt</p>
-
-## 2.3 Prompt templates
+## <span class="hh-en">2.3 Prompt templates</span> <span class="hh-vi">2.3 Mẫu prompt</span>
 
 <Parallel>
 <template #en>
@@ -28,7 +26,7 @@ Khi xây ứng dụng LLM, việc tạo mẫu prompt (prompt template) linh ho�
 </template>
 </Parallel>
 
-### 2.3.1 Implementing a prompt template with a Python function
+### <span class="hh-en">2.3.1 Implementing a prompt template with a Python function</span> <span class="hh-vi">2.3.1 Cài đặt mẫu prompt bằng hàm Python</span>
 
 <Parallel>
 <template #en>
@@ -87,7 +85,7 @@ The Aqueduct of Segovia, built in the 1st century AD, is a well-preserved Roman 
 </template>
 </Parallel>
 
-### 2.3.2 Using LangChain's PromptTemplate
+### <span class="hh-en">2.3.2 Using LangChain's PromptTemplate</span> <span class="hh-vi">2.3.2 Dùng PromptTemplate của LangChain</span>
 
 <Parallel>
 <template #en>
@@ -156,7 +154,7 @@ Ta hãy nghỉ code LangChain một lát. Tôi muốn đào sâu hơn vào promp
 </template>
 </Parallel>
 
-## 2.4 Types of prompt
+## <span class="hh-en">2.4 Types of prompt</span> <span class="hh-vi">2.4 Các loại prompt</span>
 
 <Parallel>
 <template #en>
@@ -175,7 +173,7 @@ Dù các kỹ thuật prompting này là chìa khóa phát triển ứng dụng 
 </template>
 </Parallel>
 
-### 2.4.1 Text classification
+### <span class="hh-en">2.4.1 Text classification</span> <span class="hh-vi">2.4.1 Phân loại văn bản</span>
 
 <Parallel>
 <template #en>
@@ -262,7 +260,7 @@ Giờ ta đào sâu một dạng phân loại text hơi chuyên biệt: phân t�
 </template>
 </Parallel>
 
-### 2.4.2 Sentiment analysis
+### <span class="hh-en">2.4.2 Sentiment analysis</span> <span class="hh-vi">2.4.2 Phân tích cảm xúc</span>
 
 <Parallel>
 <template #en>
@@ -385,7 +383,7 @@ Giờ ta hãy tạo prompt cho một trong những use case LLM phổ biến nh�
 </template>
 </Parallel>
 
-### 2.4.3 Text summarization
+### <span class="hh-en">2.4.3 Text summarization</span> <span class="hh-vi">2.4.3 Tóm tắt văn bản</span>
 
 <Parallel>
 <template #en>
@@ -432,7 +430,7 @@ Output:
 </template>
 </Parallel>
 
-### 2.4.4 Composing text
+### <span class="hh-en">2.4.4 Composing text</span> <span class="hh-vi">2.4.4 Soạn văn bản</span>
 
 <Parallel>
 <template #en>
@@ -590,7 +588,7 @@ Tạo prompt cấu trúc tốt với các phần rõ ràng (Persona, Instruction
 
 </CalloutBox>
 
-### 2.4.5 Question answering
+### <span class="hh-en">2.4.5 Question answering</span> <span class="hh-vi">2.4.5 Hỏi đáp</span>
 
 <Parallel>
 <template #en>
@@ -667,7 +665,7 @@ LLM không chỉ giỏi tìm thông tin được yêu cầu trong text mà còn 
 </template>
 </Parallel>
 
-### 2.4.6 Reasoning
+### <span class="hh-en">2.4.6 Reasoning</span> <span class="hh-vi">2.4.6 Suy luận</span>
 
 <Parallel>
 <template #en>

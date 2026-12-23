@@ -9,9 +9,7 @@ next:
   link: "/ch09/da-truy-van-step-back"
 ---
 
-# Chapter 9: Question Transformations
-
-<p class="chapter-subtitle-vi">Biến đổi câu hỏi</p>
+# <span class="hh-en">Chapter 9: Question Transformations</span> <span class="hh-vi">Chương 9: Biến đổi câu hỏi</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -55,7 +53,7 @@ Ta hãy bắt đầu với một phương pháp thẳng thừng: dùng LLM giúp
 </template>
 </Parallel>
 
-## 9.1 Rewrite-Retrieve-Read
+## <span class="hh-en">9.1 Rewrite-Retrieve-Read</span> <span class="hh-vi">9.1 Viết lại–Truy hồi–Đọc</span>
 
 <Parallel>
 <template #en>
@@ -219,7 +217,7 @@ Thiết lập này chuẩn bị dữ liệu cho việc viết lại truy vấn v
 </template>
 </Parallel>
 
-## 9.1.1 Retrieving Content Using the Original User Question
+## <span class="hh-en">9.1.1 Retrieving Content Using the Original User Question</span> <span class="hh-vi">9.1.1 Truy hồi nội dung bằng câu hỏi gốc của người dùng</span>
 
 <Parallel>
 <template #en>
@@ -304,7 +302,7 @@ Kết quả này cho một ít thông tin về hoạt động vui chơi, nhưng 
 </template>
 </Parallel>
 
-## 9.1.2 Setting Up the Query Rewriter Chain
+## <span class="hh-en">9.1.2 Setting Up the Query Rewriter Chain</span> <span class="hh-vi">9.1.2 Thiết lập chain viết lại truy vấn</span>
 
 <Parallel>
 <template #en>
@@ -385,7 +383,7 @@ Thiết lập này cho phép bạn truyền câu hỏi người dùng cho chain 
 </template>
 </Parallel>
 
-## 9.1.3 Retrieving Content with the Rewritten Query
+## <span class="hh-en">9.1.3 Retrieving Content with the Rewritten Query</span> <span class="hh-vi">9.1.3 Truy hồi nội dung bằng truy vấn đã viết lại</span>
 
 <Parallel>
 <template #en>
@@ -532,7 +530,7 @@ Cách này sẽ cho kết quả thẳng hàng sát hơn với ý định gốc c
 </template>
 </Parallel>
 
-## 9.1.4 Combining Everything into a Single RAG Chain
+## <span class="hh-en">9.1.4 Combining Everything into a Single RAG Chain</span> <span class="hh-vi">9.1.4 Kết hợp mọi thứ thành một chain RAG duy nhất</span>
 
 <Parallel>
 <template #en>
@@ -639,4 +637,3 @@ Tiếp theo, tôi sẽ chỉ bạn thêm các cách mài giũa quy trình "Rewri
 
 </template>
 </Parallel>
-

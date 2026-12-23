@@ -9,9 +9,7 @@ next:
   link: "/ch12/supervisor"
 ---
 
-# Chapter 12: Multi-Agent Systems
-
-<p class="chapter-subtitle-vi">Hệ đa agent</p>
+# <span class="hh-en">Chapter 12: Multi-Agent Systems</span> <span class="hh-vi">Chương 12: Hệ đa agent</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -61,7 +59,7 @@ Ta hãy bắt đầu bằng việc dựng agent đặt chỗ ở mới.
 </template>
 </Parallel>
 
-## 12.1 Building an Accommodation Booking Agent
+## <span class="hh-en">12.1 Building an Accommodation Booking Agent</span> <span class="hh-vi">12.1 Xây agent đặt chỗ lưu trú</span>
 
 <Parallel>
 <template #en>
@@ -76,7 +74,7 @@ To build a practical, helpful travel assistant, we need more than just informati
 </template>
 </Parallel>
 
-### 12.1.1 Hotel Booking Tool
+### <span class="hh-en">12.1.1 Hotel Booking Tool</span> <span class="hh-vi">12.1.1 Tool đặt khách sạn</span>
 
 <Parallel>
 <template #en>
@@ -219,7 +217,7 @@ Vậy là xong! Giờ bạn có thể truy cập các tool của toolkit bằng:
 hotel_db_toolkit_tools = hotel_db_toolkit.get_tools()
 ```
 
-### 12.1.2 B&B Booking Tool
+### <span class="hh-en">12.1.2 B&B Booking Tool</span> <span class="hh-vi">12.1.2 Tool đặt B&B</span>
 
 <Parallel>
 <template #en>
@@ -296,7 +294,7 @@ def check_bnb_availability(destination: str, num_rooms: int) -> List[Dict]:
     return offers
 ```
 
-### 12.1.3 ReAct Accommodation Booking Agent
+### <span class="hh-en">12.1.3 ReAct Accommodation Booking Agent</span> <span class="hh-vi">12.1.3 Agent đặt chỗ lưu trú ReAct</span>
 
 <Parallel>
 <template #en>
@@ -399,7 +397,7 @@ Dù giờ bạn đã có cả agent thông tin du lịch lẫn agent đặt ch�
 </template>
 </Parallel>
 
-## 12.2 Building a router-based Travel assistant
+## <span class="hh-en">12.2 Building a router-based Travel assistant</span> <span class="hh-vi">12.2 Xây trợ lý du lịch dùng router</span>
 
 <Parallel>
 <template #en>
@@ -418,7 +416,7 @@ Một giải pháp phổ biến và hiệu quả là đưa vào một router age
 </template>
 </Parallel>
 
-### 12.2.1 Designing the Router Agent
+### <span class="hh-en">12.2.1 Designing the Router Agent</span> <span class="hh-vi">12.2.1 Thiết kế router agent</span>
 
 <Parallel>
 <template #en>
@@ -488,7 +486,7 @@ Bằng cách cấu hình client LLM OpenAI cho câu trả lời ở định dạ
 </template>
 </Parallel>
 
-### 12.2.2 Routing Logic
+### <span class="hh-en">12.2.2 Routing Logic</span> <span class="hh-vi">12.2.2 Logic định tuyến</span>
 
 <Parallel>
 <template #en>
@@ -560,7 +558,7 @@ Nếu bạn xem kỹ triển khai trong liệt kê 12.3, bạn sẽ thấy route
 </template>
 </Parallel>
 
-### 12.2.3 Building the Multi-Agent Graph
+### <span class="hh-en">12.2.3 Building the Multi-Agent Graph</span> <span class="hh-vi">12.2.3 Xây đồ thị đa agent</span>
 
 <Parallel>
 <template #en>
@@ -627,7 +625,7 @@ Như biểu đồ trong <FigRef figs="12.1">hình 12.1</FigRef> cho thấy, đâ
 </template>
 </Parallel>
 
-### 12.2.4 Trying Out the Router Agent
+### <span class="hh-en">12.2.4 Trying Out the Router Agent</span> <span class="hh-vi">12.2.4 Dùng thử router agent</span>
 
 <Parallel>
 <template #en>
@@ -715,4 +713,3 @@ Thiết kế mô-đun, dựa trên đồ thị này là nền vững cho các wo
 
 </template>
 </Parallel>
-

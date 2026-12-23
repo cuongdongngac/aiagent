@@ -9,9 +9,7 @@ next:
   link: "/ch18/cai-sqlite-windows"
 ---
 
-# C.2 How to choose a model
-
-<p class="chapter-subtitle-vi">C.2 Cách chọn một mô hình</p>
+# <span class="hh-en">C.2 How to choose a model</span> <span class="hh-vi">C.2 Cách chọn một mô hình</span>
 
 <Parallel>
 <template #en>
@@ -54,7 +52,7 @@ Vài yếu tố chính cần cân nhắc gồm:
 </template>
 </Parallel>
 
-## C.2.1 Model Purpose
+## <span class="hh-en">C.2.1 Model Purpose</span> <span class="hh-vi">C.2.1 Mục đích mô hình</span>
 
 <Parallel>
 <template #en>
@@ -77,7 +75,7 @@ Nhiều LLM nền tảng lo được các kết hợp các chức năng này, ch
 </template>
 </Parallel>
 
-## C.2.2 Proprietary vs. Open-Source
+## <span class="hh-en">C.2.2 Proprietary vs. Open-Source</span> <span class="hh-vi">C.2.2 Độc quyền và mã nguồn mở</span>
 
 <Parallel>
 <template #en>
@@ -100,7 +98,7 @@ LangChain hỗ trợ cả mô hình độc quyền như OpenAI, Gemini và Coher
 </template>
 </Parallel>
 
-## C.2.3 Model size (Number of Parameters)
+## <span class="hh-en">C.2.3 Model size (Number of Parameters)</span> <span class="hh-vi">C.2.3 Kích thước mô hình (số tham số)</span>
 
 <Parallel>
 <template #en>
@@ -119,7 +117,7 @@ Các mô hình ngôn ngữ chênh nhau lớn về số tham số, từ hàng ngh
 </template>
 </Parallel>
 
-## C.2.4 Context Window size
+## <span class="hh-en">C.2.4 Context Window size</span> <span class="hh-vi">C.2.4 Kích thước cửa sổ ngữ cảnh</span>
 
 <Parallel>
 <template #en>
@@ -146,7 +144,7 @@ Tóm lại, dung lượng token là một lưu ý chính khi chọn LLM. Thẳng
 </template>
 </Parallel>
 
-## C.2.5 Multilingual Support
+## <span class="hh-en">C.2.5 Multilingual Support</span> <span class="hh-vi">C.2.5 Hỗ trợ đa ngôn ngữ</span>
 
 <Parallel>
 <template #en>
@@ -161,7 +159,7 @@ Khi cân nhắc một LLM cho hỗ trợ đa ngữ, điều thiết yếu là t�
 </template>
 </Parallel>
 
-## C.2.6 Accuracy vs. Speed
+## <span class="hh-en">C.2.6 Accuracy vs. Speed</span> <span class="hh-vi">C.2.6 Độ chính xác và tốc độ</span>
 
 <Parallel>
 <template #en>
@@ -184,7 +182,7 @@ Các tiến bộ trong kỹ thuật nén — bàn ở chương 10 về mô hình
 </template>
 </Parallel>
 
-## C.2.7 Cost and Hardware Requirements
+## <span class="hh-en">C.2.7 Cost and Hardware Requirements</span> <span class="hh-vi">C.2.7 Chi phí và yêu cầu phần cứng</span>
 
 <Parallel>
 <template #en>
@@ -211,7 +209,7 @@ Lựa chọn giữa LLM độc quyền và mã nguồn mở tùy mục tiêu và
 </template>
 </Parallel>
 
-## C.2.8 Task suitability (standard benchmarks)
+## <span class="hh-en">C.2.8 Task suitability (standard benchmarks)</span> <span class="hh-vi">C.2.8 Độ phù hợp tác vụ (benchmark chuẩn)</span>
 
 <Parallel>
 <template #en>
@@ -288,7 +286,7 @@ Bảng dưới đây cho một ảnh chụp các LLM hàng đầu thể hiện r
 </template>
 </Parallel>
 
-## C.2.9 Safety and Bias
+## <span class="hh-en">C.2.9 Safety and Bias</span> <span class="hh-vi">C.2.9 An toàn và thiên kiến</span>
 
 <Parallel>
 <template #en>
@@ -319,7 +317,7 @@ Tóm lại, thúc đẩy an toàn và giảm thiên kiến trong LLM đòi nỗ 
 </template>
 </Parallel>
 
-## C.2.10 A practical example
+## <span class="hh-en">C.2.10 A practical example</span> <span class="hh-vi">C.2.10 Một ví dụ thực tế</span>
 
 <Parallel>
 <template #en>
@@ -398,7 +396,7 @@ Dù Qwen2.5-Coder-32b đã được chọn làm ứng viên đầu, vẫn đáng
 </template>
 </Parallel>
 
-## C.3 A Word of Caution
+## <span class="hh-en">C.3 A Word of Caution</span> <span class="hh-vi">C.3 Lời cảnh báo</span>
 
 <Parallel>
 <template #en>
@@ -426,4 +424,3 @@ Các mô hình ngôn ngữ lớn (LLM) đã cách mạng hóa xử lý ngôn ng�
 
 </template>
 </Parallel>
-

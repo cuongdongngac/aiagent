@@ -9,9 +9,7 @@ next:
   link: "/ch19/chay-local"
 ---
 
-# Appendix E. Open-source LLMs
-
-<p class="chapter-subtitle-vi">Phụ lục E. LLM mã nguồn mở</p>
+# <span class="hh-en">Appendix E. Open-source LLMs</span> <span class="hh-vi">Phụ lục E. LLM mã nguồn mở</span>
 
 <CalloutBox type="takeaway" badge="This appendix covers · Nội dung phụ lục">
 <Parallel compact>
@@ -55,7 +53,7 @@ Cuối cùng, tôi sẽ chỉ bạn cách chuyển các hệ tóm tắt và QA �
 </template>
 </Parallel>
 
-## E.1 Benefits of open-source LLMs
+## <span class="hh-en">E.1 Benefits of open-source LLMs</span> <span class="hh-vi">E.1 Lợi ích của LLM mã nguồn mở</span>
 
 <Parallel>
 <template #en>
@@ -70,7 +68,7 @@ Mô hình ngôn ngữ lớn (LLM) mã nguồn mở cho các ưu điểm rõ về
 </template>
 </Parallel>
 
-### E.1.1 Transparency
+### <span class="hh-en">E.1.1 Transparency</span> <span class="hh-vi">E.1.1 Minh bạch</span>
 
 <Parallel>
 <template #en>
@@ -93,7 +91,7 @@ Nguồn gốc minh bạch tăng niềm tin vào tính toàn vẹn của mô hìn
 </template>
 </Parallel>
 
-### E.1.2 Privacy
+### <span class="hh-en">E.1.2 Privacy</span> <span class="hh-vi">E.1.2 Riêng tư</span>
 
 <Parallel>
 <template #en>
@@ -116,7 +114,7 @@ Khi các quy định riêng tư ngày càng chặt, LLM mở ngày càng hấp d
 </template>
 </Parallel>
 
-### E.1.3 Community driven
+### <span class="hh-en">E.1.3 Community driven</span> <span class="hh-vi">E.1.3 Cộng đồng dẫn dắt</span>
 
 <Parallel>
 <template #en>
@@ -143,7 +141,7 @@ Chọn giữa LLM độc quyền và mã nguồn mở tùy ưu tiên của bạn
 </template>
 </Parallel>
 
-### E.1.4 Cost Savings
+### <span class="hh-en">E.1.4 Cost Savings</span> <span class="hh-vi">E.1.4 Tiết kiệm chi phí</span>
 
 <Parallel>
 <template #en>
@@ -170,7 +168,7 @@ Một ưu điểm nữa của LLM mở là khả năng fine-tune chúng qua hu�
 </template>
 </Parallel>
 
-## E.2 Popular open-source LLMs
+## <span class="hh-en">E.2 Popular open-source LLMs</span> <span class="hh-vi">E.2 Các LLM mã nguồn mở phổ biến</span>
 
 <Parallel>
 <template #en>

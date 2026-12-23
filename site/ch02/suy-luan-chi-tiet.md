@@ -9,11 +9,9 @@ next:
   link: "/ch02/cau-truc-prompt"
 ---
 
-# Reasoning in Detail
+# <span class="hh-en">Reasoning in Detail</span> <span class="hh-vi">Suy luận chi tiết</span>
 
-<p class="chapter-subtitle-vi">Suy luận chi tiết</p>
-
-## 2.5 Reasoning in detail
+## <span class="hh-en">2.5 Reasoning in detail</span> <span class="hh-vi">2.5 Suy luận chi tiết</span>
 
 <Parallel>
 <template #en>
@@ -28,7 +26,7 @@ Khi phát triển ứng dụng LLM, nhất là những ứng dụng đòi hỏi 
 </template>
 </Parallel>
 
-### 2.5.1 One-shot learning
+### <span class="hh-en">2.5.1 One-shot learning</span> <span class="hh-vi">2.5.1 Học one-shot</span>
 
 <Parallel>
 <template #en>
@@ -75,7 +73,7 @@ Tiếc là dù đã dùng one-shot learning, vấn đề vẫn còn. Vì vậy t
 </template>
 </Parallel>
 
-### 2.5.2 Two-shot learning
+### <span class="hh-en">2.5.2 Two-shot learning</span> <span class="hh-vi">2.5.2 Học two-shot</span>
 
 <Parallel>
 <template #en>
@@ -134,7 +132,7 @@ Sau thêm một lần thất bại, tôi đã thử các hướng khác và tìm
 </template>
 </Parallel>
 
-### 2.5.3 Providing steps
+### <span class="hh-en">2.5.3 Providing steps</span> <span class="hh-vi">2.5.3 Cung cấp các bước</span>
 
 <Parallel>
 <template #en>
@@ -277,7 +275,7 @@ Tôi thấy thú vị khi chia sẻ một ví dụ giờ đã không còn đúng
 </template>
 </Parallel>
 
-### 2.5.4 Few-shot learning
+### <span class="hh-en">2.5.4 Few-shot learning</span> <span class="hh-vi">2.5.4 Học few-shot</span>
 
 <Parallel>
 <template #en>
@@ -437,7 +435,7 @@ Có thể bạn đã quen với một "trò chơi phân loại số" tương t�
 
 </CalloutBox>
 
-### 2.5.5 Implementing few-shot learning with LangChain
+### <span class="hh-en">2.5.5 Implementing few-shot learning with LangChain</span> <span class="hh-vi">2.5.5 Cài đặt học few-shot bằng LangChain</span>
 
 <Parallel>
 <template #en>
@@ -664,7 +662,7 @@ Trước khi kết thúc mục này, tôi muốn giới thiệu với bạn mộ
 </template>
 </Parallel>
 
-### 2.5.6 Chain of Thought (CoT)
+### <span class="hh-en">2.5.6 Chain of Thought (CoT)</span> <span class="hh-vi">2.5.6 Chuỗi suy nghĩ (Chain of Thought, CoT)</span>
 
 <Parallel>
 <template #en>

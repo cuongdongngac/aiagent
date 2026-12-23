@@ -9,9 +9,7 @@ next:
   link: "/ch07/nap-du-lieu"
 ---
 
-# Chapter 7: Q&A Chatbots with LangChain and LangSmith
-
-<p class="chapter-subtitle-vi">Chatbot hỏi đáp với LangChain và LangSmith</p>
+# <span class="hh-en">Chapter 7: Q&A Chatbots with LangChain and LangSmith</span> <span class="hh-vi">Chương 7: Chatbot hỏi đáp với LangChain và LangSmith</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -59,7 +57,7 @@ Trước khi bắt tay cài đặt chatbot bằng LangChain, ta hãy ôn lại c
 </template>
 </Parallel>
 
-## 7.1 LangChain object model for Q&A chatbots
+## <span class="hh-en">7.1 LangChain object model for Q&A chatbots</span> <span class="hh-vi">7.1 Mô hình đối tượng LangChain cho chatbot hỏi đáp</span>
 
 <Parallel>
 <template #en>
@@ -92,7 +90,7 @@ Ta hãy xem xét kỹ từng nhóm thành phần này.
 </template>
 </Parallel>
 
-### 7.1.1 Content Ingestion (Indexing) Stage
+### <span class="hh-en">7.1.1 Content Ingestion (Indexing) Stage</span> <span class="hh-vi">7.1.1 Giai đoạn nạp nội dung (đánh chỉ mục)</span>
 
 <Parallel>
 <template #en>
@@ -171,7 +169,7 @@ Dưới đây là cách các lớp LangChain tương tác trong lúc nạp nội
 </template>
 </Parallel>
 
-### 7.1.2 Q&A (Retrieval and Generation) Stage
+### <span class="hh-en">7.1.2 Q&A (Retrieval and Generation) Stage</span> <span class="hh-vi">7.1.2 Giai đoạn hỏi đáp (truy hồi và sinh)</span>
 
 <Parallel>
 <template #en>

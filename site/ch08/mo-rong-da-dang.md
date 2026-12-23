@@ -9,9 +9,7 @@ next:
   link: "/ch09/rewrite-retrieve-read"
 ---
 
-# 8.5 Granular Chunk Expansion
-
-<p class="chapter-subtitle-vi">Mở rộng chunk mịn</p>
+# <span class="hh-en">8.5 Granular Chunk Expansion</span> <span class="hh-vi">8.5 Mở rộng chunk mịn</span>
 
 <Parallel>
 <template #en>
@@ -48,7 +46,7 @@ Kỹ thuật này có thể triển khai dễ dàng bằng `MultiVectorRetriever
 </template>
 </Parallel>
 
-### Setting Up the MultiVectorRetriever for Chunk Expansion
+### <span class="hh-en">Setting Up the MultiVectorRetriever for Chunk Expansion</span> <span class="hh-vi">Thiết lập MultiVectorRetriever để mở rộng chunk</span>
 
 <Parallel>
 <template #en>
@@ -94,7 +92,7 @@ multi_vector_retriever = MultiVectorRetriever(  # E
 )
 ```
 
-### Ingesting Granular and Expanded Chunks
+### <span class="hh-en">Ingesting Granular and Expanded Chunks</span> <span class="hh-vi">Nạp chunk mịn và chunk mở rộng</span>
 
 <Parallel>
 <template #en>
@@ -158,7 +156,7 @@ for destination_url in uk_destination_urls:
     multi_vector_retriever.docstore.mset(expanded_chunk_store_items)  # L
 ```
 
-### Performing a Search Using the MultiVectorRetriever
+### <span class="hh-en">Performing a Search Using the MultiVectorRetriever</span> <span class="hh-vi">Tìm kiếm bằng MultiVectorRetriever</span>
 
 <Parallel>
 <template #en>
@@ -194,7 +192,7 @@ Tài liệu đầu tiên lấy được sẽ gồm nội dung từ các chunk xu
 Document(page_content="Buses only serve designated stops when in towns; other [...]")
 ```
 
-### Comparing with Direct Semantic Search on Granular Chunks
+### <span class="hh-en">Comparing with Direct Semantic Search on Granular Chunks</span> <span class="hh-vi">Đối chiếu với tìm kiếm ngữ nghĩa trực tiếp trên chunk mịn</span>
 
 <Parallel>
 <template #en>
@@ -248,7 +246,7 @@ Mở rộng chunk là cách cải thiện hiệu quả của embedding mịn b�
 </template>
 </Parallel>
 
-## 8.6 Semi-Structured Content
+## <span class="hh-en">8.6 Semi-Structured Content</span> <span class="hh-vi">8.6 Nội dung bán cấu trúc</span>
 
 <Parallel>
 <template #en>
@@ -289,7 +287,7 @@ Khi tìm kiếm trúng embedding của bản tóm tắt bảng, toàn văn bản
 </template>
 </Parallel>
 
-## 8.7 Multi-Modal RAG
+## <span class="hh-en">8.7 Multi-Modal RAG</span> <span class="hh-vi">8.7 RAG đa phương thức</span>
 
 <Parallel>
 <template #en>
@@ -334,7 +332,7 @@ Cuốn sách này không bàn RAG đa phương thức chi tiết, vì đây là 
 </template>
 </Parallel>
 
-## 8.8 Summary
+## <span class="hh-en">8.8 Summary</span> <span class="hh-vi">8.8 Tổng kết</span>
 
 <Parallel compact>
 <template #en>

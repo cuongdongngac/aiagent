@@ -9,11 +9,9 @@ next:
   link: "/ch06/rag-tu-dau"
 ---
 
-# Vector Stores
+# <span class="hh-en">Vector Stores</span> <span class="hh-vi">Kho vector</span>
 
-<p class="chapter-subtitle-vi">Kho vector</p>
-
-## 6.2 Vector Stores
+## <span class="hh-en">6.2 Vector Stores</span> <span class="hh-vi">6.2 Kho vector</span>
 
 <Parallel>
 <template #en>
@@ -28,7 +26,7 @@ Tôi đã nhắc tới vector store vài lần nhưng chỉ thoáng qua. Trong m
 </template>
 </Parallel>
 
-### 6.2.1 What's a Vector Store?
+### <span class="hh-en">6.2.1 What's a Vector Store?</span> <span class="hh-vi">6.2.1 Kho vector là gì?</span>
 
 <Parallel>
 <template #en>
@@ -47,7 +45,7 @@ Công dụng chính của vector store trong ứng dụng LLM và ML là lưu em
 </template>
 </Parallel>
 
-### 6.2.2 How Do Vector Stores Work?
+### <span class="hh-en">6.2.2 How Do Vector Stores Work?</span> <span class="hh-vi">6.2.2 Kho vector hoạt động thế nào?</span>
 
 <Parallel>
 <template #en>
@@ -100,7 +98,7 @@ Milvus ban đầu xây cho embedding ảnh, nơi vector thể hiện ý nghĩa c
 </template>
 </Parallel>
 
-### 6.2.3 Vector Libraries vs. Vector Databases
+### <span class="hh-en">6.2.3 Vector Libraries vs. Vector Databases</span> <span class="hh-vi">6.2.3 Thư viện vector và cơ sở dữ liệu vector</span>
 
 <Parallel>
 <template #en>
@@ -139,7 +137,7 @@ Cơ sở dữ liệu vector sớm đưa thêm các tính năng như bộ nhớ �
 </template>
 </Parallel>
 
-### 6.2.4 Most Popular Vector Stores
+### <span class="hh-en">6.2.4 Most Popular Vector Stores</span> <span class="hh-vi">6.2.4 Các kho vector phổ biến nhất</span>
 
 <Parallel>
 <template #en>
@@ -190,7 +188,7 @@ Lập một bảng tóm tắt đặc điểm các vector store phổ biến nh�
 </template>
 </Parallel>
 
-### 6.2.5 Storing Text and Performing a Semantic Search Using Chroma
+### <span class="hh-en">6.2.5 Storing Text and Performing a Semantic Search Using Chroma</span> <span class="hh-vi">6.2.5 Lưu văn bản và tìm kiếm ngữ nghĩa bằng Chroma</span>
 
 <Parallel>
 <template #en>
@@ -513,7 +511,7 @@ Mục này đã cho bạn thoáng thấy những gì làm được với Chroma.
 </template>
 </Parallel>
 
-### Instantiating ChromaDB in Different Ways
+### <span class="hh-en">Instantiating ChromaDB in Different Ways</span> <span class="hh-vi">Khởi tạo ChromaDB theo nhiều cách</span>
 
 <Parallel>
 <template #en>

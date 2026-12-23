@@ -9,9 +9,7 @@ next:
   link: "/ch13/xay-dung-mcp-server"
 ---
 
-# 12.3 Handling Multi-Agent Requests with a Supervisor
-
-<p class="chapter-subtitle-vi">Xử lý yêu cầu đa agent bằng supervisor</p>
+# <span class="hh-en">12.3 Handling Multi-Agent Requests with a Supervisor</span> <span class="hh-vi">12.3 Xử lý yêu cầu đa agent bằng supervisor</span>
 
 <Parallel>
 <template #en>
@@ -38,7 +36,7 @@ Với thiết kế router trước, câu hỏi như vậy không thể trả l�
 </template>
 </Parallel>
 
-### 12.3.1 The Supervisor Pattern: An Agent of Agents
+### <span class="hh-en">12.3.1 The Supervisor Pattern: An Agent of Agents</span> <span class="hh-vi">12.3.1 Mẫu supervisor: agent của các agent</span>
 
 <Parallel>
 <template #en>
@@ -176,7 +174,7 @@ Như các thiết kế trước, chỉ cần cập nhật vòng lặp chat để
 result = travel_assistant.invoke(state)
 ```
 
-### 12.3.2 From "One-Way" to "Return Ticket" Interactions
+### <span class="hh-en">12.3.2 From "One-Way" to "Return Ticket" Interactions</span> <span class="hh-vi">12.3.2 Từ tương tác "một chiều" sang "khứ hồi"</span>
 
 <Parallel>
 <template #en>
@@ -217,7 +215,7 @@ Kiến trúc dẫn bởi Supervisor này mở một tầm cộng tác đa agent 
 </template>
 </Parallel>
 
-### 12.3.3 Trying out the Supervisor agent
+### <span class="hh-en">12.3.3 Trying out the Supervisor agent</span> <span class="hh-vi">12.3.3 Dùng thử supervisor agent</span>
 
 <Parallel>
 <template #en>
@@ -306,7 +304,7 @@ Việc này cho thấy trợ lý du lịch dùng supervisor đã phối hợp đ
 </template>
 </Parallel>
 
-## 12.4 Summary
+## <span class="hh-en">12.4 Summary</span> <span class="hh-vi">12.4 Tổng kết</span>
 
 <Parallel compact>
 <template #en>

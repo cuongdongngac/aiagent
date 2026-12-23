@@ -9,11 +9,9 @@ next:
   link: "/ch07/langsmith-retrievalqa"
 ---
 
-# Chatbot Memory of Message History
+# <span class="hh-en">Chatbot Memory of Message History</span> <span class="hh-vi">Bộ nhớ lịch sử tin nhắn của chatbot</span>
 
-<p class="chapter-subtitle-vi">Bộ nhớ lịch sử tin nhắn của chatbot</p>
-
-## 7.4 Chatbot memory of message history
+## <span class="hh-en">7.4 Chatbot memory of message history</span> <span class="hh-vi">7.4 Bộ nhớ lịch sử tin nhắn của chatbot</span>
 
 <Parallel>
 <template #en>
@@ -96,7 +94,7 @@ Trước hết, ta nên sửa prompt để gồm cả lịch sử tin nhắn.
 </template>
 </Parallel>
 
-### 7.4.1 Amending the Prompt
+### <span class="hh-en">7.4.1 Amending the Prompt</span> <span class="hh-vi">7.4.1 Sửa đổi prompt</span>
 
 <Parallel>
 <template #en>
@@ -221,7 +219,7 @@ Bạn đã biết cách đưa câu hỏi mới và context mới lấy: vẫn nh
 </template>
 </Parallel>
 
-### 7.4.2 Updating the Chat Message History
+### <span class="hh-en">7.4.2 Updating the Chat Message History</span> <span class="hh-vi">7.4.2 Cập nhật lịch sử tin nhắn chat</span>
 
 <Parallel>
 <template #en>
@@ -306,7 +304,7 @@ Bạn sẽ chèn nó vào prompt mỗi khi người dùng hỏi câu mới.
 </template>
 </Parallel>
 
-### 7.4.3 Feeding the Chat History to the RAG Chain
+### <span class="hh-en">7.4.3 Feeding the Chat History to the RAG Chain</span> <span class="hh-vi">7.4.3 Nạp lịch sử chat vào chain RAG</span>
 
 <Parallel>
 <template #en>
@@ -341,7 +339,7 @@ Trong thiết lập này, tham số prompt chat_history_messages được đưa 
 </template>
 </Parallel>
 
-### 7.4.4 Putting Everything Together
+### <span class="hh-en">7.4.4 Putting Everything Together</span> <span class="hh-vi">7.4.4 Ghép mọi thứ lại</span>
 
 <Parallel>
 <template #en>

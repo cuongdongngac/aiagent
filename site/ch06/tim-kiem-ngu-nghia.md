@@ -9,9 +9,7 @@ next:
   link: "/ch06/vector-store"
 ---
 
-# Chapter 6: RAG Fundamentals with Chroma DB
-
-<p class="chapter-subtitle-vi">Nền tảng RAG với Chroma DB</p>
+# <span class="hh-en">Chapter 6: RAG Fundamentals with Chroma DB</span> <span class="hh-vi">Chương 6: Nền tảng RAG với Chroma DB</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -57,7 +55,7 @@ Kết thúc chương này, bạn sẽ đã cài đặt một kiến trúc RAG c�
 </template>
 </Parallel>
 
-## 6.1 Semantic Search
+## <span class="hh-en">6.1 Semantic Search</span> <span class="hh-vi">6.1 Tìm kiếm ngữ nghĩa</span>
 
 <Parallel>
 <template #en>
@@ -106,7 +104,7 @@ Trước khi lặn vào code, tôi muốn bạn hiểu rõ kiến trúc của ch
 </template>
 </Parallel>
 
-### 6.1.1 A Basic Q&A Chatbot Over a Single Document
+### <span class="hh-en">6.1.1 A Basic Q&A Chatbot Over a Single Document</span> <span class="hh-vi">6.1.1 Chatbot hỏi đáp cơ bản trên một tài liệu</span>
 
 <Parallel>
 <template #en>
@@ -472,7 +470,7 @@ Giờ ta hãy sang một use case phức tạp hơn.
 </template>
 </Parallel>
 
-### 6.1.2 A More Complex Q&A Chatbot Over a Knowledge Base
+### <span class="hh-en">6.1.2 A More Complex Q&A Chatbot Over a Knowledge Base</span> <span class="hh-vi">6.1.2 Chatbot hỏi đáp phức tạp hơn trên kho tri thức</span>
 
 <Parallel>
 <template #en>
@@ -525,7 +523,7 @@ Giờ bạn hẳn thắc mắc: làm sao nối chatbot ChatGPT (hay Gemini chat,
 </template>
 </Parallel>
 
-### 6.1.3 The RAG Design Pattern
+### <span class="hh-en">6.1.3 The RAG Design Pattern</span> <span class="hh-vi">6.1.3 Mẫu thiết kế RAG</span>
 
 <Parallel>
 <template #en>

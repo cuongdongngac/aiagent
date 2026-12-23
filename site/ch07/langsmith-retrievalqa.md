@@ -9,11 +9,9 @@ next:
   link: "/ch08/cai-thien-do-chinh-xac"
 ---
 
-# Tracing with LangSmith and RetrievalQA
+# <span class="hh-en">Tracing with LangSmith and RetrievalQA</span> <span class="hh-vi">Truy vết bằng LangSmith và RetrievalQA</span>
 
-<p class="chapter-subtitle-vi">Truy vết bằng LangSmith và RetrievalQA</p>
-
-## 7.5 Tracing Execution with LangSmith
+## <span class="hh-en">7.5 Tracing Execution with LangSmith</span> <span class="hh-vi">7.5 Truy vết thực thi bằng LangSmith</span>
 
 <Parallel>
 <template #en>
@@ -138,7 +136,7 @@ Xong các bước này, LangSmith sẽ đã ghi lại thông tin tracing cho l�
 </template>
 </Parallel>
 
-### 7.5.1 Inspecting the LangSmith Traces
+### <span class="hh-en">7.5.1 Inspecting the LangSmith Traces</span> <span class="hh-vi">7.5.1 Xem xét trace LangSmith</span>
 
 <Parallel>
 <template #en>
@@ -245,7 +243,7 @@ Trước khi khép chương, tôi muốn nhắc tới một lớp LangChain hữ
 </template>
 </Parallel>
 
-## 7.6 Creating a Q&A Chain with RetrievalQA
+## <span class="hh-en">7.6 Creating a Q&A Chain with RetrievalQA</span> <span class="hh-vi">7.6 Tạo chain hỏi đáp bằng RetrievalQA</span>
 
 <Parallel>
 <template #en>
@@ -367,7 +365,7 @@ Hãy tham khảo tài liệu chính thức để biết thêm thông tin về th
 
 </CalloutBox>
 
-## 7.7 Summary
+## <span class="hh-en">7.7 Summary</span> <span class="hh-vi">7.7 Tổng kết</span>
 
 <Parallel>
 <template #en>

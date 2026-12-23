@@ -50,6 +50,36 @@ function stripInlineCode(md) {
   return md.replace(/`[^`\n]+`/g, (m) => ' '.repeat(m.length));
 }
 
+function stripFrontmatter(md) {
+  const lines = md.split('\n');
+  if (lines[0].trim() !== '---') return md;
+  const end = lines.findIndex((ln, i) => i > 0 && ln.trim() === '---');
+  if (end < 0) return md;
+  return lines.slice(end + 1).join('\n');
+}
+
+// 0. Check every sidebar/doc link in config resolves to a real page
+{
+  const configSrc = fs.readFileSync(path.join(siteDir, '.vitepress', 'config.mts'), 'utf8');
+  const linkRegex = /link:\s*['"]([^'"]+)['"]/g;
+  let lm;
+  const seenLinks = new Set();
+  while ((lm = linkRegex.exec(configSrc)) !== null) {
+    const link = lm[1];
+    if (!link.startsWith('/') || seenLinks.has(link)) continue;
+    seenLinks.add(link);
+    const clean = link.split('#')[0].replace(/\/$/, '');
+    const candidates = [
+      path.join(siteDir, `${clean}.md`),
+      path.join(siteDir, clean, 'index.md'),
+      clean === '' ? path.join(siteDir, 'index.md') : null,
+    ].filter(Boolean);
+    if (!candidates.some((c) => fs.existsSync(c))) {
+      errors.push(`[Dead Sidebar Link] config.mts: link "${link}" has no matching .md file`);
+    }
+  }
+}
+
 const chapterDirs = fs
   .readdirSync(siteDir, { withFileTypes: true })
   .filter((d) => d.isDirectory() && /^ch\d+$/i.test(d.name))
@@ -126,6 +156,27 @@ for (const chDir of chapterDirs) {
       errors.push(
         `[LaTeX Env Mismatch] ${relPath}: \\begin=${beginEnvs.length}, \\end=${endEnvs.length}`
       );
+    }
+
+    // 5. Check headings are bilingual (hh-en + hh-vi spans) and the obsolete
+    // chapter-subtitle-vi paragraphs are gone
+    if (noCode.includes('chapter-subtitle-vi')) {
+      errors.push(`[Subtitle Leftover] ${relPath}: chapter-subtitle-vi must move into the H1 spans`);
+    }
+    const bodyLines = stripInlineCode(stripFencedCode(stripFrontmatter(raw))).split('\n');
+    let totalHeadings = 0;
+    bodyLines.forEach((ln, idx) => {
+      const hm = ln.match(/^(#{1,3})\s+(.+?)\s*$/);
+      if (!hm) return;
+      totalHeadings++;
+      if (!hm[2].includes('class="hh-en"') || !hm[2].includes('class="hh-vi"')) {
+        errors.push(
+          `[Heading Not Bilingual] ${relPath}:${idx + 1}: ${hm[1]} headings need hh-en + hh-vi spans`
+        );
+      }
+    });
+    if (totalHeadings === 0) {
+      warnings.push(`[No Headings] ${relPath}: no #/##/### headings found`);
     }
   }
 }

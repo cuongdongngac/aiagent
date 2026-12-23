@@ -9,9 +9,7 @@ next:
   link: "/ch11/agent-mot-cong-cu"
 ---
 
-# 10.7 Retrieval Post-Processing
-
-<p class="chapter-subtitle-vi">Hậu xử lý truy hồi</p>
+# <span class="hh-en">10.7 Retrieval Post-Processing</span> <span class="hh-vi">10.7 Hậu xử lý truy hồi</span>
 
 <Parallel>
 <template #en>
@@ -44,7 +42,7 @@ Trong các mục sau, tôi sẽ giới thiệu vài kỹ thuật hậu xử lý 
 </template>
 </Parallel>
 
-## 10.7.1 Similarity Postprocessor
+## <span class="hh-en">10.7.1 Similarity Postprocessor</span> <span class="hh-vi">10.7.1 Bộ hậu xử lý tương đồng</span>
 
 <Parallel>
 <template #en>
@@ -99,7 +97,7 @@ Việc này chỉ lấy các tài liệu có điểm tương đồng trên ngư�
 </template>
 </Parallel>
 
-## 10.7.2 Keyword Postprocessors
+## <span class="hh-en">10.7.2 Keyword Postprocessors</span> <span class="hh-vi">10.7.2 Bộ hậu xử lý từ khóa</span>
 
 <Parallel>
 <template #en>
@@ -137,7 +135,7 @@ Code này lọc chunk để chỉ giữ những chunk chứa required_keywords v
 </template>
 </Parallel>
 
-## 10.7.3 Time Weighting
+## <span class="hh-en">10.7.3 Time Weighting</span> <span class="hh-vi">10.7.3 Trọng số thời gian</span>
 
 <Parallel>
 <template #en>
@@ -206,7 +204,7 @@ This adjusted score allows recent, relevant content to rank higher, ensuring mor
 </template>
 </Parallel>
 
-## 10.7.4 RAG Fusion (Reciprocal Rank Fusion)
+## <span class="hh-en">10.7.4 RAG Fusion (Reciprocal Rank Fusion)</span> <span class="hh-vi">10.7.4 RAG Fusion (hợp nhất hạng đảo)</span>
 
 <Parallel>
 <template #en>
@@ -274,7 +272,7 @@ At a high level, implementing RAG fusion involves generating multiple queries, a
 </template>
 </Parallel>
 
-### Generating Multiple Queries
+### <span class="hh-en">Generating Multiple Queries</span> <span class="hh-vi">Sinh đa truy vấn</span>
 
 <Parallel>
 <template #en>
@@ -350,7 +348,7 @@ Giờ đã sinh được đa truy vấn, bước tiếp là triển khai một c
 </template>
 </Parallel>
 
-### Reciprocal Rank Fusion Algorithm
+### <span class="hh-en">Reciprocal Rank Fusion Algorithm</span> <span class="hh-vi">Thuật toán hợp nhất hạng đảo</span>
 
 <Parallel>
 <template #en>
@@ -435,7 +433,7 @@ Bước cuối là tích hợp chain truy hồi RAG Fusion này vào một chain
 </template>
 </Parallel>
 
-### Incorporating RAG Fusion into the RAG Chain
+### <span class="hh-en">Incorporating RAG Fusion into the RAG Chain</span> <span class="hh-vi">Đưa RAG Fusion vào chain RAG</span>
 
 <Parallel>
 <template #en>
@@ -544,7 +542,7 @@ Chúc mừng! Bạn đã hoàn thành một hướng dẫn toàn diện về cá
 </template>
 </Parallel>
 
-## 10.8 Summary
+## <span class="hh-en">10.8 Summary</span> <span class="hh-vi">10.8 Tổng kết</span>
 
 <Parallel compact>
 <template #en>
@@ -582,4 +580,3 @@ Chúc mừng! Bạn đã hoàn thành một hướng dẫn toàn diện về cá
 
 </template>
 </Parallel>
-

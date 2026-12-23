@@ -268,8 +268,6 @@ export default defineConfig({
             { text: bi('Chạy LLM cục bộ', 'Running LLMs Locally'), link: '/ch19/chay-local' },
             { text: bi('Engine suy luận (1)', 'Local Inference Engines (1)'), link: '/ch19/engine-suy-luan-1' },
             { text: bi('Engine suy luận (2)', 'Local Inference Engines (2)'), link: '/ch19/engine-suy-luan-2' },
-            { text: bi('Engine suy luận (3)', 'Local Inference Engines (3)'), link: '/ch19/engine-suy-luan-3' },
-            { text: bi('HuggingFace và engine tóm tắt', 'HuggingFace and Local Engine'), link: '/ch19/huggingface-tom-tat' },
           ],
         },
       ],

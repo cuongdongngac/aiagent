@@ -9,9 +9,7 @@ next:
   link: "/ch11/ghep-do-thi"
 ---
 
-# Chapter 11: Building Tool-Based Agents with LangGraph
-
-<p class="chapter-subtitle-vi">Xây agent dùng tool bằng LangGraph</p>
+# <span class="hh-en">Chapter 11: Building Tool-Based Agents with LangGraph</span> <span class="hh-vi">Chương 11: Xây agent dùng tool bằng LangGraph</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -69,7 +67,7 @@ Ta hãy lặn vào — còn nhiều điều để khám phá.
 </template>
 </Parallel>
 
-## 11.1 Starting Simple: Building a Single-Tool Travel Info Agent
+## <span class="hh-en">11.1 Starting Simple: Building a Single-Tool Travel Info Agent</span> <span class="hh-vi">11.1 Bắt đầu đơn giản: xây agent thông tin du lịch một tool</span>
 
 <Parallel>
 <template #en>
@@ -88,7 +86,7 @@ Nếu bạn đã theo các chương RAG (Retrieval-Augmented Generation) nâng c
 </template>
 </Parallel>
 
-### 11.1.1 Project Setup
+### <span class="hh-en">11.1.1 Project Setup</span> <span class="hh-vi">11.1.1 Thiết lập dự án</span>
 
 <Parallel>
 <template #en>
@@ -103,7 +101,7 @@ Ta hãy dựng một project Python mới bằng VS Code (cách này cũng chạ
 </template>
 </Parallel>
 
-### Create a virtual environment and install dependencies
+### <span class="hh-en">Create a virtual environment and install dependencies</span> <span class="hh-vi">Tạo môi trường ảo và cài dependency</span>
 
 <Parallel>
 <template #en>
@@ -158,7 +156,7 @@ Môi trường project của bạn giờ đã sẵn sàng để phát triển.
 </template>
 </Parallel>
 
-### Add your OpenAI API key
+### <span class="hh-en">Add your OpenAI API key</span> <span class="hh-vi">Thêm OpenAI API key</span>
 
 <Parallel>
 <template #en>
@@ -177,7 +175,7 @@ Hãy tạo một file .env trong thư mục gốc project và thêm OpenAI API k
 OPENAI_API_KEY=<Your OPENAI_API_KEY>
 ```
 
-### Configure VS Code debugging
+### <span class="hh-en">Configure VS Code debugging</span> <span class="hh-vi">Cấu hình debug VS Code</span>
 
 <Parallel>
 <template #en>
@@ -232,7 +230,7 @@ Code trong các ví dụ này cố ý đơn giản hóa để tập trung vào c
 </template>
 </Parallel>
 
-### 11.1.2 Loading Environment Variables
+### <span class="hh-en">11.1.2 Loading Environment Variables</span> <span class="hh-vi">11.1.2 Tải biến môi trường</span>
 
 <Parallel>
 <template #en>
@@ -257,7 +255,7 @@ from dotenv import load_dotenv
 load_dotenv()  # A
 ```
 
-### 11.1.3 Preparing the Travel Information Vector Store
+### <span class="hh-en">11.1.3 Preparing the Travel Information Vector Store</span> <span class="hh-vi">11.1.3 Chuẩn bị kho vector thông tin du lịch</span>
 
 <Parallel>
 <template #en>
@@ -335,7 +333,7 @@ Thiết lập này bắt đầu bằng việc định nghĩa một danh sách đ
 </template>
 </Parallel>
 
-## 11.2 Enabling Agents to Call Tools
+## <span class="hh-en">11.2 Enabling Agents to Call Tools</span> <span class="hh-vi">11.2 Cho phép agent gọi tool</span>
 
 <Parallel>
 <template #en>
@@ -350,7 +348,7 @@ Giờ vector store retriever đã sẵn sàng, bước tiếp là phơi năng l�
 </template>
 </Parallel>
 
-### 11.2.1 From Function Calling to Tool Calling
+### <span class="hh-en">11.2.1 From Function Calling to Tool Calling</span> <span class="hh-vi">11.2.1 Từ gọi hàm sang gọi tool</span>
 
 <Parallel>
 <template #en>
@@ -407,7 +405,7 @@ Với sự ra đời của OpenAI Responses API, chuyển đổi từ function c
 </template>
 </Parallel>
 
-### 11.2.2 How Tool Calling Works with LLMs
+### <span class="hh-en">11.2.2 How Tool Calling Works with LLMs</span> <span class="hh-vi">11.2.2 Gọi tool hoạt động thế nào với LLM</span>
 
 <Parallel>
 <template #en>
@@ -456,7 +454,7 @@ Hàm trang trí này — search_travel_info() — giờ được nhận là mộ
 </template>
 </Parallel>
 
-### 11.2.3 Registering Tools with the LLM
+### <span class="hh-en">11.2.3 Registering Tools with the LLM</span> <span class="hh-vi">11.2.3 Đăng ký tool với LLM</span>
 
 <Parallel>
 <template #en>
@@ -475,7 +473,7 @@ Với sự ra đời của OpenAI Responses API, cách đăng ký tool (và hàm
 </template>
 </Parallel>
 
-### Example: Manual Tool Registration with OpenAI API
+### <span class="hh-en">Example: Manual Tool Registration with OpenAI API</span> <span class="hh-vi">Ví dụ: Đăng ký tool thủ công bằng OpenAI API</span>
 
 <Parallel>
 <template #en>
@@ -537,7 +535,7 @@ Trong ví dụ này, bạn định nghĩa tường minh metadata và tham số c
 </template>
 </Parallel>
 
-### Registering Tools in LangChain
+### <span class="hh-en">Registering Tools in LangChain</span> <span class="hh-vi">Đăng ký tool trong LangChain</span>
 
 <Parallel>
 <template #en>
@@ -593,7 +591,7 @@ Nếu bạn dùng mô hình khác OpenAI hay không muốn dùng Responses API, 
 </template>
 </Parallel>
 
-### 11.2.4 Agent State: Tracking the Conversation
+### <span class="hh-en">11.2.4 Agent State: Tracking the Conversation</span> <span class="hh-vi">11.2.4 State agent: theo dõi hội thoại</span>
 
 <Parallel>
 <template #en>
@@ -626,7 +624,7 @@ Here, AgentState only contains the sequence of messages exchanged between the us
 </template>
 </Parallel>
 
-### 11.2.5 Executing Tool Calls
+### <span class="hh-en">11.2.5 Executing Tool Calls</span> <span class="hh-vi">11.2.5 Thực thi gọi tool</span>
 
 <Parallel>
 <template #en>
@@ -698,7 +696,7 @@ Dù tôi đã chỉ bạn cách tự triển khai tool calling từ đầu để
 </template>
 </Parallel>
 
-### The Built-in ToolNode Class
+### <span class="hh-en">The Built-in ToolNode Class</span> <span class="hh-vi">Lớp ToolNode dựng sẵn</span>
 
 <Parallel>
 <template #en>
@@ -734,7 +732,7 @@ Giờ bạn đã hiểu việc chạy tool được quản lý ra sao, ta hãy k
 </template>
 </Parallel>
 
-### 11.2.6 The LLM Node: Coordinating Reasoning and Action
+### <span class="hh-en">11.2.6 The LLM Node: Coordinating Reasoning and Action</span> <span class="hh-vi">11.2.6 Node LLM: điều phối suy luận và hành động</span>
 
 <Parallel>
 <template #en>
@@ -784,4 +782,3 @@ Mô hình trả về hoặc một AIMessage với đáp án cuối trong trườ
 
 </template>
 </Parallel>
-

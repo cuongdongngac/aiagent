@@ -9,9 +9,7 @@ next:
   link: "/ch15/trai-nghiem-langchain"
 ---
 
-# 14.3 Beyond this chapter
-
-<p class="chapter-subtitle-vi">Xa hơn chương này</p>
+# <span class="hh-en">14.3 Beyond this chapter</span> <span class="hh-vi">14.3 Xa hơn chương này</span>
 
 <Parallel>
 <template #en>
@@ -30,7 +28,7 @@ Vài mảng trong đó đã được nhắc qua trong sách nhưng chưa khám p
 </template>
 </Parallel>
 
-## 14.3.1 Long-term user and application memory
+## <span class="hh-en">14.3.1 Long-term user and application memory</span> <span class="hh-vi">14.3.1 Bộ nhớ dài hạn cho người dùng và ứng dụng</span>
 
 <Parallel>
 <template #en>
@@ -79,7 +77,7 @@ Bảng 14.1 tóm tắt các loại bộ nhớ mà hệ agent AI của bạn có 
 </template>
 </Parallel>
 
-## 14.3.2 Human-in-the-loop (HITL)
+## <span class="hh-en">14.3.2 Human-in-the-loop (HITL)</span> <span class="hh-vi">14.3.2 Con người trong vòng lặp (HITL)</span>
 
 <Parallel>
 <template #en>
@@ -110,7 +108,7 @@ Trong các triển khai production đầu, HITL đặc biệt quý: nó giúp b�
 </template>
 </Parallel>
 
-## 14.3.3 Post-model guardrails
+## <span class="hh-en">14.3.3 Post-model guardrails</span> <span class="hh-vi">14.3.3 Guardrail sau mô hình</span>
 
 <Parallel>
 <template #en>
@@ -143,7 +141,7 @@ Guardrail sau mô hình đóng vai trò lưới an toàn cuối, bắt các ca �
 </template>
 </Parallel>
 
-## 14.3.4 Evaluation of AI agents and applications
+## <span class="hh-en">14.3.4 Evaluation of AI agents and applications</span> <span class="hh-vi">14.3.4 Đánh giá AI agent và ứng dụng</span>
 
 <Parallel>
 <template #en>
@@ -180,7 +178,7 @@ Trang bị cho agent bộ nhớ và guardrail là một mốc quan trọng, như
 </template>
 </Parallel>
 
-## 14.3.5 Deployment on LangGraph Platform and Open Agent Platform (OAP)
+## <span class="hh-en">14.3.5 Deployment on LangGraph Platform and Open Agent Platform (OAP)</span> <span class="hh-vi">14.3.5 Triển khai trên LangGraph Platform và Open Agent Platform (OAP)</span>
 
 <Parallel>
 <template #en>
@@ -211,7 +209,7 @@ Cùng nhau, các đường triển khai này cho một dải liên tục mượt
 </template>
 </Parallel>
 
-## 14.4 Summary
+## <span class="hh-en">14.4 Summary</span> <span class="hh-vi">14.4 Tổng kết</span>
 
 <Parallel compact>
 <template #en>

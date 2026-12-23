@@ -9,9 +9,7 @@ next:
   link: "/ch09/hyde-phan-ra"
 ---
 
-# 9.2 Generating Multiple Queries
-
-<p class="chapter-subtitle-vi">Sinh đa truy vấn</p>
+# <span class="hh-en">9.2 Generating Multiple Queries</span> <span class="hh-vi">9.2 Sinh đa truy vấn</span>
 
 <Parallel>
 <template #en>
@@ -116,7 +114,7 @@ Tiếp theo, tôi sẽ chỉ bạn cách triển khai một MultiQueryRetriever 
 </template>
 </Parallel>
 
-## 9.2.1 Setting Up the Chain for Generating Multiple Queries
+## <span class="hh-en">9.2.1 Setting Up the Chain for Generating Multiple Queries</span> <span class="hh-vi">9.2.1 Thiết lập chain sinh đa truy vấn</span>
 
 <Parallel>
 <template #en>
@@ -261,7 +259,7 @@ Còn một bước cuối để hoàn tất thiết lập.
 </template>
 </Parallel>
 
-## 9.2.2 Setting Up a Custom Multi-Query Retriever
+## <span class="hh-en">9.2.2 Setting Up a Custom Multi-Query Retriever</span> <span class="hh-vi">9.2.2 Thiết lập multi-query retriever tùy chỉnh</span>
 
 <Parallel>
 <template #en>
@@ -327,7 +325,7 @@ Document(metadata={'Header 2': 'Contents'}, page_content='Contents \n \n \n [...
 Document(metadata={'Header 2': 'See'}, page_content="See \n [ edit ] \n \n [...]")]
 ```
 
-## 9.2.3 Using a Standard MultiQueryRetriever Instance
+## <span class="hh-en">9.2.3 Using a Standard MultiQueryRetriever Instance</span> <span class="hh-vi">9.2.3 Dùng một instance MultiQueryRetriever chuẩn</span>
 
 <Parallel>
 <template #en>
@@ -384,7 +382,7 @@ Kết quả trong `retrieved_docs` sẽ tương tự các kết quả bạn đã
 </template>
 </Parallel>
 
-## 9.3 Step-Back Question
+## <span class="hh-en">9.3 Step-Back Question</span> <span class="hh-vi">9.3 Câu hỏi step-back</span>
 
 <Parallel>
 <template #en>
@@ -469,7 +467,7 @@ Câu hỏi rộng hơn này giúp lấy thông tin chung hơn để kết hợp 
 </template>
 </Parallel>
 
-## 9.3.1 Setting Up the Chain to Generate a Step-Back Question
+## <span class="hh-en">9.3.1 Setting Up the Chain to Generate a Step-Back Question</span> <span class="hh-vi">9.3.1 Thiết lập chain sinh câu hỏi step-back</span>
 
 <Parallel>
 <template #en>
@@ -574,7 +572,7 @@ Câu hỏi step-back sinh ra này sau đó có thể dùng trong kiến trúc RA
 </template>
 </Parallel>
 
-## 9.3.2 Incorporating Step-Back Question Generation into the RAG Chain
+## <span class="hh-en">9.3.2 Incorporating Step-Back Question Generation into the RAG Chain</span> <span class="hh-vi">9.3.2 Đưa sinh câu hỏi step-back vào chain RAG</span>
 
 <Parallel>
 <template #en>
@@ -678,4 +676,3 @@ Kỹ thuật này là một lựa chọn khác ngoài các phương pháp tập 
 
 </template>
 </Parallel>
-

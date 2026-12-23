@@ -9,11 +9,9 @@ next:
   link: "/ch07/mo-hinh-doi-tuong"
 ---
 
-# Implementing RAG from Scratch
+# <span class="hh-en">Implementing RAG from Scratch</span> <span class="hh-vi">Cài đặt RAG từ đầu</span>
 
-<p class="chapter-subtitle-vi">Cài đặt RAG từ đầu</p>
-
-## 6.3 Implementing RAG from Scratch
+## <span class="hh-en">6.3 Implementing RAG from Scratch</span> <span class="hh-vi">6.3 Cài đặt RAG từ đầu</span>
 
 <Parallel>
 <template #en>
@@ -76,7 +74,7 @@ openai_client = OpenAI(api_key=OPENAI_API_KEY)
 </template>
 </Parallel>
 
-### 6.3.1 Retrieving Content from the Vector Database
+### <span class="hh-en">6.3.1 Retrieving Content from the Vector Database</span> <span class="hh-vi">6.3.1 Truy hồi nội dung từ cơ sở dữ liệu vector</span>
 
 <Parallel>
 <template #en>
@@ -141,7 +139,7 @@ The ancient Greek part of Paestum consists of two sacred areas containing three 
 </template>
 </Parallel>
 
-### 6.3.2 Invoking the LLM
+### <span class="hh-en">6.3.2 Invoking the LLM</span> <span class="hh-vi">6.3.2 Gọi LLM</span>
 
 <Parallel>
 <template #en>
@@ -338,7 +336,7 @@ Giỏi lắm! Bạn đã ngăn LLM ảo giác. Chatbot của bạn giờ sẽ ch
 </template>
 </Parallel>
 
-### 6.3.3 Building the Chatbot
+### <span class="hh-en">6.3.3 Building the Chatbot</span> <span class="hh-vi">6.3.3 Xây chatbot</span>
 
 <Parallel>
 <template #en>
@@ -413,7 +411,7 @@ Trước khi cài đặt lại RAG bằng LangChain, ta hãy ôn lại thuật n
 </template>
 </Parallel>
 
-### 6.3.4 Recap on RAG Terminology
+### <span class="hh-en">6.3.4 Recap on RAG Terminology</span> <span class="hh-vi">6.3.4 Ôn lại thuật ngữ RAG</span>
 
 <Parallel>
 <template #en>
@@ -462,7 +460,7 @@ Giờ bạn đã sẵn sàng cài đặt lại RAG bằng LangChain — việc b
 </template>
 </Parallel>
 
-## 6.4 Summary
+## <span class="hh-en">6.4 Summary</span> <span class="hh-vi">6.4 Tổng kết</span>
 
 <Parallel>
 <template #en>

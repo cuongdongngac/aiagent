@@ -9,9 +9,7 @@ next:
   link: "/ch10/hau-xu-ly"
 ---
 
-# 10.6 Chain Routing
-
-<p class="chapter-subtitle-vi">Định tuyến chain</p>
+# <span class="hh-en">10.6 Chain Routing</span> <span class="hh-vi">10.6 Định tuyến chain</span>
 
 <Parallel>
 <template #en>
@@ -52,7 +50,7 @@ Giả sử người dùng hỏi về một điểm đến du lịch. Khi đó b�
 </template>
 </Parallel>
 
-## 10.6.1 Setting Up Data Retrievers
+## <span class="hh-en">10.6.1 Setting Up Data Retrievers</span> <span class="hh-vi">10.6.1 Thiết lập các retriever dữ liệu</span>
 
 <Parallel>
 <template #en>
@@ -107,7 +105,7 @@ Các chain retriever này đưa câu hỏi tới đúng nguồn dữ liệu. Ti�
 </template>
 </Parallel>
 
-## 10.6.2 Setting Up the Query Router
+## <span class="hh-en">10.6.2 Setting Up the Query Router</span> <span class="hh-vi">10.6.2 Thiết lập query router</span>
 
 <Parallel>
 <template #en>
@@ -169,7 +167,7 @@ Thiết lập này cho phép LLM định tuyến thông minh mỗi câu hỏi t�
 </template>
 </Parallel>
 
-### Testing the Router Chain
+### <span class="hh-en">Testing the Router Chain</span> <span class="hh-vi">Kiểm thử chain router</span>
 
 <Parallel>
 <template #en>
@@ -260,7 +258,7 @@ Router đã xác định đúng nguồn dữ liệu phù hợp!
 </template>
 </Parallel>
 
-### Setting Up the Retriever Chooser
+### <span class="hh-en">Setting Up the Retriever Chooser</span> <span class="hh-vi">Thiết lập bộ chọn retriever</span>
 
 <Parallel>
 <template #en>
@@ -341,7 +339,7 @@ Kết quả xác nhận instance chain retriever đúng đã được chọn d�
 </template>
 </Parallel>
 
-## 10.6.3 Integrating the Chain Router into a Full RAG Chain
+## <span class="hh-en">10.6.3 Integrating the Chain Router into a Full RAG Chain</span> <span class="hh-vi">10.6.3 Tích hợp chain router vào chain RAG đầy đủ</span>
 
 <Parallel>
 <template #en>
@@ -402,7 +400,7 @@ Ta hãy thử chain RAG với cả một truy vấn chỗ ở lẫn một truy v
 </template>
 </Parallel>
 
-### Example: Asking about Accommodation Offers
+### <span class="hh-en">Example: Asking about Accommodation Offers</span> <span class="hh-vi">Ví dụ: Hỏi về ưu đãi lưu trú</span>
 
 ```python
 question = 'Give me some offers for Cardiff, including the accommodation name and discount rate'
@@ -429,7 +427,7 @@ Kết quả mong đợi:
 One offer for Cardiff is the "Early Bird Discount" at Cardiff Camping, which [...]
 ```
 
-### Example: Asking about Tourist Information
+### <span class="hh-en">Example: Asking about Tourist Information</span> <span class="hh-vi">Ví dụ: Hỏi về thông tin du lịch</span>
 
 ```python
 question_2 = 'Tell me about events or festivals in the UK town of Newquay'
@@ -472,4 +470,3 @@ Ta đã gần hết hành trình khám phá các kỹ thuật RAG nâng cao. Cò
 
 </template>
 </Parallel>
-

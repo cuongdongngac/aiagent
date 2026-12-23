@@ -9,9 +9,7 @@ next:
   link: "/ch14/bo-nho"
 ---
 
-# Chapter 13: Building and Consuming MCP Servers
-
-<p class="chapter-subtitle-vi">Xây dựng và dùng MCP server</p>
+# <span class="hh-en">Chapter 13: Building and Consuming MCP Servers</span> <span class="hh-vi">Chương 13: Xây dựng và dùng MCP server</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -63,7 +61,7 @@ Khi hệ sinh thái MCP lớn lên, hiểu cách xây và dùng MCP server ngày
 </template>
 </Parallel>
 
-## 13.1 Introduction to MCP Servers
+## <span class="hh-en">13.1 Introduction to MCP Servers</span> <span class="hh-vi">13.1 Giới thiệu MCP server</span>
 
 <Parallel>
 <template #en>
@@ -87,7 +85,7 @@ Nếu có cách tốt hơn thì sao? Thay vì ai cũng phát minh lại bánh xe
   <figcaption><strong>Fig. 13.1</strong> MCP host process connecting to multiple local and remote MCP servers via MCP clients, each exposing tools backed by various resources. This architecture enables agents to flexibly access both local documents and online services through standardized tool interfaces<br><strong>Hình 13.1</strong> Tiến trình MCP host nối tới nhiều MCP server cục bộ và từ xa qua MCP client, mỗi server phơi các tool dựa trên nhiều tài nguyên khác nhau. Kiến trúc này cho phép agent linh hoạt truy cập cả tài liệu cục bộ lẫn dịch vụ trực tuyến qua các giao diện tool chuẩn</figcaption>
 </figure>
 
-### 13.1.1 The Problem: Context Integration at Scale
+### <span class="hh-en">13.1.1 The Problem: Context Integration at Scale</span> <span class="hh-vi">13.1.1 Vấn đề: tích hợp ngữ cảnh ở quy mô lớn</span>
 
 <Parallel>
 <template #en>
@@ -106,7 +104,7 @@ Hãy tưởng tượng lập trình viên agent nào cũng tốn thời gian b�
 </template>
 </Parallel>
 
-### 13.1.2 The Solution: The Model Context Protocol (MCP)
+### <span class="hh-en">13.1.2 The Solution: The Model Context Protocol (MCP)</span> <span class="hh-vi">13.1.2 Giải pháp: Model Context Protocol (MCP)</span>
 
 <Parallel>
 <template #en>
@@ -145,7 +143,7 @@ MCP vượt xa mỗi tool — nó cũng có thể chuẩn hóa cách chia sẻ p
 </template>
 </Parallel>
 
-### 13.1.3 The MCP Ecosystem
+### <span class="hh-en">13.1.3 The MCP Ecosystem</span> <span class="hh-vi">13.1.3 Hệ sinh thái MCP</span>
 
 <Parallel>
 <template #en>
@@ -190,7 +188,7 @@ Sau tổng quan về động lực, kiến trúc và hệ sinh thái của MCP s
 </template>
 </Parallel>
 
-## 13.2 How to Build MCP Servers
+## <span class="hh-en">13.2 How to Build MCP Servers</span> <span class="hh-vi">13.2 Cách xây MCP server</span>
 
 <Parallel>
 <template #en>
@@ -205,7 +203,7 @@ Khi đã hiểu rõ MCP server là gì và vai trò của chúng trong hệ sinh
 </template>
 </Parallel>
 
-### 13.2.1 Essential Resources for MCP Server Development
+### <span class="hh-en">13.2.1 Essential Resources for MCP Server Development</span> <span class="hh-vi">13.2.1 Tài nguyên thiết yếu để phát triển MCP server</span>
 
 <Parallel>
 <template #en>
@@ -232,7 +230,7 @@ Dù hiểu giao thức rất cốt yếu, tự triển khai MCP từ đầu tron
 </template>
 </Parallel>
 
-### 13.2.2 Official Language-Specific MCP SDKs
+### <span class="hh-en">13.2.2 Official Language-Specific MCP SDKs</span> <span class="hh-vi">13.2.2 SDK MCP chính thức theo ngôn ngữ</span>
 
 <Parallel>
 <template #en>
@@ -247,7 +245,7 @@ Repository GitHub MCP chính thức gom nhiều tài nguyên, đặc biệt nh�
 </template>
 </Parallel>
 
-### FastMCP 1
+### <span class="hh-en">FastMCP 1</span> <span class="hh-vi">FastMCP 1</span>
 
 <Parallel>
 <template #en>
@@ -262,7 +260,7 @@ SDK Python ban đầu, thường gọi là FastMCP 1, có ở `https://github.co
 </template>
 </Parallel>
 
-### FastMCP 2
+### <span class="hh-en">FastMCP 2</span> <span class="hh-vi">FastMCP 2</span>
 
 <Parallel>
 <template #en>
@@ -291,7 +289,7 @@ FastMCP 2 được duy trì tích cực ở `https://github.com/jlowin/fastmcp`,
 </template>
 </Parallel>
 
-### 13.2.3 Consuming MCP Servers in LLM Applications and Agents
+### <span class="hh-en">13.2.3 Consuming MCP Servers in LLM Applications and Agents</span> <span class="hh-vi">13.2.3 Dùng MCP server trong ứng dụng LLM và agent</span>
 
 <Parallel>
 <template #en>
@@ -332,7 +330,7 @@ Trong nhiều môi trường doanh nghiệp, MCP server có thể chỉ có tron
 </template>
 </Parallel>
 
-## 13.3 Building a Weather MCP Server
+## <span class="hh-en">13.3 Building a Weather MCP Server</span> <span class="hh-vi">13.3 Xây MCP server thời tiết</span>
 
 <Parallel>
 <template #en>
@@ -347,7 +345,7 @@ Sau khi học MCP server là gì, mục đích của chúng cùng các thư vi�
 </template>
 </Parallel>
 
-### 13.3.1 Implementing the MCP Server
+### <span class="hh-en">13.3.1 Implementing the MCP Server</span> <span class="hh-vi">13.3.1 Cài đặt MCP server</span>
 
 <Parallel>
 <template #en>
@@ -556,7 +554,7 @@ Chúc mừng! MCP server đầu tiên của bạn đã chạy!
 </template>
 </Parallel>
 
-### 13.3.2 Trying out the MCP Server with MCP Inspector
+### <span class="hh-en">13.3.2 Trying out the MCP Server with MCP Inspector</span> <span class="hh-vi">13.3.2 Dùng thử MCP server bằng MCP Inspector</span>
 
 <Parallel>
 <template #en>
@@ -571,7 +569,7 @@ Một trong các cách nhanh nhất để kiểm thử tương tác MCP server m
 </template>
 </Parallel>
 
-### Installing MCP Inspector
+### <span class="hh-en">Installing MCP Inspector</span> <span class="hh-vi">Cài đặt MCP Inspector</span>
 
 <Parallel>
 <template #en>

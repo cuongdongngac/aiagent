@@ -9,11 +9,9 @@ next:
   link: "/ch04/prompt-engineering"
 ---
 
-# Core Functionality and Query Rewriting
+# <span class="hh-en">Core Functionality and Query Rewriting</span> <span class="hh-vi">Chức năng lõi và viết lại truy vấn</span>
 
-<p class="chapter-subtitle-vi">Chức năng lõi và viết lại truy vấn</p>
-
-## 4.3 Implementing the core functionality
+## <span class="hh-en">4.3 Implementing the core functionality</span> <span class="hh-vi">4.3 Cài đặt chức năng lõi</span>
 
 <Parallel>
 <template #en>
@@ -28,7 +26,7 @@ Nhìn lại <FigRef figs="4.2">Hình 4.2</FigRef>, rõ ràng engine tóm tắt n
 </template>
 </Parallel>
 
-### 4.3.1 Implementing web searching
+### <span class="hh-en">4.3.1 Implementing web searching</span> <span class="hh-vi">4.3.1 Cài đặt tìm kiếm web</span>
 
 <Parallel>
 <template #en>
@@ -127,7 +125,7 @@ Các wrapper công cụ tìm kiếm web khác mà LangChain cung cấp là Tavil
 
 </CalloutBox>
 
-### 4.3.2 Implementing web scraping
+### <span class="hh-en">4.3.2 Implementing web scraping</span> <span class="hh-vi">4.3.2 Cài đặt cạo dữ liệu web</span>
 
 <Parallel>
 <template #en>
@@ -218,7 +216,7 @@ Như bạn thấy, phần lớn nội dung cào về không liên quan, nhưng g
 </template>
 </Parallel>
 
-### 4.3.3 Instantiating the LLM client
+### <span class="hh-en">4.3.3 Instantiating the LLM client</span> <span class="hh-vi">4.3.3 Khởi tạo LLM client</span>
 
 <Parallel>
 <template #en>
@@ -266,7 +264,7 @@ Có nhiều cách lưu secret như OpenAI key trong Visual Studio Code, mỗi c�
 
 </CalloutBox>
 
-### 4.3.4 JSON to Python object converter
+### <span class="hh-en">4.3.4 JSON to Python object converter</span> <span class="hh-vi">4.3.4 Bộ chuyển JSON sang đối tượng Python</span>
 
 <Parallel>
 <template #en>
@@ -305,7 +303,7 @@ Tóm lại: ta đã dựng một dự án Visual Studio Code và cài đặt cá
 </template>
 </Parallel>
 
-## 4.4 Enhancing the architecture with query rewriting
+## <span class="hh-en">4.4 Enhancing the architecture with query rewriting</span> <span class="hh-vi">4.4 Tăng cường kiến trúc bằng viết lại truy vấn</span>
 
 <Parallel>
 <template #en>

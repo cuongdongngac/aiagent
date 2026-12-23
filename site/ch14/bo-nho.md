@@ -9,9 +9,7 @@ next:
   link: "/ch14/guardrails"
 ---
 
-# Chapter 14: Productionizing AI Agents: memory, guardrails, and beyond
-
-<p class="chapter-subtitle-vi">Đưa AI agent vào production: bộ nhớ, guardrail và xa hơn</p>
+# <span class="hh-en">Chapter 14: Productionizing AI Agents: memory, guardrails, and beyond</span> <span class="hh-vi">Chương 14: Đưa AI agent vào production: bộ nhớ, guardrail và xa hơn</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -53,7 +51,7 @@ Ta sẽ khám phá các tính năng này chạy ra sao trong LangGraph, dùng tr
 </template>
 </Parallel>
 
-## 14.1 Memory
+## <span class="hh-en">14.1 Memory</span> <span class="hh-vi">14.1 Bộ nhớ</span>
 
 <Parallel>
 <template #en>
@@ -76,7 +74,7 @@ LangGraph cung cấp một cơ chế mạnh và linh hoạt để triển khai b
 </template>
 </Parallel>
 
-### 14.1.1 Types of Memory
+### <span class="hh-en">14.1.1 Types of Memory</span> <span class="hh-vi">14.1.1 Các loại bộ nhớ</span>
 
 <Parallel>
 <template #en>
@@ -103,7 +101,7 @@ Bộ nhớ dài hạn người dùng và ứng dụng thường rất đặc th�
 </template>
 </Parallel>
 
-### 14.1.2 Why Short-Term Memory is Needed
+### <span class="hh-en">14.1.2 Why Short-Term Memory is Needed</span> <span class="hh-vi">14.1.2 Vì sao cần bộ nhớ ngắn hạn</span>
 
 <Parallel>
 <template #en>
@@ -136,7 +134,7 @@ Giải pháp là lưu toàn bộ lịch sử hội thoại sau mỗi tương tá
 </template>
 </Parallel>
 
-### 14.1.3 Checkpoints in LangGraph
+### <span class="hh-en">14.1.3 Checkpoints in LangGraph</span> <span class="hh-vi">14.1.3 Checkpoint trong LangGraph</span>
 
 <Parallel>
 <template #en>
@@ -179,7 +177,7 @@ Trong chương này ta sẽ chỉ tập trung vào use case cuối — giữ sta
 </template>
 </Parallel>
 
-### What is a Checkpoint?
+### <span class="hh-en">What is a Checkpoint?</span> <span class="hh-vi">Checkpoint là gì?</span>
 
 <Parallel>
 <template #en>
@@ -210,7 +208,7 @@ Bằng cách lưu một checkpoint ở mỗi super-step, ta có thể:
 </template>
 </Parallel>
 
-### How Checkpoints Work in LangGraph
+### <span class="hh-en">How Checkpoints Work in LangGraph</span> <span class="hh-vi">Checkpoint hoạt động thế nào trong LangGraph</span>
 
 <Parallel>
 <template #en>
@@ -255,7 +253,7 @@ Khi bạn truyền một thread ID cho đồ thị ở các lần gọi sau, Lan
 </template>
 </Parallel>
 
-### 14.1.4 Adding Short-Term Memory to Our Travel Assistant
+### <span class="hh-en">14.1.4 Adding Short-Term Memory to Our Travel Assistant</span> <span class="hh-vi">14.1.4 Thêm bộ nhớ ngắn hạn cho trợ lý du lịch</span>
 
 <Parallel>
 <template #en>
@@ -282,7 +280,7 @@ Ta sẽ thêm tính năng persistence vào bản chép này để bạn so sánh
 </template>
 </Parallel>
 
-### Step 1 — The Original Stateless Chat Loop
+### <span class="hh-en">Step 1 — The Original Stateless Chat Loop</span> <span class="hh-vi">Bước 1 — Vòng lặp chat phi trạng thái gốc</span>
 
 <Parallel>
 <template #en>
@@ -332,7 +330,7 @@ state = {"messages": [HumanMessage(content=user_input)]}
 result = travel_assistant.invoke(state)
 ```
 
-### Step 2 — Introducing a Thread ID
+### <span class="hh-en">Step 2 — Introducing a Thread ID</span> <span class="hh-vi">Bước 2 — Thêm thread ID</span>
 
 <Parallel>
 <template #en>
@@ -425,7 +423,7 @@ config bảo đảm mọi checkpoint và state thuộc về phiên cụ thể n�
 </template>
 </Parallel>
 
-### Step 3 — Adding a Checkpointer
+### <span class="hh-en">Step 3 — Adding a Checkpointer</span> <span class="hh-vi">Bước 3 — Thêm checkpointer</span>
 
 <Parallel>
 <template #en>
@@ -499,7 +497,7 @@ Nhờ vậy đồ thị lưu một snapshot sau mỗi lần chạy node để c�
 </template>
 </Parallel>
 
-### Step 4 — Configuring the LLM for Conversation Continuity
+### <span class="hh-en">Step 4 — Configuring the LLM for Conversation Continuity</span> <span class="hh-vi">Bước 4 — Cấu hình LLM để hội thoại liên tục</span>
 
 <Parallel>
 <template #en>
@@ -545,7 +543,7 @@ Nếu bạn bật use_responses_api=True mà không bật use_previous_response_
 </template>
 </Parallel>
 
-### 14.1.5 Executing the Checkpointer-Enabled Assistant
+### <span class="hh-en">14.1.5 Executing the Checkpointer-Enabled Assistant</span> <span class="hh-vi">14.1.5 Chạy trợ lý đã bật checkpointer</span>
 
 <Parallel>
 <template #en>
@@ -609,7 +607,7 @@ Dù vậy đã thỏa mãn, vẫn đáng nhìn sâu hơn điều gì diễn ra b
 </template>
 </Parallel>
 
-### 14.1.6 Rewinding the State to a Past Checkpoint
+### <span class="hh-en">14.1.6 Rewinding the State to a Past Checkpoint</span> <span class="hh-vi">14.1.6 Tua state về checkpoint cũ</span>
 
 <Parallel>
 <template #en>
@@ -638,7 +636,7 @@ This is effectively what LangGraph does automatically when you pass the same thr
 </template>
 </Parallel>
 
-### Step 1 — Updating the Chat Loop for State Inspection
+### <span class="hh-en">Step 1 — Updating the Chat Loop for State Inspection</span> <span class="hh-vi">Bước 1 — Cập nhật vòng lặp chat để xem state</span>
 
 <Parallel>
 <template #en>
@@ -701,7 +699,7 @@ def chat_loop():
     print(f"Assistant: {response_msg.content}\n")  # S
 ```
 
-### Step 2 — Running the Example and Viewing State History
+### <span class="hh-en">Step 2 — Running the Example and Viewing State History</span> <span class="hh-vi">Bước 2 — Chạy ví dụ và xem lịch sử state</span>
 
 <Parallel>
 <template #en>
@@ -761,7 +759,7 @@ Bạn sẽ thấy nhiều mục StateSnapshot, mỗi mục là một checkpoint,
 </template>
 </Parallel>
 
-### Step 3 — Rehydrating from a Specific Checkpoint
+### <span class="hh-en">Step 3 — Rehydrating from a Specific Checkpoint</span> <span class="hh-vi">Bước 3 — Khôi phục từ một checkpoint cụ thể</span>
 
 <Parallel>
 <template #en>
@@ -849,7 +847,7 @@ Bạn sẽ thấy đầy đủ lịch sử hội thoại tới checkpoint đó, 
 </template>
 </Parallel>
 
-### Step 4 — Resuming from the Restored State
+### <span class="hh-en">Step 4 — Resuming from the Restored State</span> <span class="hh-vi">Bước 4 — Tiếp tục từ state đã khôi phục</span>
 
 <Parallel>
 <template #en>
@@ -920,4 +918,3 @@ Bằng cách bước qua lần tua thủ công này, giờ bạn đã hiểu ở
 
 </template>
 </Parallel>
-

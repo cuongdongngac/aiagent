@@ -9,9 +9,7 @@ next:
   link: "/ch01/ung-dung-llm-va-agent"
 ---
 
-# Chapter 1: Introduction to AI Agents and Applications
-
-<p class="chapter-subtitle-vi">Giới thiệu AI Agent và Ứng dụng</p>
+# <span class="hh-en">Chapter 1: Introduction to AI Agents and Applications</span> <span class="hh-vi">Chương 1: Giới thiệu AI Agent và Ứng dụng</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -73,7 +71,7 @@ Trong chương mở đầu này, chúng ta sẽ đặt nền móng. Bạn sẽ c
 </template>
 </Parallel>
 
-## 1.1 Introducing LangChain
+## <span class="hh-en">1.1 Introducing LangChain</span> <span class="hh-vi">1.1 Giới thiệu LangChain</span>
 
 <Parallel>
 <template #en>
@@ -143,7 +141,7 @@ Học LangChain, bạn không chỉ có khả năng xây ứng dụng LLM đạt
 </template>
 </Parallel>
 
-### 1.1.1 LangChain architecture
+### <span class="hh-en">1.1.1 LangChain architecture</span> <span class="hh-vi">1.1.1 Kiến trúc LangChain</span>
 
 <Parallel>
 <template #en>
@@ -257,7 +255,7 @@ Thiết kế toàn diện của LangChain hỗ trợ ba loại ứng dụng chí
 </template>
 </Parallel>
 
-## 1.2 LangChain core object model
+## <span class="hh-en">1.2 LangChain core object model</span> <span class="hh-vi">1.2 Mô hình đối tượng lõi của LangChain</span>
 
 <Parallel>
 <template #en>

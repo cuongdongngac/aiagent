@@ -9,9 +9,7 @@ next:
   link: "/ch17/cac-llm-pho-bien"
 ---
 
-# Appendix B. Setting up a Jupyter Notebook environment
-
-<p class="chapter-subtitle-vi">Phụ lục B. Dựng môi trường Jupyter Notebook</p>
+# <span class="hh-en">Appendix B. Setting up a Jupyter Notebook environment</span> <span class="hh-vi">Phụ lục B. Dựng môi trường Jupyter Notebook</span>
 
 <Parallel>
 <template #en>
@@ -26,7 +24,7 @@ Nếu bạn mới bắt đầu với Python Jupyter notebook, hãy hình dung n�
 </template>
 </Parallel>
 
-## Installing the Python interpreter or a Python distribution
+## <span class="hh-en">Installing the Python interpreter or a Python distribution</span> <span class="hh-vi">Cài trình thông dịch Python hoặc bản phân phối Python</span>
 
 <Parallel>
 <template #en>
@@ -57,7 +55,7 @@ Giờ bạn đã sẵn sàng dựng một môi trường ảo bằng venv vốn 
 </template>
 </Parallel>
 
-## Creating a virtual environment with venv and upgrading pip
+## <span class="hh-en">Creating a virtual environment with venv and upgrading pip</span> <span class="hh-vi">Tạo môi trường ảo bằng venv và nâng cấp pip</span>
 
 <Parallel>
 <template #en>
@@ -157,7 +155,7 @@ For additional details on the steps you've taken, refer to the following documen
 </template>
 </Parallel>
 
-## Setting up a Jupyter notebook
+## <span class="hh-en">Setting up a Jupyter notebook</span> <span class="hh-vi">Thiết lập Jupyter notebook</span>
 
 <Parallel>
 <template #en>

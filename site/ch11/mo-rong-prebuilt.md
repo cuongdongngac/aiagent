@@ -9,9 +9,7 @@ next:
   link: "/ch12/booking-router"
 ---
 
-# 11.6 Expanding Your Agent: Adding a Weather Forecast Tool
-
-<p class="chapter-subtitle-vi">Mở rộng agent: thêm tool dự báo thời tiết</p>
+# <span class="hh-en">11.6 Expanding Your Agent: Adding a Weather Forecast Tool</span> <span class="hh-vi">11.6 Mở rộng agent: thêm tool dự báo thời tiết</span>
 
 <Parallel>
 <template #en>
@@ -26,7 +24,7 @@ Tới đây, agent của ta đã trả lời được truy vấn du lịch bằn
 </template>
 </Parallel>
 
-### 11.6.1 Implementing a Mock Weather Service
+### <span class="hh-en">11.6.1 Implementing a Mock Weather Service</span> <span class="hh-vi">11.6.1 Cài đặt dịch vụ thời tiết giả lập</span>
 
 <Parallel>
 <template #en>
@@ -81,7 +79,7 @@ Dịch vụ giả này chọn ngẫu nhiên một điều kiện thời tiết v
 </template>
 </Parallel>
 
-### 11.6.2 Creating the Weather Forecast Tool
+### <span class="hh-en">11.6.2 Creating the Weather Forecast Tool</span> <span class="hh-vi">11.6.2 Tạo tool dự báo thời tiết</span>
 
 <Parallel>
 <template #en>
@@ -119,7 +117,7 @@ Tool weather_forecast cho dự báo thời tiết giả của một thị trấn
 </template>
 </Parallel>
 
-### 11.6.3 Updating the Agent for Multi-Tool Support
+### <span class="hh-en">11.6.3 Updating the Agent for Multi-Tool Support</span> <span class="hh-vi">11.6.3 Cập nhật agent để hỗ trợ đa tool</span>
 
 <Parallel>
 <template #en>
@@ -162,7 +160,7 @@ Workflow này không chỉ cho thấy cách mở rộng bộ tool của agent m�
 </template>
 </Parallel>
 
-## 11.7 Executing the Multi-Tool Agent
+## <span class="hh-en">11.7 Executing the Multi-Tool Agent</span> <span class="hh-vi">11.7 Thực thi agent đa tool</span>
 
 <Parallel>
 <template #en>
@@ -177,7 +175,7 @@ Khi tool dự báo thời tiết đã đăng ký, agent của bạn giờ có th
 </template>
 </Parallel>
 
-### 11.7.1 Running the Multi-Tool Agent (Initial Behavior)
+### <span class="hh-en">11.7.1 Running the Multi-Tool Agent (Initial Behavior)</span> <span class="hh-vi">11.7.1 Chạy agent đa tool (hành vi ban đầu)</span>
 
 <Parallel>
 <template #en>
@@ -200,7 +198,7 @@ Hãy chạy main_02_01.py ở chế độ debug (F5) và nhập prompt sau:
 You: Suggest two Cornwall beach towns with nice weather
 ```
 
-### Incorrect Behavior: LLM Defaults to Internal Knowledge
+### <span class="hh-en">Incorrect Behavior: LLM Defaults to Internal Knowledge</span> <span class="hh-vi">Hành vi sai: LLM mặc định dùng kiến thức nội tại</span>
 
 <Parallel>
 <template #en>
@@ -237,7 +235,7 @@ Sao lại vậy? LLM đang hành động theo tiền huấn luyện và mặc đ
 </template>
 </Parallel>
 
-### 11.7.2 Improving LLM Tool Usage with System Guidance
+### <span class="hh-en">11.7.2 Improving LLM Tool Usage with System Guidance</span> <span class="hh-vi">11.7.2 Cải thiện dùng tool của LLM bằng hướng dẫn hệ thống</span>
 
 <Parallel>
 <template #en>
@@ -417,7 +415,7 @@ ToolMessage(content='{"town": "Newquay", "weather": "foggy", "temperature": [...
 ToolMessage(content='{"town": "St Ives", "weather": "windy", "temperature": [...]}', [...])
 ```
 
-### What If the Weather Isn't Good?
+### <span class="hh-en">What If the Weather Isn't Good?</span> <span class="hh-vi">Nếu thời tiết xấu thì sao?</span>
 
 <Parallel>
 <template #en>
@@ -500,7 +498,7 @@ Hãy thử thay tool thời tiết giả bằng một API thật như OpenWeathe
 </template>
 </Parallel>
 
-## 11.8 Using Pre-Built Components for Rapid Development
+## <span class="hh-en">11.8 Using Pre-Built Components for Rapid Development</span> <span class="hh-vi">11.8 Dùng component dựng sẵn để phát triển nhanh</span>
 
 <Parallel>
 <template #en>
@@ -523,7 +521,7 @@ Ta hãy xem bạn có thể đơn giản hóa agent ấn tượng ra sao bằng 
 </template>
 </Parallel>
 
-### 11.8.1 Refactoring to Use the LangGraph React Agent
+### <span class="hh-en">11.8.1 Refactoring to Use the LangGraph React Agent</span> <span class="hh-vi">11.8.1 Tái cấu trúc để dùng LangGraph React Agent</span>
 
 <Parallel>
 <template #en>
@@ -538,7 +536,7 @@ Hãy bắt đầu bằng việc chép script trước (main_02_02.py) thành m�
 </template>
 </Parallel>
 
-### Import the RemainingSteps Utility
+### <span class="hh-en">Import the RemainingSteps Utility</span> <span class="hh-vi">Import tiện ích RemainingSteps</span>
 
 <Parallel>
 <template #en>
@@ -557,7 +555,7 @@ At the top of your script, add the following import:
 from langgraph.managed.is_last_step import RemainingSteps
 ```
 
-### Remove Manual Tool Binding
+### <span class="hh-en">Remove Manual Tool Binding</span> <span class="hh-vi">Xóa ràng buộc tool thủ công</span>
 
 <Parallel>
 <template #en>
@@ -589,7 +587,7 @@ Agent dựng sẵn sẽ lo việc này cho bạn nội bộ.
 </template>
 </Parallel>
 
-### Update the AgentState
+### <span class="hh-en">Update the AgentState</span> <span class="hh-vi">Cập nhật AgentState</span>
 
 <Parallel>
 <template #en>
@@ -610,7 +608,7 @@ class AgentState(TypedDict):
     remaining_steps: RemainingSteps
 ```
 
-### Remove Node and Graph Construction
+### <span class="hh-en">Remove Node and Graph Construction</span> <span class="hh-vi">Xóa code dựng node và đồ thị</span>
 
 <Parallel>
 <template #en>
@@ -646,7 +644,7 @@ Vậy là xong! React agent giờ điều phối luồng, tool calling và tổn
 </template>
 </Parallel>
 
-### 11.8.2 Running the Pre-Built Agent
+### <span class="hh-en">11.8.2 Running the Pre-Built Agent</span> <span class="hh-vi">11.8.2 Chạy agent dựng sẵn</span>
 
 <Parallel>
 <template #en>
@@ -679,7 +677,7 @@ Bạn được đáp án đúng, có căn cứ — với ít code hơn nhiều.
 </template>
 </Parallel>
 
-### 11.8.3 Observing and Debugging with LangSmith
+### <span class="hh-en">11.8.3 Observing and Debugging with LangSmith</span> <span class="hh-vi">11.8.3 Quan sát và debug bằng LangSmith</span>
 
 <Parallel>
 <template #en>
@@ -702,7 +700,7 @@ Dù bạn vẫn gỡ lỗi trực tiếp được các hàm tool, luồng bên t
 </template>
 </Parallel>
 
-### Enabling LangSmith Tracing
+### <span class="hh-en">Enabling LangSmith Tracing</span> <span class="hh-vi">Bật truy vết LangSmith</span>
 
 <Parallel>
 <template #en>
@@ -771,7 +769,7 @@ Tóm lại, bằng cách kết hợp component agent dựng sẵn của LangGrap
 </template>
 </Parallel>
 
-## 11.9 Summary
+## <span class="hh-en">11.9 Summary</span> <span class="hh-vi">11.9 Tổng kết</span>
 
 <Parallel compact>
 <template #en>
@@ -799,4 +797,3 @@ Tóm lại, bằng cách kết hợp component agent dựng sẵn của LangGrap
 
 </template>
 </Parallel>
-

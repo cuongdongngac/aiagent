@@ -86,7 +86,7 @@
 
 <script setup lang="ts">
 import { ref, onMounted, onBeforeUnmount } from 'vue';
-import { consumeReloadGuard, isMobileViewport } from '../composables/pwaUpdate.mjs';
+import { consumeReloadGuard, fetchRemoteBuildId, isMobileViewport, isNewBuildId } from '../composables/pwaUpdate.mjs';
 
 const DISMISS_UNTIL_KEY = 'bilingual-book-pwa-dismiss-until';
 const SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
@@ -120,6 +120,9 @@ let hadController = false;
 let lastCheckAt = 0;
 let periodicTimer: number | null = null;
 let reloading = false;
+// Build id the page loaded with (from /version.json). A different id on a
+// later poll means a new deploy landed, so we force a SW update check.
+let baselineBuildId: string | null = null;
 
 function isStandalone(): boolean {
   if (typeof window === 'undefined') return false;
@@ -225,6 +228,28 @@ function triggerCheckForUpdate(force = false) {
   if (!force && now - lastCheckAt < UPDATE_THROTTLE_MS) return;
   lastCheckAt = now;
   swRegistration.update().catch(() => undefined);
+  void pollVersionStamp();
+}
+
+// Compare the newest deploy's build id against the page-load baseline. When
+// they differ, the stamped sw.js bytes differ too, so a forced update check
+// reliably fires `updatefound` and the normal mobile-auto / desktop-toast flow.
+async function pollVersionStamp() {
+  if (reloading) return;
+  const remote = await fetchRemoteBuildId();
+  if (!remote) return;
+  if (!baselineBuildId) {
+    baselineBuildId = remote;
+    return;
+  }
+  if (isNewBuildId(baselineBuildId, remote)) {
+    baselineBuildId = remote;
+    if (swRegistration) {
+      swRegistration.update().catch(() => undefined);
+    } else {
+      updateAvailable.value = true;
+    }
+  }
 }
 
 function onVisibilityChange() {

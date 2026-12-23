@@ -9,11 +9,9 @@ next:
   link: "/ch02/chay-prompt-bang-code"
 ---
 
-# Typical LLM Use Cases and Adapting Models
+# <span class="hh-en">Typical LLM Use Cases and Adapting Models</span> <span class="hh-vi">Use case điển hình và cách thích ứng LLM</span>
 
-<p class="chapter-subtitle-vi">Use case điển hình và cách thích ứng LLM</p>
-
-## 1.4 Typical LLM use cases
+## <span class="hh-en">1.4 Typical LLM use cases</span> <span class="hh-vi">1.4 Các use case điển hình của LLM</span>
 
 <Parallel>
 <template #en>
@@ -48,7 +46,7 @@ Các use case này giả định LLM đủ khả năng xử lý yêu cầu ngư�
 </template>
 </Parallel>
 
-## 1.5 How to adapt an LLM to your needs
+## <span class="hh-en">1.5 How to adapt an LLM to your needs</span> <span class="hh-vi">1.5 Cách thích ứng LLM theo nhu cầu</span>
 
 <Parallel>
 <template #en>
@@ -75,7 +73,7 @@ Ta hãy bắt đầu với cách tiếp cận cơ bản nhất: prompt engineeri
 </template>
 </Parallel>
 
-### 1.5.1 Prompt engineering
+### <span class="hh-en">1.5.1 Prompt engineering</span> <span class="hh-vi">1.5.1 Prompt engineering</span>
 
 <Parallel>
 <template #en>
@@ -102,7 +100,7 @@ LangChain phát triển ý tưởng này bằng các lớp trừu tượng giúp
 </template>
 </Parallel>
 
-### 1.5.2 Retrieval Augmented Generation (RAG)
+### <span class="hh-en">1.5.2 Retrieval Augmented Generation (RAG)</span> <span class="hh-vi">1.5.2 Tạo sinh tăng cường truy hồi (RAG)</span>
 
 <Parallel>
 <template #en>
@@ -198,7 +196,7 @@ Tóm lại, RAG bắc cầu nối giữa mô hình tiền huấn luyện tĩnh v
 </template>
 </Parallel>
 
-### 1.5.3 Fine-tuning
+### <span class="hh-en">1.5.3 Fine-tuning</span> <span class="hh-vi">1.5.3 Fine-tuning</span>
 
 <Parallel>
 <template #en>
@@ -243,7 +241,7 @@ Tóm lại, fine-tuning tùy biến LLM cho chuyên môn theo miền và độ c
 </template>
 </Parallel>
 
-## 1.6 Which LLMs to choose
+## <span class="hh-en">1.6 Which LLMs to choose</span> <span class="hh-vi">1.6 Nên chọn LLM nào</span>
 
 <Parallel>
 <template #en>
@@ -282,7 +280,7 @@ Cân nhắc các yếu tố này, bạn có thể chọn LLM phù hợp với m�
 </template>
 </Parallel>
 
-## 1.7 What You'll Learn from this Book
+## <span class="hh-en">1.7 What You'll Learn from this Book</span> <span class="hh-vi">1.7 Bạn sẽ học được gì từ cuốn sách này</span>
 
 <Parallel>
 <template #en>
@@ -325,7 +323,7 @@ Kết thúc cuốn sách, bạn sẽ có trong tay một loạt ứng dụng ch�
 </template>
 </Parallel>
 
-## 1.8 Recap on LLM terminology
+## <span class="hh-en">1.8 Recap on LLM terminology</span> <span class="hh-vi">1.8 Ôn lại thuật ngữ LLM</span>
 
 <Parallel>
 <template #en>
@@ -391,7 +389,7 @@ Mỗi thuật ngữ đều đã được giới thiệu trong chương để h�
 </template>
 </Parallel>
 
-## 1.9 Summary
+## <span class="hh-en">1.9 Summary</span> <span class="hh-vi">1.9 Tổng kết</span>
 
 <Parallel>
 <template #en>

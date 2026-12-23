@@ -9,9 +9,7 @@ next:
   link: "/ch19/engine-suy-luan-1"
 ---
 
-# E.3 Considerations on running open-source LLMs locally
-
-<p class="chapter-subtitle-vi">E.3 Lưu ý khi chạy LLM mã nguồn mở cục bộ</p>
+# <span class="hh-en">E.3 Considerations on running open-source LLMs locally</span> <span class="hh-vi">E.3 Lưu ý khi chạy LLM mã nguồn mở cục bộ</span>
 
 <Parallel>
 <template #en>
@@ -26,7 +24,7 @@ Mô hình ngôn ngữ lớn vận hành ở hai pha chính: huấn luyện và s
 </template>
 </Parallel>
 
-## E.3.1 Limitations of consumer hardware
+## <span class="hh-en">E.3.1 Limitations of consumer hardware</span> <span class="hh-vi">E.3.1 Hạn chế của phần cứng phổ thông</span>
 
 <Parallel>
 <template #en>
@@ -45,7 +43,7 @@ Tuy nhiên, để thử nghiệm cục bộ, phần cứng phổ thông vẫn d�
 </template>
 </Parallel>
 
-## E.3.2 Quantization
+## <span class="hh-en">E.3.2 Quantization</span> <span class="hh-vi">E.3.2 Lượng tử hóa</span>
 
 <Parallel>
 <template #en>
@@ -92,7 +90,7 @@ Các tiến bộ hiện đại trong lượng tử hóa và engine tối ưu đ�
 </template>
 </Parallel>
 
-## E.3.3 OpenAI REST API compatibility
+## <span class="hh-en">E.3.3 OpenAI REST API compatibility</span> <span class="hh-vi">E.3.3 Tương thích OpenAI REST API</span>
 
 <Parallel>
 <template #en>
@@ -111,7 +109,7 @@ Trong mục này, tôi sẽ cho các đoạn code để bạn chạy với từn
 </template>
 </Parallel>
 
-### Direct curl invocation
+### <span class="hh-en">Direct curl invocation</span> <span class="hh-vi">Gọi trực tiếp bằng curl</span>
 
 <Parallel>
 <template #en>
@@ -237,7 +235,7 @@ Với các engine suy luận cục bộ, bạn không cần kèm OpenAI key tron
 </template>
 </Parallel>
 
-### Python openai library
+### <span class="hh-en">Python openai library</span> <span class="hh-vi">Thư viện openai của Python</span>
 
 <Parallel>
 <template #en>
@@ -346,7 +344,7 @@ To adapt the example above for your inference engine and local open-source LLM, 
 </template>
 </Parallel>
 
-### LangChain's openai wrapper
+### <span class="hh-en">LangChain's openai wrapper</span> <span class="hh-vi">Wrapper openai của LangChain</span>
 
 <Parallel>
 <template #en>

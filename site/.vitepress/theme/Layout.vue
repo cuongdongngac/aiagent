@@ -21,10 +21,12 @@ import PwaInstall from './components/PwaInstall.vue';
 import SidebarToggle from './components/SidebarToggle.vue';
 import { initBilingualMode } from './composables/useBilingualMode';
 import { initLocalizedFigs } from './composables/useLocalizedFigs';
+import { initLocalizedOutline } from './composables/useLocalizedOutline';
 
 const { Layout } = DefaultTheme;
 
 initLocalizedFigs();
+initLocalizedOutline();
 
 function onMobileSidebarLinkClick(e: MouseEvent) {
   if (typeof window === 'undefined' || window.innerWidth >= 960) return;

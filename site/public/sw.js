@@ -4,8 +4,11 @@
  * - Network-first for HTML pages/navigation with fallback to cache -> /offline.html
  * - Supports SKIP_WAITING message so PwaInstall.vue can auto-install updates
  *   on mobile ("Đang cập nhật phiên bản mới...") or prompt "Đã có bản sách mới · Tải lại" on desktop.
- * Cache riêng của sách AI Agents (LangChain/LangGraph/MCP). */
-const CACHE_NAME = 'ai-agents-langchain-langgraph-mcp-v1';
+ * Cache riêng của sách AI Agents (LangChain/LangGraph/MCP).
+ * BUILD_ID là __BUILD_ID__ trong mã nguồn; scripts/stamp-build.mjs thay nó bằng
+ * mã duy nhất sau mỗi lần build để trình duyệt luôn nhận ra bản mới (updatefound). */
+const BUILD_ID = '__BUILD_ID__';
+const CACHE_NAME = `ai-agents-langchain-langgraph-mcp-${BUILD_ID}`;
 const OFFLINE_URL = '/offline.html';
 
 const PRECACHE_URLS = [
@@ -70,6 +73,10 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+
+  // Never intercept the build stamp: the page polls /version.json over the
+  // network to detect new deploys, so it must never be served from cache.
+  if (url.pathname === '/version.json') return;
 
   // Cache-first for static assets & images
   if (isStaticAsset(url, request)) {

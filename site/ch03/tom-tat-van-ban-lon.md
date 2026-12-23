@@ -9,9 +9,7 @@ next:
   link: "/ch03/tom-tat-da-tai-lieu"
 ---
 
-# Chapter 3: Summarizing Text Using LangChain
-
-<p class="chapter-subtitle-vi">Tóm tắt văn bản bằng LangChain</p>
+# <span class="hh-en">Chapter 3: Summarizing Text Using LangChain</span> <span class="hh-vi">Chương 3: Tóm tắt văn bản bằng LangChain</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -71,7 +69,7 @@ Trước khi bắt tay xây, ta sẽ xem qua các kỹ thuật tóm tắt khác 
 </template>
 </Parallel>
 
-## 3.1 Summarizing a document bigger than context window
+## <span class="hh-en">3.1 Summarizing a document bigger than context window</span> <span class="hh-vi">3.1 Tóm tắt tài liệu lớn hơn cửa sổ ngữ cảnh</span>
 
 <Parallel>
 <template #en>
@@ -186,7 +184,7 @@ Giờ hãy mở hoặc tạo một notebook đặt tên là 03-summarization_exa
 </template>
 </Parallel>
 
-### 3.1.1 Chunking the text into Document objects
+### <span class="hh-en">3.1.1 Chunking the text into Document objects</span> <span class="hh-vi">3.1.1 Chia văn bản thành các Document</span>
 
 <Parallel>
 <template #en>
@@ -241,7 +239,7 @@ Tôi sẽ bàn kỹ chiến lược chia chunk — như chia theo kích thước
 </template>
 </Parallel>
 
-### 3.1.2 Split
+### <span class="hh-en">3.1.2 Split</span> <span class="hh-vi">3.1.2 Tách (Split)</span>
 
 <Parallel>
 <template #en>
@@ -347,7 +345,7 @@ Chain trong LangChain gồm các thành phần cài đặt giao diện Runnable 
 
 </CalloutBox>
 
-### 3.1.3 Map
+### <span class="hh-en">3.1.3 Map</span> <span class="hh-vi">3.1.3 Ánh xạ (Map)</span>
 
 <Parallel>
 <template #en>
@@ -432,7 +430,7 @@ Map-reduce là mô hình lập trình xử lý tập dữ liệu lớn theo hai 
 
 </CalloutBox>
 
-### 3.1.4 Reduce
+### <span class="hh-en">3.1.4 Reduce</span> <span class="hh-vi">3.1.4 Rút gọn (Reduce)</span>
 
 <Parallel>
 <template #en>
@@ -497,7 +495,7 @@ Chain reduce gồm một hàm lambda gộp các bản tóm tắt từ chain map 
 </template>
 </Parallel>
 
-### 3.1.5 Map-reduce combined chain
+### <span class="hh-en">3.1.5 Map-reduce combined chain</span> <span class="hh-vi">3.1.5 Chain map-reduce kết hợp</span>
 
 <Parallel>
 <template #en>
@@ -532,7 +530,7 @@ Thiết lập này tách tài liệu đầu vào thành chunk một cách hiệu
 </template>
 </Parallel>
 
-### 3.1.6 Map-reduce execution
+### <span class="hh-en">3.1.6 Map-reduce execution</span> <span class="hh-vi">3.1.6 Thực thi map-reduce</span>
 
 <Parallel>
 <template #en>

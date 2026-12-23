@@ -9,9 +9,7 @@ next:
   link: "/ch05/langgraph-chuyen-doi"
 ---
 
-# Chapter 5: Agentic Workflows with LangGraph
-
-<p class="chapter-subtitle-vi">Workflow agentic với LangGraph</p>
+# <span class="hh-en">Chapter 5: Agentic Workflows with LangGraph</span> <span class="hh-vi">Chương 5: Workflow agentic với LangGraph</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -45,7 +43,7 @@ Các mô hình ngôn ngữ lớn đang thúc đẩy một thế hệ ứng dụn
 </template>
 </Parallel>
 
-## 5.1 Understanding Agentic Workflows and Agents
+## <span class="hh-en">5.1 Understanding Agentic Workflows and Agents</span> <span class="hh-vi">5.1 Hiểu workflow agentic và agent</span>
 
 <Parallel>
 <template #en>
@@ -78,7 +76,7 @@ Workflow agentic — thường gọi gọn là workflow — dẫn ứng dụng q
 </template>
 </Parallel>
 
-### 5.1.1 Workflows
+### <span class="hh-en">5.1.1 Workflows</span> <span class="hh-vi">5.1.1 Workflow</span>
 
 <Parallel>
 <template #en>
@@ -111,7 +109,7 @@ Trong mẫu Controller-Worker, controller sinh tác vụ cho các worker theo m�
 </template>
 </Parallel>
 
-### 5.1.2 Agents
+### <span class="hh-en">5.1.2 Agents</span> <span class="hh-vi">5.1.2 Agent</span>
 
 <Parallel>
 <template #en>
@@ -126,7 +124,7 @@ LLM agent dùng mô hình ngôn ngữ để cảm nhận dữ liệu, suy luận
 </template>
 </Parallel>
 
-### 5.1.3 When to Use Agent-Based Architectures
+### <span class="hh-en">5.1.3 When to Use Agent-Based Architectures</span> <span class="hh-vi">5.1.3 Khi nào dùng kiến trúc dựa trên agent</span>
 
 <Parallel>
 <template #en>
@@ -158,7 +156,7 @@ Tôi đặc biệt khuyên bài viết "Building Effective AI Agents" (Xây dự
 
 </CalloutBox>
 
-### 5.1.4 Agent Development Frameworks
+### <span class="hh-en">5.1.4 Agent Development Frameworks</span> <span class="hh-vi">5.1.4 Framework phát triển agent</span>
 
 <Parallel>
 <template #en>
@@ -173,7 +171,7 @@ Có nhiều framework để xây hệ thống agent, mỗi cái có trọng tâm
 </template>
 </Parallel>
 
-## 5.2 LangGraph Basics
+## <span class="hh-en">5.2 LangGraph Basics</span> <span class="hh-vi">5.2 Cơ bản về LangGraph</span>
 
 <Parallel>
 <template #en>
@@ -222,7 +220,7 @@ To use LangGraph effectively, it's important to understand a few key concepts—
 </template>
 </Parallel>
 
-## 5.3 Moving from LangChain Chains to LangGraph
+## <span class="hh-en">5.3 Moving from LangChain Chains to LangGraph</span> <span class="hh-vi">5.3 Từ chain LangChain sang LangGraph</span>
 
 <Parallel>
 <template #en>

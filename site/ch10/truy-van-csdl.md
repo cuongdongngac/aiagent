@@ -9,9 +9,7 @@ next:
   link: "/ch10/sql-co-cau"
 ---
 
-# Chapter 10: Query Generation, Routing and Retrieval Post-Processing
-
-<p class="chapter-subtitle-vi">Sinh truy vấn, định tuyến và hậu xử lý truy hồi</p>
+# <span class="hh-en">Chapter 10: Query Generation, Routing and Retrieval Post-Processing</span> <span class="hh-vi">Chương 10: Sinh truy vấn, định tuyến và hậu xử lý truy hồi</span>
 
 <CalloutBox type="takeaway" badge="This chapter covers · Nội dung chương">
 <Parallel compact>
@@ -55,7 +53,7 @@ Cuối cùng, bạn sẽ mài giũa kết quả lấy về để chỉ gửi n�
 </template>
 </Parallel>
 
-## 10.1 Content Database Query Generation
+## <span class="hh-en">10.1 Content Database Query Generation</span> <span class="hh-vi">10.1 Sinh truy vấn cơ sở dữ liệu nội dung</span>
 
 <Parallel>
 <template #en>
@@ -84,7 +82,7 @@ Giờ ta hãy đào vào quy trình biến câu hỏi người dùng thành truy
 </template>
 </Parallel>
 
-## 10.2 Self-Querying (Metadata Query Enrichment)
+## <span class="hh-en">10.2 Self-Querying (Metadata Query Enrichment)</span> <span class="hh-vi">10.2 Tự truy vấn (làm giàu truy vấn bằng metadata)</span>
 
 <Parallel>
 <template #en>
@@ -133,7 +131,7 @@ Giờ bạn đã hiểu căn bản truy vấn self-metadata, ta hãy đi qua cá
 </template>
 </Parallel>
 
-## 10.2.1 Ingestion: Metadata Enrichment
+## <span class="hh-en">10.2.1 Ingestion: Metadata Enrichment</span> <span class="hh-vi">10.2.1 Nạp dữ liệu: làm giàu metadata</span>
 
 <Parallel>
 <template #en>
@@ -148,7 +146,7 @@ To use metadata effectively, start by re-importing the UK tourist destination da
 </template>
 </Parallel>
 
-### Initialize the Environment
+### <span class="hh-en">Initialize the Environment</span> <span class="hh-vi">Khởi tạo môi trường</span>
 
 <Parallel>
 <template #en>
@@ -183,7 +181,7 @@ Rồi trong Jupyter Notebook, hãy vào File > New > Notebook và lưu với tê
 </template>
 </Parallel>
 
-### Define Metadata
+### <span class="hh-en">Define Metadata</span> <span class="hh-vi">Định nghĩa metadata</span>
 
 <Parallel>
 <template #en>
@@ -210,7 +208,7 @@ Hãy định nghĩa thủ công ánh xạ cho destination và region, và sinh �
 </template>
 </Parallel>
 
-### Set Up Chroma DB Collection
+### <span class="hh-en">Set Up Chroma DB Collection</span> <span class="hh-vi">Thiết lập collection Chroma DB</span>
 
 <Parallel>
 <template #en>
@@ -243,7 +241,7 @@ uk_with_metadata_collection = Chroma(
 uk_with_metadata_collection.reset_collection()  # A
 ```
 
-### Define Ingestion Content and Splitting Strategy
+### <span class="hh-en">Define Ingestion Content and Splitting Strategy</span> <span class="hh-vi">Định nghĩa nội dung nạp và chiến lược chia nhỏ</span>
 
 <Parallel>
 <template #en>
@@ -313,7 +311,7 @@ Bước tiếp là nạp nội dung và metadata liên quan.
 </template>
 </Parallel>
 
-### Ingest Content with Metadata
+### <span class="hh-en">Ingest Content with Metadata</span> <span class="hh-vi">Nạp nội dung kèm metadata</span>
 
 <Parallel>
 <template #en>
@@ -364,7 +362,7 @@ Giờ collection của bạn đã sẵn sàng, mỗi chunk tài liệu đều gi
 </template>
 </Parallel>
 
-## 10.2.2 Q & A on a Metadata-Enriched Collection
+## <span class="hh-en">10.2.2 Q & A on a Metadata-Enriched Collection</span> <span class="hh-vi">10.2.2 Hỏi đáp trên collection đã làm giàu metadata</span>
 
 <Parallel>
 <template #en>
@@ -391,7 +389,7 @@ Ta hãy khám phá các phương pháp này, bắt đầu với lọc tường m
 </template>
 </Parallel>
 
-### Querying with an Explicit Metadata Filter
+### <span class="hh-en">Querying with an Explicit Metadata Filter</span> <span class="hh-vi">Truy vấn với bộ lọc metadata tường minh</span>
 
 <Parallel>
 <template #en>
@@ -444,7 +442,7 @@ Muốn đổi bộ lọc, hãy khởi tạo một retriever mới với tham s�
 </template>
 </Parallel>
 
-### Automatically Generating Metadata Filters with SelfQueryRetriever
+### <span class="hh-en">Automatically Generating Metadata Filters with SelfQueryRetriever</span> <span class="hh-vi">Tự động sinh bộ lọc metadata bằng SelfQueryRetriever</span>
 
 <Parallel>
 <template #en>
@@ -556,7 +554,7 @@ Document(metadata={'destination': 'Newquay', 'region': 'Cornwall', 'source': 'ht
 Document(metadata={'destination': 'Newquay', 'region': 'Cornwall', 'source': 'https://en.wikivoyage.org/wiki/Newquay'}, page_content='[...]')]
 ```
 
-### Generating Metadata Filters with an LLM Function Call
+### <span class="hh-en">Generating Metadata Filters with an LLM Function Call</span> <span class="hh-vi">Sinh bộ lọc metadata bằng gọi hàm LLM</span>
 
 <Parallel>
 <template #en>
@@ -636,7 +634,7 @@ class DestinationSearch(BaseModel):
                 print(f"{field}: {getattr(self, field)}")
 ```
 
-### Build a Chroma DB Filter Statement from the Structured Query
+### <span class="hh-en">Build a Chroma DB Filter Statement from the Structured Query</span> <span class="hh-vi">Dựng câu lệnh lọc Chroma DB từ truy vấn có cấu trúc</span>
 
 <Parallel>
 <template #en>
@@ -686,7 +684,7 @@ def build_filter(destination_search: DestinationSearch):
     return chroma_filter
 ```
 
-### Build a Query Chain to Convert the Question into a Structured Query
+### <span class="hh-en">Build a Query Chain to Convert the Question into a Structured Query</span> <span class="hh-vi">Dựng chain truy vấn để đổi câu hỏi thành truy vấn có cấu trúc</span>
 
 <Parallel>
 <template #en>
@@ -846,5 +844,3 @@ Tới đây bạn đã tập trung vào sinh truy vấn giàu metadata cho vecto
 
 </template>
 </Parallel>
-
-

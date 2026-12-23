@@ -9,11 +9,9 @@ next:
   link: "/ch04/lcel-trien-khai"
 ---
 
-# Prompt Engineering and Initial Implementation
+# <span class="hh-en">Prompt Engineering and Initial Implementation</span> <span class="hh-vi">Prompt engineering và cài đặt ban đầu</span>
 
-<p class="chapter-subtitle-vi">Prompt engineering và cài đặt ban đầu</p>
-
-## 4.5 Prompt engineering
+## <span class="hh-en">4.5 Prompt engineering</span> <span class="hh-vi">4.5 Prompt engineering</span>
 
 <Parallel>
 <template #en>
@@ -28,7 +26,7 @@ Trước khi ráp các khối dựng từ mục 4.3, ta cần tập trung vào p
 </template>
 </Parallel>
 
-### 4.5.1 Crafting Web Search Prompts
+### <span class="hh-en">4.5.1 Crafting Web Search Prompts</span> <span class="hh-vi">4.5.1 Soạn prompt tìm kiếm web</span>
 
 <Parallel>
 <template #en>
@@ -217,7 +215,7 @@ Xong prompt tìm kiếm web, ta hãy sang tạo các prompt tóm tắt.
 </template>
 </Parallel>
 
-### 4.5.2 Crafting Summarization Prompts
+### <span class="hh-en">4.5.2 Crafting Summarization Prompts</span> <span class="hh-vi">4.5.2 Soạn prompt tóm tắt</span>
 
 <Parallel>
 <template #en>
@@ -274,7 +272,7 @@ SUMMARY_PROMPT_TEMPLATE = PromptTemplate.from_template(
 </template>
 </Parallel>
 
-### 4.5.3 Research Report prompt
+### <span class="hh-en">4.5.3 Research Report prompt</span> <span class="hh-vi">4.5.3 Prompt báo cáo nghiên cứu</span>
 
 <Parallel>
 <template #en>
@@ -347,7 +345,7 @@ RESEARCH_REPORT_PROMPT_TEMPLATE = PromptTemplate.from_template(
 </template>
 </Parallel>
 
-## 4.6 Initial implementation
+## <span class="hh-en">4.6 Initial implementation</span> <span class="hh-vi">4.6 Cài đặt ban đầu</span>
 
 <Parallel>
 <template #en>
@@ -362,7 +360,7 @@ Trong mục này, tôi sẽ dắt bạn qua cài đặt ban đầu của engine 
 </template>
 </Parallel>
 
-### 4.6.1 Importing Functions and Prompt Templates
+### <span class="hh-en">4.6.1 Importing Functions and Prompt Templates</span> <span class="hh-vi">4.6.1 Import hàm và mẫu prompt</span>
 
 <Parallel>
 <template #en>
@@ -403,7 +401,7 @@ from prompts import (
 </template>
 </Parallel>
 
-### 4.6.2 Setting constants and input variables
+### <span class="hh-en">4.6.2 Setting constants and input variables</span> <span class="hh-vi">4.6.2 Đặt hằng số và biến đầu vào</span>
 
 <Parallel>
 <template #en>
@@ -442,7 +440,7 @@ question = 'What can I see and do in the Spanish town of Astorga?'
 </template>
 </Parallel>
 
-### 4.6.3 Instantiating the LLM client
+### <span class="hh-en">4.6.3 Instantiating the LLM client</span> <span class="hh-vi">4.6.3 Khởi tạo LLM client</span>
 
 <Parallel>
 <template #en>
@@ -465,7 +463,7 @@ llm = get_llm()
 </template>
 </Parallel>
 
-### 4.6.4 Generating the web searches and collecting the results
+### <span class="hh-en">4.6.4 Generating the web searches and collecting the results</span> <span class="hh-vi">4.6.4 Sinh các tìm kiếm web và thu thập kết quả</span>
 
 <Parallel>
 <template #en>
@@ -648,7 +646,7 @@ Giờ search_query_and_result_url_list có 9 dictionary, đúng như mong đợi
 </template>
 </Parallel>
 
-### 4.6.5 Scraping the web results
+### <span class="hh-en">4.6.5 Scraping the web results</span> <span class="hh-vi">4.6.5 Cạo kết quả web</span>
 
 <Parallel>
 <template #en>
@@ -695,7 +693,7 @@ Bước tiếp là tóm tắt thông tin thu từ mỗi trang web.
 </template>
 </Parallel>
 
-### 4.6.6 Summarizing the web results
+### <span class="hh-en">4.6.6 Summarizing the web results</span> <span class="hh-vi">4.6.6 Tóm tắt kết quả web</span>
 
 <Parallel>
 <template #en>
@@ -754,7 +752,7 @@ Với các bản tóm tắt này, bạn đã biên soạn đủ mọi thông tin
 </template>
 </Parallel>
 
-### 4.6.7 Generating the research report
+### <span class="hh-en">4.6.7 Generating the research report</span> <span class="hh-vi">4.6.7 Sinh báo cáo nghiên cứu</span>
 
 <Parallel>
 <template #en>
