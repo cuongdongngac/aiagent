@@ -181,6 +181,25 @@ for (const chDir of chapterDirs) {
   }
 }
 
+// 6. Check site/index.md headings are bilingual and have no section-subtitle-vi leftovers
+{
+  const indexPath = path.join(siteDir, 'index.md');
+  if (fs.existsSync(indexPath)) {
+    const indexRaw = fs.readFileSync(indexPath, 'utf8');
+    const indexBody = stripInlineCode(stripFencedCode(stripFrontmatter(indexRaw)));
+    if (indexBody.includes('section-subtitle-vi')) {
+      errors.push('[Subtitle Leftover] index.md: section-subtitle-vi must move into hh-en/hh-vi spans');
+    }
+    const htmlHeadingRe = /<h([1-3])\b[^>]*>([\s\S]*?)<\/h\1>/gi;
+    let hm;
+    while ((hm = htmlHeadingRe.exec(indexBody)) !== null) {
+      if (!hm[2].includes('class="hh-en"') || !hm[2].includes('class="hh-vi"')) {
+        errors.push(`[Heading Not Bilingual] index.md: <h${hm[1]}> needs hh-en + hh-vi spans`);
+      }
+    }
+  }
+}
+
 console.log(
   `[check-site] Checked ${checkedFiles} chapter file(s), ${totalParallels} <Parallel> block(s), ${totalFigRefs} <FigRef> reference(s), ${Object.keys(figsData.byId || {}).length} figure(s).`
 );

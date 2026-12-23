@@ -1,7 +1,15 @@
 <template>
   <section class="shared-block">
-    <header v-if="title || titleVi || badge" class="shared-block-header">
-      <span v-if="badge" class="shared-block-badge">
+    <header
+      v-if="title || titleVi || badge"
+      class="shared-block-header"
+      :class="{ 'has-bilingual-title': Boolean(title && titleVi) }"
+    >
+      <span
+        v-if="badge"
+        class="shared-block-badge"
+        :class="{ 'is-bilingual': Boolean(badgeVi) }"
+      >
         <span class="shared-block-badge-en">{{ badgeEn }}</span>
         <span v-if="badgeVi" class="shared-block-badge-vi">{{ badgeVi }}</span>
       </span>

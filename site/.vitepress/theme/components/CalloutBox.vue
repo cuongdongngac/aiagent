@@ -1,11 +1,15 @@
 <template>
   <aside class="callout-box" :class="`callout-${resolvedType}`">
     <header class="callout-header">
-      <span class="callout-badge">
+      <span class="callout-badge" :class="{ 'is-bilingual': Boolean(resolvedBadgeVi) }">
         <span class="callout-badge-en">{{ resolvedBadgeEn }}</span>
         <span v-if="resolvedBadgeVi" class="callout-badge-vi">{{ resolvedBadgeVi }}</span>
       </span>
-      <div v-if="title || titleVi" class="callout-titles">
+      <div
+        v-if="title || titleVi"
+        class="callout-titles"
+        :class="{ 'is-bilingual': Boolean(title && titleVi) }"
+      >
         <span v-if="title" class="callout-title-en">{{ title }}</span>
         <span v-if="titleVi" class="callout-title-vi">{{ titleVi }}</span>
       </div>

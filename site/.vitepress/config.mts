@@ -47,7 +47,10 @@ export default defineConfig({
   },
 
   themeConfig: {
-    siteTitle: 'AI Agent và Ứng dụng với LangChain, LangGraph và MCP',
+    siteTitle: bi(
+      'AI Agent và Ứng dụng với LangChain, LangGraph và MCP',
+      'AI Agents and Applications with LangChain, LangGraph, and MCP'
+    ),
 
     search: {
       provider: 'local',

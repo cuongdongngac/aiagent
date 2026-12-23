@@ -22,7 +22,7 @@
           active: isActive(ch),
           pending: !ch.ready,
         }"
-        :title="ch.ready ? `${ch.titleVi} · ${ch.titleEn}` : `${ch.titleVi} (Chưa dịch)`"
+        :title="pillTitle(ch)"
         :aria-current="isActive(ch) ? 'page' : undefined"
         @click="onClickChapter($event, ch)"
       >
@@ -76,6 +76,15 @@ const itemRefs = new Map<string, HTMLElement>();
 function setItemRef(id: string, el: HTMLElement | null) {
   if (el) itemRefs.set(id, el);
   else itemRefs.delete(id);
+}
+
+function pillTitle(ch: ChapterItem) {
+  if (!ch.ready) {
+    return mode.value === 'en' ? `${ch.titleEn} (Pending)` : `${ch.titleVi} (Chưa dịch)`;
+  }
+  if (mode.value === 'en') return ch.titleEn;
+  if (mode.value === 'both') return `${ch.titleVi} · ${ch.titleEn}`;
+  return ch.titleVi;
 }
 
 function isActive(ch: ChapterItem) {

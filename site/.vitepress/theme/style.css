@@ -243,6 +243,24 @@ html[data-bilingual-mode='both'] .chapter-pill {
   line-height: 1.22;
 }
 
+/* Keep the top navbar book title single-language in 2-column mode so it fits cleanly inside 64px height */
+html[data-bilingual-mode='both'] .VPNavBarTitle .nav-bi .nav-en {
+  display: none;
+}
+
+/* Standalone bilingual inline/block elements (.bi-vi / .bi-en) */
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both']) .bi-en {
+  display: none;
+}
+
+html[data-bilingual-mode='en'] .bi-vi {
+  display: none;
+}
+
+html[data-bilingual-mode='both'] .bi-vi + .bi-en {
+  margin-top: 6px;
+}
+
 /* ============================================================================
  * Bilingual headings (.hh-en / .hh-vi spans inside h1/h2/h3)
  * ============================================================================ */
@@ -269,6 +287,63 @@ html[data-bilingual-mode='both'] .vp-doc .hh-vi {
   line-height: 1.35;
   opacity: 0.82;
   margin-top: 2px;
+}
+
+/* ============================================================================
+ * Bilingual CalloutBox & SharedBlock badges/titles in 1-column VI / EN modes
+ * ============================================================================ */
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .callout-badge.is-bilingual
+  .callout-badge-en,
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .callout-titles.is-bilingual
+  .callout-title-en,
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .shared-block-badge.is-bilingual
+  .shared-block-badge-en,
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .shared-block-header.has-bilingual-title
+  .shared-block-title-en {
+  display: none;
+}
+
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .callout-badge.is-bilingual
+  .callout-badge-vi,
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .shared-block-badge.is-bilingual
+  .shared-block-badge-vi {
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 700;
+  opacity: 1;
+}
+
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .callout-titles.is-bilingual
+  .callout-title-vi {
+  font-size: 14.5px;
+  font-style: normal;
+  font-weight: 650;
+  color: var(--vp-c-text-1);
+}
+
+html:not([data-bilingual-mode='en']):not([data-bilingual-mode='both'])
+  .shared-block-header.has-bilingual-title
+  .shared-block-title-vi {
+  font-size: 13.5px;
+  font-style: normal;
+  font-weight: 650;
+  color: var(--vp-c-text-1);
+}
+
+html[data-bilingual-mode='en'] .callout-badge.is-bilingual .callout-badge-vi,
+html[data-bilingual-mode='en'] .callout-titles.is-bilingual .callout-title-vi,
+html[data-bilingual-mode='en'] .shared-block-badge.is-bilingual .shared-block-badge-vi,
+html[data-bilingual-mode='en']
+  .shared-block-header.has-bilingual-title
+  .shared-block-title-vi {
+  display: none;
 }
 
 /* ============================================================================
@@ -484,9 +559,9 @@ html[data-bilingual-mode='both'] .vp-doc .hh-vi {
   text-wrap: balance;
 }
 
-/* Shared section titles (e.g. roadmap part headings): EN heading + VI subtitle */
+/* Shared section titles (e.g. roadmap part headings): bilingual .hh-en / .hh-vi */
 .vp-doc .part-title {
-  margin-bottom: 2px;
+  margin-bottom: 14px;
   text-align: center;
   text-wrap: balance;
 }
