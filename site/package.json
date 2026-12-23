@@ -1,0 +1,18 @@
+{
+  "name": "ai-agents-langchain-langgraph-mcp-bilingual",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev .",
+    "build": "vitepress build .",
+    "preview": "vitepress preview .",
+    "sync-figs": "node ../_tools/sync-figs.mjs",
+    "check-site": "node ../_tools/check-site.mjs",
+    "test": "node ../_tools/test-pwa-update.mjs",
+    "check": "node ../_tools/test-pwa-update.mjs && node ../_tools/sync-figs.mjs && vitepress build . && node ../_tools/check-site.mjs"
+  },
+  "devDependencies": {
+    "markdown-it-mathjax3": "^4.3.2",
+    "vitepress": "^1.6.3"
+  }
+}

@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "fig-1-1",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/gioi-thieu-langchain",
+    "figCodes": [
+      "1.1"
+    ],
+    "srcEn": "/figs/ch01/fig-1-1.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.1 LangChain architecture: The Document Loader imports data, which the Text Splitter divides into chunks. These are vectorized by an Embedding Model, stored in a Vector Store, and retrieved through a Retriever for the LLM. The LLM Cache checks for prior requests to return cached responses, while the Output Parser formats the LLM's final response.",
+    "captionVi": "Hình 1.1 Kiến trúc LangChain: Document Loader nạp dữ liệu, Text Splitter chia thành các chunk. Các chunk được vector hóa bởi Embedding Model, lưu trong Vector Store rồi truy hồi qua Retriever cho LLM. LLM Cache kiểm tra các yêu cầu trước đó để trả đáp án đã lưu, còn Output Parser định dạng phản hồi cuối của LLM.",
+    "sha256En": "e23c00d59d745d1c121385a0c0e73e715626637fb214db97d49dd9387d170fa7",
+    "sha256Vi": "e23c00d59d745d1c121385a0c0e73e715626637fb214db97d49dd9387d170fa7"
+  },
+  {
+    "id": "fig-1-2",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/gioi-thieu-langchain",
+    "figCodes": [
+      "1.2"
+    ],
+    "srcEn": "/figs/ch01/fig-1-2.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.2 Object model of classes associated with the Document core entity, including Document loaders (which create Document objects), splitters (which create a list of Document objects), vector stores (which store Document objects in vector stores) and retrievers (which retrieve Document objects from vector stores and other sources).",
+    "captionVi": "Hình 1.2 Mô hình đối tượng của các lớp gắn với thực thể lõi Document, gồm Document loader (tạo đối tượng Document), splitter (tạo danh sách đối tượng Document), vector store (lưu đối tượng Document trong kho vector) và retriever (truy hồi đối tượng Document từ kho vector và các nguồn khác).",
+    "sha256En": "d54b576143e08b3e76062b377787d8d93658643cc519d76f8df79cde0f09cd84",
+    "sha256Vi": "d54b576143e08b3e76062b377787d8d93658643cc519d76f8df79cde0f09cd84"
+  },
+  {
+    "id": "fig-1-3",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/gioi-thieu-langchain",
+    "figCodes": [
+      "1.3"
+    ],
+    "srcEn": "/figs/ch01/fig-1-3.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.3 Object model of classes associated with Language Models, including Prompt Templates and Prompt Values.",
+    "captionVi": "Hình 1.3 Mô hình đối tượng của các lớp gắn với Language Model, gồm Prompt Template và Prompt Value.",
+    "sha256En": "442d872c4a8e6ff804afc3ed44a57911b8176586e8dde323da2a8f5172a09690",
+    "sha256Vi": "442d872c4a8e6ff804afc3ed44a57911b8176586e8dde323da2a8f5172a09690"
+  },
+  {
+    "id": "fig-1-4",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/ung-dung-llm-va-agent",
+    "figCodes": [
+      "1.4"
+    ],
+    "srcEn": "/figs/ch01/fig-1-4.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.4 A summarization engine efficiently summarizes and stores content from large volumes of text and can be invoked by other systems through REST API.",
+    "captionVi": "Hình 1.4 Engine tóm tắt tóm gọn và lưu trữ hiệu quả nội dung từ khối lượng text lớn, các hệ thống khác có thể gọi nó qua REST API.",
+    "sha256En": "1f101aa9ceab434c5f8b85e7342a5a2f99601de0c55de60a2fee544bab7e76fb",
+    "sha256Vi": "1f101aa9ceab434c5f8b85e7342a5a2f99601de0c55de60a2fee544bab7e76fb"
+  },
+  {
+    "id": "fig-1-5",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/ung-dung-llm-va-agent",
+    "figCodes": [
+      "1.5"
+    ],
+    "srcEn": "/figs/ch01/fig-1-5.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.5 A Q&A engine implemented with RAG design: an LLM query engine stores domain-specific document information in a vector store. When an external system sends a query, it converts the natural language question into its embeddings (or vector) representation, retrieves the related documents from the vector store, and then gives the LLM the information it needs to craft a natural language response.",
+    "captionVi": "Hình 1.5 Engine Q&A cài đặt theo thiết kế RAG: engine truy vấn LLM lưu thông tin tài liệu theo miền trong vector store. Khi hệ thống ngoài gửi truy vấn tới, nó chuyển câu hỏi ngôn ngữ tự nhiên thành biểu diễn embedding (vector), truy hồi các document liên quan từ vector store rồi cung cấp cho LLM thông tin cần thiết để soạn câu trả lời bằng ngôn ngữ tự nhiên.",
+    "sha256En": "64ccb8852c9441e4c2d7f3e6b2c4381f5c3dce25736d5e276ffff75ee5385d8a",
+    "sha256Vi": "64ccb8852c9441e4c2d7f3e6b2c4381f5c3dce25736d5e276ffff75ee5385d8a"
+  },
+  {
+    "id": "fig-1-6",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/ung-dung-llm-va-agent",
+    "figCodes": [
+      "1.6"
+    ],
+    "srcEn": "/figs/ch01/fig-1-6.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-6.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.6 A summarization chatbot has some similarities with a summarization engine, but it offers an interactive experience where the LLM and the user can work together to fine-tune and improve the results.",
+    "captionVi": "Hình 1.6 Chatbot tóm tắt có vài điểm giống engine tóm tắt, nhưng mang lại trải nghiệm tương tác nơi LLM và người dùng cùng nhau tinh chỉnh và cải thiện kết quả.",
+    "sha256En": "99b531f5aebda361e047d3102abb0b9b3b5210b7de474614a2ddbc748a0ea5af",
+    "sha256Vi": "99b531f5aebda361e047d3102abb0b9b3b5210b7de474614a2ddbc748a0ea5af"
+  },
+  {
+    "id": "fig-1-7",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/ung-dung-llm-va-agent",
+    "figCodes": [
+      "1.7"
+    ],
+    "srcEn": "/figs/ch01/fig-1-7.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-7.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.7 Sequence diagram that outlines how a user interacts with an LLM through a chatbot to create a more concise summary.",
+    "captionVi": "Hình 1.7 Biểu đồ trình tự phác thảo cách người dùng tương tác với LLM qua chatbot để tạo bản tóm tắt súc tích hơn.",
+    "sha256En": "d68498677781d3d6871ef9307e0a98ec38ccc8a3a874d4313da4e93aafb19b2f",
+    "sha256Vi": "d68498677781d3d6871ef9307e0a98ec38ccc8a3a874d4313da4e93aafb19b2f"
+  },
+  {
+    "id": "fig-1-8",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/ung-dung-llm-va-agent",
+    "figCodes": [
+      "1.8"
+    ],
+    "srcEn": "/figs/ch01/fig-1-8.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-8.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.8 Workflow of an AI agent tasked with assembling holiday packages: An external client system sends a customized holiday request in natural language. The agent prompts the LLM to select tools and formulate queries in technology-specific formats. The agent executes the queries, gathers the results, and sends them back to the LLM, along with the original request, to obtain a comprehensive holiday package summary. Finally, the agent forwards the summarized package to the client system.",
+    "captionVi": "Hình 1.8 Workflow của AI agent được giao ráp gói du lịch: hệ thống client ngoài gửi yêu cầu du lịch tùy chỉnh bằng ngôn ngữ tự nhiên. Agent ra prompt cho LLM để chọn tool và soạn truy vấn theo đúng định dạng từng công nghệ. Agent thực thi truy vấn, gom kết quả rồi gửi lại cho LLM cùng yêu cầu gốc để có bản tóm tắt gói du lịch đầy đủ. Cuối cùng agent chuyển gói đã tóm tắt cho hệ thống client.",
+    "sha256En": "27a29674aed84a681081acb43ffa2aa6d58f53a5492902c4bd579ad934a80686",
+    "sha256Vi": "27a29674aed84a681081acb43ffa2aa6d58f53a5492902c4bd579ad934a80686"
+  },
+  {
+    "id": "fig-1-9",
+    "chapter": "ch01",
+    "pageUrl": "/ch01/use-case-va-thich-ung-llm",
+    "figCodes": [
+      "1.9"
+    ],
+    "srcEn": "/figs/ch01/fig-1-9.jpg",
+    "srcVi": "/figs-vi/ch01/fig-1-9.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 1.9 A collection of documents is split into text chunks and transformed into vector-based embeddings. Both text chunks and related embeddings are then stored in a vector store.",
+    "captionVi": "Hình 1.9 Một tập document được chia thành các chunk text rồi biến thành embedding dạng vector. Cả chunk text lẫn embedding liên quan sau đó đều lưu trong vector store.",
+    "sha256En": "68454bd00299bdfb9c767568ce3d1fb2369e2d4b7796f53e51859d89a27c2a9d",
+    "sha256Vi": "68454bd00299bdfb9c767568ce3d1fb2369e2d4b7796f53e51859d89a27c2a9d"
+  },
+  {
+    "id": "fig-2-1",
+    "chapter": "ch02",
+    "pageUrl": "/ch02/chay-prompt-bang-code",
+    "figCodes": [
+      "2.1"
+    ],
+    "srcEn": "/figs/ch02/fig-2-1.jpg",
+    "srcVi": "/figs-vi/ch02/fig-2-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 2.1 Creating a new Jupyter notebook: create the notebook with the menu File > New > Notebook and then rename the file to prompt_examples.ipynb.",
+    "captionVi": "Hình 2.1 Tạo Jupyter notebook mới: tạo notebook bằng menu File > New > Notebook rồi đổi tên file thành prompt_examples.ipynb.",
+    "sha256En": "6d898e0e6e67ee92df7fb84c0da02a35cf346def8f27b4be4284162f89406034",
+    "sha256Vi": "6d898e0e6e67ee92df7fb84c0da02a35cf346def8f27b4be4284162f89406034"
+  },
+  {
+    "id": "fig-3-2",
+    "chapter": "ch03",
+    "pageUrl": "/ch03/tom-tat-da-tai-lieu",
+    "figCodes": [
+      "3.2"
+    ],
+    "srcEn": "/figs/ch03/fig-3-2.jpg",
+    "srcVi": "/figs-vi/ch03/fig-3-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 3.2 Summarizing across documents using the Map-Reduce technique seen earlier: in this method, each document chunk undergoes a map operation to generate a summary. These individual summaries are then further condensed into a single summary through the reduce operation.",
+    "captionVi": "Hình 3.2 Tóm tắt đa tài liệu bằng kỹ thuật Map-Reduce đã thấy: mỗi chunk tài liệu trải qua thao tác map để sinh bản tóm tắt. Các bản tóm tắt riêng lẻ sau đó được nén tiếp thành một bản duy nhất qua thao tác reduce.",
+    "sha256En": "6059118deb868800d3266b8a07a2b22b64b235e1e939995fbbada932f32a46c8",
+    "sha256Vi": "6059118deb868800d3266b8a07a2b22b64b235e1e939995fbbada932f32a46c8"
+  },
+  {
+    "id": "fig-3-3",
+    "chapter": "ch03",
+    "pageUrl": "/ch03/tom-tat-da-tai-lieu",
+    "figCodes": [
+      "3.3"
+    ],
+    "srcEn": "/figs/ch03/fig-3-3.jpg",
+    "srcVi": "/figs-vi/ch03/fig-3-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 3.3 Summarizing across documents using the Refine technique: with this approach, a final summary is constructed incrementally by iteratively summarizing the combination of the current final summary and one of the document chunks. This process continues until all document chunks have been processed, resulting in the completion of the final summary.",
+    "captionVi": "Hình 3.3 Tóm tắt đa tài liệu bằng kỹ thuật Refine: bản tóm tắt cuối được dựng dần bằng cách tóm tắt lặp đi lặp lại sự kết hợp giữa bản tóm tắt hiện tại với từng chunk tài liệu. Quá trình tiếp diễn tới khi mọi chunk đều được xử lý, cho ra bản tóm tắt cuối hoàn chỉnh.",
+    "sha256En": "bbdf034d4133e60b5eae84c390a5defe7579f4f6ce4a36237b6182276f0fc399",
+    "sha256Vi": "bbdf034d4133e60b5eae84c390a5defe7579f4f6ce4a36237b6182276f0fc399"
+  },
+  {
+    "id": "fig-3-4",
+    "chapter": "ch03",
+    "pageUrl": "/ch03/tom-tat-da-tai-lieu",
+    "figCodes": [
+      "3.4"
+    ],
+    "srcEn": "/figs/ch03/fig-3-4.jpg",
+    "srcVi": "/figs-vi/ch03/fig-3-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 3.4 Summarization flowchart. This flowchart guides you in selecting the right summarization approach based on whether you need to summarize multiple unrelated documents and whether the input text fits within the context window.",
+    "captionVi": "Hình 3.4 Sơ đồ chọn kỹ thuật tóm tắt. Sơ đồ này dẫn bạn chọn đúng cách tóm tắt dựa trên việc bạn có cần tóm tắt nhiều tài liệu không liên quan không và text đầu vào có vừa context window không.",
+    "sha256En": "2936c2b5736335efcba507012556524b34ae10f4696b3cfd95648ac366dd8603",
+    "sha256Vi": "2936c2b5736335efcba507012556524b34ae10f4696b3cfd95648ac366dd8603"
+  },
+  {
+    "id": "fig-3-1",
+    "chapter": "ch03",
+    "pageUrl": "/ch03/tom-tat-van-ban-lon",
+    "figCodes": [
+      "3.1"
+    ],
+    "srcEn": "/figs/ch03/fig-3-1.jpg",
+    "srcVi": "/figs-vi/ch03/fig-3-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 3.1 Summarizing a document bigger than the LLM's context window: this involves splitting the document into smaller chunks, summarizing each chunk, and then summarizing the combined chunk summaries.",
+    "captionVi": "Hình 3.1 Tóm tắt tài liệu lớn hơn context window của LLM: chia tài liệu thành các chunk nhỏ hơn, tóm tắt từng chunk rồi tóm tắt tiếp các bản tóm tắt chunk đã gộp lại.",
+    "sha256En": "707cd639ca1a3887fa3f3dcc228d7150df11d6c4f23d7391f2c8f5b6014a701e",
+    "sha256Vi": "707cd639ca1a3887fa3f3dcc228d7150df11d6c4f23d7391f2c8f5b6014a701e"
+  },
+  {
+    "id": "fig-4-4",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/chuc-nang-loi",
+    "figCodes": [
+      "4.4"
+    ],
+    "srcEn": "/figs/ch04/fig-4-4.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.4 Automated research summarization engine: Ask a question, and the engine performs a web search, returns URLs, scrapes and summarizes web pages, and compiles a research report for you.",
+    "captionVi": "Hình 4.4 Engine tóm tắt nghiên cứu tự động: Bạn đặt câu hỏi, engine tìm kiếm web, trả về URL, cào và tóm tắt các trang web rồi biên soạn báo cáo nghiên cứu cho bạn.",
+    "sha256En": "859accfb9851fd0c57f5e4711a468d2599f3a543a015f2cd9d197e5c26bf0879",
+    "sha256Vi": "859accfb9851fd0c57f5e4711a468d2599f3a543a015f2cd9d197e5c26bf0879"
+  },
+  {
+    "id": "fig-4-5",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/chuc-nang-loi",
+    "figCodes": [
+      "4.5"
+    ],
+    "srcEn": "/figs/ch04/fig-4-5.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.5 Revised system architecture diagram, incorporating query rewriting: The process begins by tasking the LLM to generate a specified number of queries based on the user's research question. These queries are then submitted to the search engine. The subsequent processing remains consistent with the illustration in figure 4.2.",
+    "captionVi": "Hình 4.5 Biểu đồ kiến trúc hệ thống sửa lại, tích hợp viết lại truy vấn: Quy trình bắt đầu bằng việc giao cho LLM sinh một số truy vấn nhất định dựa trên câu hỏi nghiên cứu của người dùng. Các truy vấn này sau đó được gửi tới công cụ tìm kiếm. Các bước xử lý tiếp theo nhất quán với minh họa trong hình 4.2.",
+    "sha256En": "4f9ed2961c1c1da9d18a5a77f0c6e751a5a5b537d432bc4e4c00fb9d3ef8e492",
+    "sha256Vi": "4f9ed2961c1c1da9d18a5a77f0c6e751a5a5b537d432bc4e4c00fb9d3ef8e492"
+  },
+  {
+    "id": "fig-4-6",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/lcel-trien-khai",
+    "figCodes": [
+      "4.6"
+    ],
+    "srcEn": "/figs/ch04/fig-4-6.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-6.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.6 Architecture of the chain-based research summarization engine: Each step of the process is re-implemented as a mini-chain; all mini-chains are assembled into a master Web Research chain.",
+    "captionVi": "Hình 4.6 Kiến trúc engine tóm tắt nghiên cứu dạng chain: Mỗi bước của quy trình được cài đặt lại thành một mini-chain; mọi mini-chain được ráp thành một chain Web Research chủ.",
+    "sha256En": "9ea9d70063b179099c6357d6edecddbe9c1cc067f8bc8b35170ba0d90b9a0baa",
+    "sha256Vi": "9ea9d70063b179099c6357d6edecddbe9c1cc067f8bc8b35170ba0d90b9a0baa"
+  },
+  {
+    "id": "fig-4-7",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/lcel-trien-khai",
+    "figCodes": [
+      "4.7"
+    ],
+    "srcEn": "/figs/ch04/fig-4-7.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-7.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.7 The Search and Summarization chain is made up of three chains: a web search chain, a scraping and summarization chain, and a summary compilation chain.",
+    "captionVi": "Hình 4.7 Chain Search and Summarization gồm ba chain: một chain tìm kiếm web, một chain cào và tóm tắt, và một chain biên soạn tóm tắt.",
+    "sha256En": "f7869e2813ad7d84386c136dd12ef798e2616c8bd9fb12d99601b56453de6577",
+    "sha256Vi": "f7869e2813ad7d84386c136dd12ef798e2616c8bd9fb12d99601b56453de6577"
+  },
+  {
+    "id": "fig-4-8",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/lcel-trien-khai",
+    "figCodes": [
+      "4.8"
+    ],
+    "srcEn": "/figs/ch04/fig-4-8.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-8.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.8 Chain architectural diagram showing how parallelization is applied in the research summarization engine, highlighting the execution of separate chain instances in parallel for efficiency.",
+    "captionVi": "Hình 4.8 Biểu đồ kiến trúc chain cho thấy song song hóa được áp dụng ra sao trong engine tóm tắt nghiên cứu, nhấn mạnh việc thực thi song song các thực thể chain riêng lẻ để tăng hiệu quả.",
+    "sha256En": "09777d7cce24e4c99fd212081e3551e35ed1a5dffd62ee00c62e57b9755ba0ee",
+    "sha256Vi": "09777d7cce24e4c99fd212081e3551e35ed1a5dffd62ee00c62e57b9755ba0ee"
+  },
+  {
+    "id": "fig-4-9",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/lcel-trien-khai",
+    "figCodes": [
+      "4.9"
+    ],
+    "srcEn": "/figs/ch04/fig-4-9.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-9.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.9 Enhanced Search and Summarization chain diagram: The Search Result URLs chain generates multiple URLs; each URL initiates an instance of the Result Text and Summary chain, which in turn produces a corresponding summary. These summaries are then consolidated into a single text string by the Joined Summary chain.",
+    "captionVi": "Hình 4.9 Biểu đồ chain Search and Summarization tăng cường: Chain Search Result URLs sinh nhiều URL; mỗi URL khởi động một thực thể chain Result Text and Summary để cho ra bản tóm tắt tương ứng. Các bản tóm tắt này sau đó được hợp nhất thành một chuỗi text duy nhất bởi chain Joined Summary.",
+    "sha256En": "bc6ba2e9a6b8bc19418c2a7286a8b4022df7dfbc1038b03d0d537ef41682b5bd",
+    "sha256Vi": "bc6ba2e9a6b8bc19418c2a7286a8b4022df7dfbc1038b03d0d537ef41682b5bd"
+  },
+  {
+    "id": "fig-4-10",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/lcel-trien-khai",
+    "figCodes": [
+      "4.10"
+    ],
+    "srcEn": "/figs/ch04/fig-4-10.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-10.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.10 Web Research chain: This illustrates how each web search initiated by the Web Searches chain triggers a separate instance of the Search and Summarization chain. These instances operate concurrently, each producing a summary. These summaries are then compiled by the Research Report chain into the comprehensive final research report.",
+    "captionVi": "Hình 4.10 Chain Web Research: Hình minh họa mỗi web search do chain Web Searches khởi xướng kích hoạt một thực thể riêng của chain Search and Summarization ra sao. Các thực thể này vận hành đồng thời, mỗi cái cho ra một bản tóm tắt. Các bản tóm tắt sau đó được chain Research Report biên soạn thành báo cáo nghiên cứu cuối toàn diện.",
+    "sha256En": "ec7b4a8e96f853a678155e3512b60ea145a5b8ff4d90883a2973d90c22e66ab3",
+    "sha256Vi": "ec7b4a8e96f853a678155e3512b60ea145a5b8ff4d90883a2973d90c22e66ab3"
+  },
+  {
+    "id": "fig-4-1",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/tong-quan-du-an",
+    "figCodes": [
+      "4.1"
+    ],
+    "srcEn": "/figs/ch04/fig-4-1.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.1 Semi-automated summarization with LLM: You prompt ChatGPT to summarize each web search result and then compile them into a consolidated summary.",
+    "captionVi": "Hình 4.1 Tóm tắt bán tự động bằng LLM: Bạn ra prompt cho ChatGPT tóm tắt từng kết quả tìm kiếm web rồi biên soạn chúng thành bản tóm tắt hợp nhất.",
+    "sha256En": "9c7e245343b6fbf5f3af61ab8bfa61bebc60758d1e7be17a9e3bb27eb7a689c3",
+    "sha256Vi": "9c7e245343b6fbf5f3af61ab8bfa61bebc60758d1e7be17a9e3bb27eb7a689c3"
+  },
+  {
+    "id": "fig-4-2",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/tong-quan-du-an",
+    "figCodes": [
+      "4.2"
+    ],
+    "srcEn": "/figs/ch04/fig-4-2.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.2 Automated research summarization engine: Ask a question, and the engine performs a web search, returns URLs, scrapes and summarizes web pages, and compiles a research report for you.",
+    "captionVi": "Hình 4.2 Engine tóm tắt nghiên cứu tự động: Bạn đặt câu hỏi, engine tìm kiếm web, trả về URL, cào và tóm tắt các trang web rồi biên soạn báo cáo nghiên cứu cho bạn.",
+    "sha256En": "98b72059287b3370811f1482435480c80b989ae63195038ce1393dae448ed274",
+    "sha256Vi": "98b72059287b3370811f1482435480c80b989ae63195038ce1393dae448ed274"
+  },
+  {
+    "id": "fig-4-3",
+    "chapter": "ch04",
+    "pageUrl": "/ch04/tong-quan-du-an",
+    "figCodes": [
+      "4.3"
+    ],
+    "srcEn": "/figs/ch04/fig-4-3.jpg",
+    "srcVi": "/figs-vi/ch04/fig-4-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 4.3 Screenshot of the Extensions marketplace panel: 1) Select the Extensions menu; 2) enter python in the search box; 3) Select Python (from Microsoft) and click Install.",
+    "captionVi": "Hình 4.3 Ảnh chụp panel Extensions marketplace: 1) Chọn menu Extensions; 2) gõ python vào ô tìm kiếm; 3) Chọn Python (của Microsoft) rồi bấm Install.",
+    "sha256En": "74b58f1479b44f442759b537171f0cd761819b6c691da8903cba23f32cd7855b",
+    "sha256Vi": "74b58f1479b44f442759b537171f0cd761819b6c691da8903cba23f32cd7855b"
+  },
+  {
+    "id": "fig-5-3",
+    "chapter": "ch05",
+    "pageUrl": "/ch05/langgraph-chuyen-doi",
+    "figCodes": [
+      "5.3"
+    ],
+    "srcEn": "/figs/ch05/fig-5-3.jpg",
+    "srcVi": "/figs-vi/ch05/fig-5-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 5.3 LangGraph core Components: a strongly typed state (in this example, modelled with ResearchState) flows through the workflow. Nodes, usually Python functions (like def select_assistant), perform tasks, and edges create directed data flows between nodes, in some cases with conditional paths.",
+    "captionVi": "Hình 5.3 Các thành phần lõi LangGraph: một state kiểu mạnh (trong ví dụ này mô hình bằng ResearchState) chảy qua workflow. Các node — thường là hàm Python (như def select_assistant) — thực hiện tác vụ, còn các edge tạo luồng dữ liệu có hướng giữa các node, trong vài trường hợp kèm đường có điều kiện.",
+    "sha256En": "ff0c1ec2dd8dcea9cdc85df6e8cb4ad8cb2252cda16e2937959a1a2ed8324d4f",
+    "sha256Vi": "ff0c1ec2dd8dcea9cdc85df6e8cb4ad8cb2252cda16e2937959a1a2ed8324d4f"
+  },
+  {
+    "id": "fig-5-1",
+    "chapter": "ch05",
+    "pageUrl": "/ch05/workflow-va-agent",
+    "figCodes": [
+      "5.1"
+    ],
+    "srcEn": "/figs/ch05/fig-5-1.jpg",
+    "srcVi": "/figs-vi/ch05/fig-5-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 5.1 Workflows and agents: workflows use the LLM to choose the next step from a fixed set of options, such as routing a request to a SQL database or a REST API and synthesizing the answer with the related results. Agents, however, dynamically select and combine tools to achieve their objectives.",
+    "captionVi": "Hình 5.1 Workflow và agent: workflow dùng LLM để chọn bước tiếp theo từ một tập lựa chọn cố định, như định tuyến yêu cầu tới cơ sở dữ liệu SQL hay REST API rồi tổng hợp đáp án cùng kết quả liên quan. Agent thì tự động chọn và kết hợp các tool để đạt mục tiêu.",
+    "sha256En": "1fc70f812daf1b8d133a5f62424ca385bc6663d77ba3b35c00fc4d9ff4210808",
+    "sha256Vi": "1fc70f812daf1b8d133a5f62424ca385bc6663d77ba3b35c00fc4d9ff4210808"
+  },
+  {
+    "id": "fig-5-2",
+    "chapter": "ch05",
+    "pageUrl": "/ch05/workflow-va-agent",
+    "figCodes": [
+      "5.2"
+    ],
+    "srcEn": "/figs/ch05/fig-5-2.jpg",
+    "srcVi": "/figs-vi/ch05/fig-5-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 5.2 Common Workflows patterns: the Controller-Worker pattern uses the LLM in the controller orchestrates the flow by assigning various tasks to workers following a certain sequence. In the Router pattern, the LLM simply directs the task to the appropriate worker based on the context.",
+    "captionVi": "Hình 5.2 Các mẫu workflow phổ biến: mẫu Controller-Worker dùng LLM trong controller để điều phối luồng bằng cách giao các tác vụ cho worker theo một trình tự nhất định. Trong mẫu Router, LLM chỉ việc dẫn tác vụ tới worker phù hợp dựa trên context.",
+    "sha256En": "8bcb92777d215e3cef4a145563b1decdcf700b157a91c9224c99ab1cb027b7f4",
+    "sha256Vi": "8bcb92777d215e3cef4a145563b1decdcf700b157a91c9224c99ab1cb027b7f4"
+  },
+  {
+    "id": "fig-6-5",
+    "chapter": "ch06",
+    "pageUrl": "/ch06/rag-tu-dau",
+    "figCodes": [
+      "6.5"
+    ],
+    "srcEn": "/figs/ch06/fig-6-5.jpg",
+    "srcVi": "/figs-vi/ch06/fig-6-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 6.5 RAG Architecture including Chroma DB and GPT-4o-mini model.",
+    "captionVi": "Hình 6.5 Kiến trúc RAG gồm Chroma DB và mô hình GPT-4o-mini.",
+    "sha256En": "b85791c084a0abe40cb90c9c858a7158e0db2ade54af02fff90d0a4252d0788b",
+    "sha256Vi": "b85791c084a0abe40cb90c9c858a7158e0db2ade54af02fff90d0a4252d0788b"
+  },
+  {
+    "id": "fig-6-1",
+    "chapter": "ch06",
+    "pageUrl": "/ch06/tim-kiem-ngu-nghia",
+    "figCodes": [
+      "6.1"
+    ],
+    "srcEn": "/figs/ch06/fig-6-1.jpg",
+    "srcVi": "/figs-vi/ch06/fig-6-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 6.1 A simple Q&A chatbot process: 1) The user sends a prompt containing a document (context) and a question to the chatbot; 2) The chatbot returns an initial answer; 3) The user follows up with a more detailed question; 4) The chatbot provides a more accurate answer.",
+    "captionVi": "Hình 6.1 Quy trình chatbot Q&A đơn giản: 1) Người dùng gửi prompt chứa tài liệu (context) và câu hỏi cho chatbot; 2) Chatbot trả đáp án ban đầu; 3) Người dùng hỏi tiếp chi tiết hơn; 4) Chatbot cho đáp án chính xác hơn.",
+    "sha256En": "66d4e57e6b01c60d7f196fb73fe574f277b032c6203d99f042dd381e24b7d7b7",
+    "sha256Vi": "66d4e57e6b01c60d7f196fb73fe574f277b032c6203d99f042dd381e24b7d7b7"
+  },
+  {
+    "id": "fig-6-2",
+    "chapter": "ch06",
+    "pageUrl": "/ch06/tim-kiem-ngu-nghia",
+    "figCodes": [
+      "6.2"
+    ],
+    "srcEn": "/figs/ch06/fig-6-2.jpg",
+    "srcVi": "/figs-vi/ch06/fig-6-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 6.2 Hypothetical design for an enterprise Q&A chatbot: the knowledge of the chatbot is expanded with various data sources: the enterprise intranet, knowledge bases and documents.",
+    "captionVi": "Hình 6.2 Thiết kế giả định cho chatbot Q&A doanh nghiệp: tri thức của chatbot được mở rộng bằng nhiều nguồn dữ liệu: intranet doanh nghiệp, kho tri thức và tài liệu.",
+    "sha256En": "1451d2635b837ac6530c5ce3db0338913426f2e5c533e6e052244935b15c0632",
+    "sha256Vi": "1451d2635b837ac6530c5ce3db0338913426f2e5c533e6e052244935b15c0632"
+  },
+  {
+    "id": "fig-6-3",
+    "chapter": "ch06",
+    "pageUrl": "/ch06/tim-kiem-ngu-nghia",
+    "figCodes": [
+      "6.3"
+    ],
+    "srcEn": "/figs/ch06/fig-6-3.jpg",
+    "srcVi": "/figs-vi/ch06/fig-6-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 6.3 RAG Ingestion Stage: Documents are extracted from sources, split into chunks, and converted into embeddings while being stored in a vector database, which stores a copy of the original chunks and their embeddings (vector form).",
+    "captionVi": "Hình 6.3 Giai đoạn nạp của RAG: Tài liệu được trích từ các nguồn, chia thành chunk rồi chuyển thành embedding trong lúc lưu vào cơ sở dữ liệu vector — nơi lưu một bản sao các chunk gốc cùng embedding (dạng vector) của chúng.",
+    "sha256En": "05cf7898389c8a953327c4b3bdff9a802ff933b6403cfa7364476021503093f7",
+    "sha256Vi": "05cf7898389c8a953327c4b3bdff9a802ff933b6403cfa7364476021503093f7"
+  },
+  {
+    "id": "fig-6-4",
+    "chapter": "ch06",
+    "pageUrl": "/ch06/tim-kiem-ngu-nghia",
+    "figCodes": [
+      "6.4"
+    ],
+    "srcEn": "/figs/ch06/fig-6-4.jpg",
+    "srcVi": "/figs-vi/ch06/fig-6-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 6.4 RAG Question & Answer Stage: 1) The chatbot uses a retriever to transform the user question into embeddings; 2) then the retriever uses the embedding to perform a similarity search in the vector store. 3) The vector store returns several relevant text chunks; 4) The retrieved content is fed into a prompt as a \"context\" along with the original user question. 5) The chatbot sends the prompt to the LLM which synthesizes a response and returns it to the user.",
+    "captionVi": "Hình 6.4 Giai đoạn hỏi đáp của RAG: 1) Chatbot dùng retriever biến câu hỏi người dùng thành embedding; 2) rồi retriever dùng embedding đó tìm kiếm tương đồng trong vector store. 3) Vector store trả về vài chunk text liên quan; 4) Nội dung lấy được đưa vào prompt làm \"context\" cùng câu hỏi gốc. 5) Chatbot gửi prompt tới LLM để nó tổng hợp câu trả lời rồi trả về cho người dùng.",
+    "sha256En": "08e30e92ff153ba6a148cce6294980a8dc3443c346a50e754301d4e8dd0b07a1",
+    "sha256Vi": "08e30e92ff153ba6a148cce6294980a8dc3443c346a50e754301d4e8dd0b07a1"
+  },
+  {
+    "id": "fig-7-7",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/langsmith-retrievalqa",
+    "figCodes": [
+      "7.7"
+    ],
+    "srcEn": "/figs/ch07/fig-7-7.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-7.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.7 LangSmith high-level trace: click the latest trace to get high-level details of the chain execution.",
+    "captionVi": "Hình 7.7 Trace mức cao LangSmith: bấm trace mới nhất để xem chi tiết mức cao của lần chạy chain.",
+    "sha256En": "5090bf40959a113a5df9309d774ab7107ec46d149b23e729b620154d161da024",
+    "sha256Vi": "5090bf40959a113a5df9309d774ab7107ec46d149b23e729b620154d161da024"
+  },
+  {
+    "id": "fig-7-8",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/langsmith-retrievalqa",
+    "figCodes": [
+      "7.8"
+    ],
+    "srcEn": "/figs/ch07/fig-7-8.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-8.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.8 LangSmith trace details obtained by clicking one of the traces, for example, the latest one at the top. You will see three panels: 1) The left panel shows all traces of the Chatbot Q&A project; 2) the middle panel shows the runs of the selected trace.",
+    "captionVi": "Hình 7.8 Chi tiết trace LangSmith khi bấm một trace, ví dụ trace mới nhất trên cùng. Bạn sẽ thấy ba panel: 1) Panel trái liệt kê mọi trace của dự án Chatbot Q&A; 2) panel giữa cho thấy các run của trace đã chọn.",
+    "sha256En": "5df858e35b3d9e5b7dfeb0feca2de4b0cc56080c6dd015ba6c73452577731a8d",
+    "sha256Vi": "5df858e35b3d9e5b7dfeb0feca2de4b0cc56080c6dd015ba6c73452577731a8d"
+  },
+  {
+    "id": "fig-7-9",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/langsmith-retrievalqa",
+    "figCodes": [
+      "7.9"
+    ],
+    "srcEn": "/figs/ch07/fig-7-9.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-9.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.9 Middle and right-hand panels you get when clicking the latest trace; 1) the middle panel shows the runs of the selected trace; 2) the right panel shows the input to the selected trace and its output.",
+    "captionVi": "Hình 7.9 Panel giữa và phải khi bấm trace mới nhất; 1) panel giữa cho thấy các run của trace đã chọn; 2) panel phải cho thấy input của trace đã chọn và output của nó.",
+    "sha256En": "895e5b07ec3e482f7fc0b7c52dda8cddf98a756be850dadf59e4a19ad7f8303e",
+    "sha256Vi": "895e5b07ec3e482f7fc0b7c52dda8cddf98a756be850dadf59e4a19ad7f8303e"
+  },
+  {
+    "id": "fig-7-10",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/langsmith-retrievalqa",
+    "figCodes": [
+      "7.10"
+    ],
+    "srcEn": "/figs/ch07/fig-7-10.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-10.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.10 Run details; when you click the Retriever run, its details appear in the right-hand panel, showing its input (the user question) and its output (the documents retrieved from the vector store).",
+    "captionVi": "Hình 7.10 Chi tiết run; khi bấm run Retriever, chi tiết của nó hiện ở panel phải, cho thấy input (câu hỏi người dùng) và output (các document lấy từ vector store) của nó.",
+    "sha256En": "fd8c99cbe8b1ef4159b9f96de85a3c0619cefe684f3d6c22b574df21061e976b",
+    "sha256Vi": "fd8c99cbe8b1ef4159b9f96de85a3c0619cefe684f3d6c22b574df21061e976b"
+  },
+  {
+    "id": "fig-7-1",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/mo-hinh-doi-tuong",
+    "figCodes": [
+      "7.1"
+    ],
+    "srcEn": "/figs/ch07/fig-7-1.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.1 Object model associated with the content ingestion stage.",
+    "captionVi": "Hình 7.1 Mô hình đối tượng gắn với giai đoạn nạp nội dung.",
+    "sha256En": "c661e4a9d343741e94dac1e4bc2a8d92bc105ef1b3d15f5170cf3d3fac64d2e6",
+    "sha256Vi": "c661e4a9d343741e94dac1e4bc2a8d92bc105ef1b3d15f5170cf3d3fac64d2e6"
+  },
+  {
+    "id": "fig-7-2",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/mo-hinh-doi-tuong",
+    "figCodes": [
+      "7.2"
+    ],
+    "srcEn": "/figs/ch07/fig-7-2.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.2 Content Ingestion Sequence Diagram: the data ingestion orchestrator initializes a Loader to import text, which is parsed into a Document. The Document is transformed into smaller chunks by a Text Splitter. An Embedding model generates embeddings for the chunks, and both the chunks and embeddings are stored in the vector store.",
+    "captionVi": "Hình 7.2 Biểu đồ trình tự nạp nội dung: bộ điều phối nạp dữ liệu khởi tạo một Loader để nhập text, text được phân tích thành Document. Document được Text Splitter biến thành các chunk nhỏ hơn. Embedding model sinh embedding cho các chunk, rồi cả chunk lẫn embedding đều lưu trong vector store.",
+    "sha256En": "a7282d896052c0731426c93e6b941711523e81c7e73fbcbcaaf47f4ddac883b8",
+    "sha256Vi": "a7282d896052c0731426c93e6b941711523e81c7e73fbcbcaaf47f4ddac883b8"
+  },
+  {
+    "id": "fig-7-3",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/mo-hinh-doi-tuong",
+    "figCodes": [
+      "7.3"
+    ],
+    "srcEn": "/figs/ch07/fig-7-3.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.3 Object model associated with the retrieval and generation stage.",
+    "captionVi": "Hình 7.3 Mô hình đối tượng gắn với giai đoạn truy hồi và tạo sinh.",
+    "sha256En": "9702e3f1078a186c17f183f3f871c1584d216789e2871f9669c2ed7bbbcadd8c",
+    "sha256Vi": "9702e3f1078a186c17f183f3f871c1584d216789e2871f9669c2ed7bbbcadd8c"
+  },
+  {
+    "id": "fig-7-4",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/mo-hinh-doi-tuong",
+    "figCodes": [
+      "7.4"
+    ],
+    "srcEn": "/figs/ch07/fig-7-4.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.4 Q&A Sequence Diagram: the Q&A orchestrator sends the user's question to the vector store Retriever, which generates an embedding using an Embeddings model. The Retriever searches for similar embeddings in the vector store and returns relevant documents. The Q&A orchestrator combines the documents and the question into a prompt with a PromptTemplate, then sends it to the Language Model, which provides the answer.",
+    "captionVi": "Hình 7.4 Biểu đồ trình tự Q&A: bộ điều phối Q&A gửi câu hỏi người dùng cho Retriever của vector store để nó sinh embedding bằng mô hình Embeddings. Retriever tìm các embedding tương đồng trong vector store rồi trả về các document liên quan. Bộ điều phối Q&A gộp các document với câu hỏi thành prompt bằng PromptTemplate, rồi gửi tới Language Model để nó cho đáp án.",
+    "sha256En": "93db6a33a72ef5c0436a3816b968c7a4d00456e4f0253d119341ac2e24dfeb5d",
+    "sha256Vi": "93db6a33a72ef5c0436a3816b968c7a4d00456e4f0253d119341ac2e24dfeb5d"
+  },
+  {
+    "id": "fig-7-5",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/nap-du-lieu",
+    "figCodes": [
+      "7.5"
+    ],
+    "srcEn": "/figs/ch07/fig-7-5.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.5 LangChain RAG chain, LangChain RAG chain, packaging the prompt parameters into a prompt instance, which is then sent to the chat or LLM model.",
+    "captionVi": "Hình 7.5 Chain RAG LangChain: gói các tham số prompt thành một prompt instance rồi gửi tới mô hình chat hay LLM.",
+    "sha256En": "90e2e81c5f3988cce03e8a9a0ae500930cf52be8ce7aac37e2ceb5a060d14512",
+    "sha256Vi": "90e2e81c5f3988cce03e8a9a0ae500930cf52be8ce7aac37e2ceb5a060d14512"
+  },
+  {
+    "id": "fig-7-6",
+    "chapter": "ch07",
+    "pageUrl": "/ch07/nap-du-lieu",
+    "figCodes": [
+      "7.6"
+    ],
+    "srcEn": "/figs/ch07/fig-7-6.jpg",
+    "srcVi": "/figs-vi/ch07/fig-7-6.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 7.6 Amended RAG chain, including runnable passthrough and retriever.",
+    "captionVi": "Hình 7.6 Chain RAG bổ sung, gồm runnable passthrough và retriever.",
+    "sha256En": "5b3f34c9429aeb84e9915a43c685338401d1635b9d7c3c40d53a2fb7f5548616",
+    "sha256Vi": "5b3f34c9429aeb84e9915a43c685338401d1635b9d7c3c40d53a2fb7f5548616"
+  },
+  {
+    "id": "fig-8-1",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/cai-thien-do-chinh-xac",
+    "figCodes": [
+      "8.1"
+    ],
+    "srcEn": "/figs/ch08/fig-8-1.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.1 Common accuracy issues in the ingestion stage of a simple RAG architecture are often due to inadequate indexing that only uses basic embeddings for each text chunk. Advanced indexing techniques involve generating multiple embeddings for each chunk, enhancing searchability.",
+    "captionVi": "Hình 8.1 Các vấn đề chính xác phổ biến ở giai đoạn nạp của kiến trúc RAG đơn giản thường do đánh chỉ mục sơ sài, chỉ dùng embedding cơ bản cho mỗi chunk text. Kỹ thuật đánh chỉ mục nâng cao gồm sinh đa embedding cho mỗi chunk để tăng khả năng tìm kiếm.",
+    "sha256En": "cfedd8f4232b5bb1ec763953dc610769e9159cb375f2fab1935bbaf5f56652c3",
+    "sha256Vi": "cfedd8f4232b5bb1ec763953dc610769e9159cb375f2fab1935bbaf5f56652c3"
+  },
+  {
+    "id": "fig-8-2",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/cai-thien-do-chinh-xac",
+    "figCodes": [
+      "8.2"
+    ],
+    "srcEn": "/figs/ch08/fig-8-2.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.2 Common Issues in the Q&A stage of the naive RAG architecture and their solutions: 1) Handle poorly formulated questions with question transformation; 2) Enhance retrieval accuracy by transforming the original user questions into more suitable vector DB search queries; 3) Include relevant data sources by adding structured data content stores, such as relational DBs; 4) Generate DB queries for structured data content stores; 5) Filter out irrelevant context retrieved from the content stores.",
+    "captionVi": "Hình 8.2 Các vấn đề phổ biến ở giai đoạn Q&A của kiến trúc RAG ngây thơ và giải pháp: 1) Xử lý câu hỏi diễn đạt kém bằng biến đổi câu hỏi; 2) Tăng độ chính xác truy hồi bằng cách biến câu hỏi gốc thành truy vấn tìm kiếm CSDL vector phù hợp hơn; 3) Đưa thêm nguồn dữ liệu liên quan bằng cách thêm kho nội dung dữ liệu có cấu trúc như CSDL quan hệ; 4) Sinh truy vấn CSDL cho kho nội dung dữ liệu có cấu trúc; 5) Lọc bỏ context không liên quan lấy từ các kho nội dung.",
+    "sha256En": "df8f9820a7912c098b8c3bde3adc6ba44854df26da3f8d26a05a87e9c04630d5",
+    "sha256Vi": "df8f9820a7912c098b8c3bde3adc6ba44854df26da3f8d26a05a87e9c04630d5"
+  },
+  {
+    "id": "fig-8-3",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/chien-luoc-chia-nho",
+    "figCodes": [
+      "8.3"
+    ],
+    "srcEn": "/figs/ch08/fig-8-3.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.3 Impact of Chunk Size on Answer Accuracy. Coarse chunks provide more context but less focus, and they are suitable for broader questions. Granular chunks provide less context but more focus and they are suitable for more detailed questions.",
+    "captionVi": "Hình 8.3 Ảnh hưởng của kích thước chunk tới độ chính xác đáp án. Chunk thô cho nhiều context hơn nhưng ít tập trung, phù hợp câu hỏi rộng. Chunk mịn cho ít context hơn nhưng tập trung hơn, phù hợp câu hỏi chi tiết hơn.",
+    "sha256En": "1382c1e7d87afe2c7dba262381090625a2bfe4e3bb7096153d84e168d32eaaa3",
+    "sha256Vi": "1382c1e7d87afe2c7dba262381090625a2bfe4e3bb7096153d84e168d32eaaa3"
+  },
+  {
+    "id": "fig-8-7",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/mo-rong-da-dang",
+    "figCodes": [
+      "8.7"
+    ],
+    "srcEn": "/figs/ch08/fig-8-7.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-7.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.7 Sentence Expansion—A granular chunk can be enhanced by including the content from its preceding and following chunks to provide additional context.",
+    "captionVi": "Hình 8.7 Mở rộng câu — Một chunk mịn có thể tăng cường bằng cách kèm nội dung từ các chunk trước và sau nó để cho thêm context.",
+    "sha256En": "aa4d4df03d8cb472f32926cda74edbd5f24996e8db0cd8fd68a7c4bbfa55257a",
+    "sha256Vi": "aa4d4df03d8cb472f32926cda74edbd5f24996e8db0cd8fd68a7c4bbfa55257a"
+  },
+  {
+    "id": "fig-8-8",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/mo-rong-da-dang",
+    "figCodes": [
+      "8.8"
+    ],
+    "srcEn": "/figs/ch08/fig-8-8.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-8.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.8 Embedding Structured and Unstructured Content—Structured data, such as tables, should be summarized and embedded just like unstructured text chunks. This ensures that the embeddings match detailed questions as effectively as text embeddings. Use the MultiVectorRetriever to manage both types of content.",
+    "captionVi": "Hình 8.8 Nhúng nội dung có cấu trúc và phi cấu trúc — Dữ liệu có cấu trúc như bảng nên được tóm tắt và nhúng giống như chunk text phi cấu trúc. Việc này bảo đảm embedding khớp câu hỏi chi tiết hiệu quả như embedding text. Hãy dùng MultiVectorRetriever để quản lý cả hai loại nội dung.",
+    "sha256En": "cf92b125c3d6fe064087ca1c7c4dd02f5e5df3311ce8686b294fa88bbff9a29e",
+    "sha256Vi": "cf92b125c3d6fe064087ca1c7c4dd02f5e5df3311ce8686b294fa88bbff9a29e"
+  },
+  {
+    "id": "fig-8-9",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/mo-rong-da-dang",
+    "figCodes": [
+      "8.9"
+    ],
+    "srcEn": "/figs/ch08/fig-8-9.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-9.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.9 Multi-Modal RAG Workflow—1) Data Ingestion: Use a multi-modal LLM to generate an image summary, store the summary embeddings in a vector store, and keep the raw image in a document store. 2) Retrieval: If the summary embeddings match a query, the raw image is returned by the MultiVectorRetriever and fed into the LLM for synthesis.",
+    "captionVi": "Hình 8.9 Workflow RAG đa phương thức — 1) Nạp dữ liệu: dùng LLM đa phương thức sinh bản tóm tắt ảnh, lưu embedding tóm tắt trong vector store và giữ ảnh thô trong kho tài liệu. 2) Truy hồi: nếu embedding tóm tắt khớp truy vấn, ảnh thô được MultiVectorRetriever trả về và đưa vào LLM để tổng hợp.",
+    "sha256En": "8baf74ca3a59b134434222e26e291c82f736ba9a84e93ad9f6d463fc37d3b43e",
+    "sha256Vi": "8baf74ca3a59b134434222e26e291c82f736ba9a84e93ad9f6d463fc37d3b43e"
+  },
+  {
+    "id": "fig-8-4",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/nhung-retriever",
+    "figCodes": [
+      "8.4"
+    ],
+    "srcEn": "/figs/ch08/fig-8-4.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.4 Child Chunk embeddings—A coarse document chunk is indexed with its own embedding and the embeddings generated from its smaller child chunks. This allows it to match effectively with both broad and detailed queries.",
+    "captionVi": "Hình 8.4 Nhúng chunk con — Một chunk thô được đánh chỉ mục bằng embedding của chính nó và các embedding sinh từ các chunk con nhỏ hơn. Nhờ đó nó khớp hiệu quả với cả truy vấn rộng lẫn chi tiết.",
+    "sha256En": "283630f4042e71429fc087ffe153432eacbf5287546101c200b569f55de439cf",
+    "sha256Vi": "283630f4042e71429fc087ffe153432eacbf5287546101c200b569f55de439cf"
+  },
+  {
+    "id": "fig-8-5",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/nhung-tom-tat",
+    "figCodes": [
+      "8.5"
+    ],
+    "srcEn": "/figs/ch08/fig-8-5.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.5 Chunk Summary Embedding—A coarse chunk is indexed with its own embedding and an additional embedding from its summary. This allows for more accurate retrieval when answering detailed questions.",
+    "captionVi": "Hình 8.5 Nhúng tóm tắt chunk — Một chunk thô được đánh chỉ mục bằng embedding của chính nó và một embedding bổ sung từ bản tóm tắt. Nhờ đó truy hồi chính xác hơn khi trả lời câu hỏi chi tiết.",
+    "sha256En": "54fa9b3ff3f8ee6b2804f325cc4e4a53c9da2cd95de86cec2f698531070f51b8",
+    "sha256Vi": "54fa9b3ff3f8ee6b2804f325cc4e4a53c9da2cd95de86cec2f698531070f51b8"
+  },
+  {
+    "id": "fig-8-6",
+    "chapter": "ch08",
+    "pageUrl": "/ch08/nhung-tom-tat",
+    "figCodes": [
+      "8.6"
+    ],
+    "srcEn": "/figs/ch08/fig-8-6.jpg",
+    "srcVi": "/figs-vi/ch08/fig-8-6.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 8.6 Hypothetical Question embeddings—A document chunk is indexed with its own embedding and additional embeddings generated from hypothetical questions that it can answer. This allows for more accurate matching with user queries.",
+    "captionVi": "Hình 8.6 Nhúng câu hỏi giả định — Một chunk tài liệu được đánh chỉ mục bằng embedding của chính nó và các embedding bổ sung sinh từ các câu hỏi giả định mà nó có thể trả lời. Nhờ đó khớp chính xác hơn với truy vấn người dùng.",
+    "sha256En": "1e2d3af4d1859ce3e3b3fdf2075d06589dc5041bce23390b1bf136738abd4fa5",
+    "sha256Vi": "1e2d3af4d1859ce3e3b3fdf2075d06589dc5041bce23390b1bf136738abd4fa5"
+  },
+  {
+    "id": "fig-9-3",
+    "chapter": "ch09",
+    "pageUrl": "/ch09/da-truy-van-step-back",
+    "figCodes": [
+      "9.3"
+    ],
+    "srcEn": "/figs/ch09/fig-9-3.jpg",
+    "srcVi": "/figs-vi/ch09/fig-9-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 9.3 Workflow for Multiple Query Generation: The LLM application reformulates the original question into multiple explicit questions, which are executed against the vector store to produce the context, and synthesizes the answer from a prompt with the original question and the produced context.",
+    "captionVi": "Hình 9.3 Workflow sinh đa truy vấn: ứng dụng LLM tái diễn đạt câu hỏi gốc thành nhiều câu hỏi tường minh để chạy trên vector store cho ra context, rồi tổng hợp đáp án từ một prompt gồm câu hỏi gốc và context thu được.",
+    "sha256En": "0002288178a94f61f7c8d5eadb18aad4955885c26d8b1e1792a6cb7ba8a882b7",
+    "sha256Vi": "0002288178a94f61f7c8d5eadb18aad4955885c26d8b1e1792a6cb7ba8a882b7"
+  },
+  {
+    "id": "fig-9-4",
+    "chapter": "ch09",
+    "pageUrl": "/ch09/da-truy-van-step-back",
+    "figCodes": [
+      "9.4"
+    ],
+    "srcEn": "/figs/ch09/fig-9-4.jpg",
+    "srcVi": "/figs-vi/ch09/fig-9-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 9.4 Step-Back Question Workflow: The LLM application first sends the detailed question (Q_D) to the vector store to retrieve a detailed context (C_D). It then prompts the LLM to generate a more abstract question (Q_A) based on Q_D, which is also executed on the vector store to obtain an abstract context (C_A). Finally, the LLM application combines Q_D, C_D, and C_A into a single prompt, enabling the LLM to synthesize a comprehensive answer.",
+    "captionVi": "Hình 9.4 Workflow câu hỏi step-back: ứng dụng LLM trước tiên gửi câu hỏi chi tiết (Q_D) tới vector store để lấy context chi tiết (C_D). Rồi nó nhắc LLM sinh một câu hỏi trừu tượng hơn (Q_A) dựa trên Q_D để chạy trên vector store lấy context trừu tượng (C_A). Cuối cùng ứng dụng kết hợp Q_D, C_D và C_A vào một prompt duy nhất để LLM tổng hợp đáp án toàn diện.",
+    "sha256En": "19c5e0f676ab71c3fb7fd74d4c780bae7e2beb59a6c733ddc7a293fa56258071",
+    "sha256Vi": "19c5e0f676ab71c3fb7fd74d4c780bae7e2beb59a6c733ddc7a293fa56258071"
+  },
+  {
+    "id": "fig-9-5",
+    "chapter": "ch09",
+    "pageUrl": "/ch09/hyde-phan-ra",
+    "figCodes": [
+      "9.5"
+    ],
+    "srcEn": "/figs/ch09/fig-9-5.jpg",
+    "srcVi": "/figs-vi/ch09/fig-9-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 9.5 Hypothetical Document Embeddings (HyDE): In this approach, the LLM generates hypothetical documents that would answer the user's question. Rather than querying the document store with the user's original question, these generated documents are used. Because these hypothetical documents are semantically closer to the document chunk text, they improve the relevance of retrieved content.",
+    "captionVi": "Hình 9.5 Nhúng tài liệu giả định (HyDE): trong cách này, LLM sinh các tài liệu giả định có thể trả lời câu hỏi người dùng. Thay vì truy vấn kho tài liệu bằng câu hỏi gốc, các tài liệu sinh ra này được dùng. Vì chúng gần ngữ nghĩa với text chunk tài liệu hơn, chúng cải thiện độ liên quan của nội dung lấy về.",
+    "sha256En": "435e0c4406fb29f870507c4f0e0036921d1e42ce3f914de8620bc75dda0865a0",
+    "sha256Vi": "435e0c4406fb29f870507c4f0e0036921d1e42ce3f914de8620bc75dda0865a0"
+  },
+  {
+    "id": "fig-9-6",
+    "chapter": "ch09",
+    "pageUrl": "/ch09/hyde-phan-ra",
+    "figCodes": [
+      "9.6"
+    ],
+    "srcEn": "/figs/ch09/fig-9-6.jpg",
+    "srcVi": "/figs-vi/ch09/fig-9-6.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 9.6 Multi-Step Decomposition Workflow: In this workflow, the original complex question is sent to the LLM, which generates a sequence of parameterized questions. Each question is then executed on the vector store, using answers from previous steps as parameters. Once all questions are answered, the LLM synthesizes a final response based on the collected information.",
+    "captionVi": "Hình 9.6 Workflow phân rã đa bước: trong workflow này, câu hỏi phức tạp gốc được gửi cho LLM để sinh một chuỗi câu hỏi tham số hóa. Mỗi câu hỏi sau đó chạy trên vector store, dùng đáp án các bước trước làm tham số. Khi mọi câu hỏi có đáp án, LLM tổng hợp câu trả lời cuối dựa trên thông tin thu thập.",
+    "sha256En": "1ddb7dfbe2a12b28e8a2d523627a42089775f359b3ccd071b5d6147e68165483",
+    "sha256Vi": "1ddb7dfbe2a12b28e8a2d523627a42089775f359b3ccd071b5d6147e68165483"
+  },
+  {
+    "id": "fig-9-1",
+    "chapter": "ch09",
+    "pageUrl": "/ch09/rewrite-retrieve-read",
+    "figCodes": [
+      "9.1"
+    ],
+    "srcEn": "/figs/ch09/fig-9-1.jpg",
+    "srcVi": "/figs-vi/ch09/fig-9-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 9.1 In the standard Retrieve-and-Read setup, the retriever processes the user question directly, delivering results to the LLM for synthesis. In the \"Rewrite-Retrieve-Read\" approach, an initial Rewrite step uses an LLM to rephrase the query before it reaches the retriever, enhancing the clarity of the retrieval process (diagram adapted from the paper \"Query Rewriting for Retrieval-Augmented Large Language Models\", https://arxiv.org/pdf/2305.14283.pdf).",
+    "captionVi": "Hình 9.1 Trong thiết lập Retrieve-and-Read chuẩn, retriever xử lý thẳng câu hỏi người dùng rồi đưa kết quả cho LLM tổng hợp. Trong cách \"Rewrite-Retrieve-Read\", một bước Rewrite khởi đầu dùng LLM diễn đạt lại truy vấn trước khi tới retriever, giúp quy trình truy hồi rõ ràng hơn (biểu đồ phỏng theo bài báo \"Query Rewriting for Retrieval-Augmented Large Language Models\", https://arxiv.org/pdf/2305.14283.pdf).",
+    "sha256En": "84d13286ab697f5a1377504f8a5ed60b36e979103581c7d0bfc09f6bf99ff74e",
+    "sha256Vi": "84d13286ab697f5a1377504f8a5ed60b36e979103581c7d0bfc09f6bf99ff74e"
+  },
+  {
+    "id": "fig-9-2",
+    "chapter": "ch09",
+    "pageUrl": "/ch09/rewrite-retrieve-read",
+    "figCodes": [
+      "9.2"
+    ],
+    "srcEn": "/figs/ch09/fig-9-2.jpg",
+    "srcVi": "/figs-vi/ch09/fig-9-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 9.2 Using query rewriting to generate an optimized vector store query, while preserving the original question for answer synthesis via the chatbot prompt.",
+    "captionVi": "Hình 9.2 Dùng viết lại truy vấn để sinh truy vấn vector store tối ưu, đồng thời giữ câu hỏi gốc để tổng hợp đáp án qua prompt chatbot.",
+    "sha256En": "2f0af0f837bd7feb5a181bbd1670121bce924c69269f840ffc22556baebe9ab7",
+    "sha256Vi": "2f0af0f837bd7feb5a181bbd1670121bce924c69269f840ffc22556baebe9ab7"
+  },
+  {
+    "id": "fig-10-6",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/dinh-tuyen-chain",
+    "figCodes": [
+      "10.6"
+    ],
+    "srcEn": "/figs/ch10/fig-10-6.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-6.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.6 Complex RAG architecture with branching pathways, each optimized for specific tasks, such as answering questions about tourist Destinations (from a vector store) or Accommodation offers (from a relational SQL DB).",
+    "captionVi": "Hình 10.6 Kiến trúc RAG phức tạp với các nhánh rẽ, mỗi nhánh tối ưu cho tác vụ cụ thể như trả lời câu hỏi về điểm đến du lịch (từ vector store) hay ưu đãi chỗ ở (từ CSDL SQL quan hệ).",
+    "sha256En": "ea4415c3d717e295084f99bc03d56e738a26a5124e5b6a980c58974317fe2bca",
+    "sha256Vi": "ea4415c3d717e295084f99bc03d56e738a26a5124e5b6a980c58974317fe2bca"
+  },
+  {
+    "id": "fig-10-7",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/hau-xu-ly",
+    "figCodes": [
+      "10.7"
+    ],
+    "srcEn": "/figs/ch10/fig-10-7.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-7.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.7 Retrieval Post-processing: Retrieved chunks from the vector store are filtered to remove irrelevant content, ensuring only high-quality chunks are sent to the LLM for answering the user's question.",
+    "captionVi": "Hình 10.7 Hậu xử lý truy hồi: các chunk lấy từ vector store được lọc để bỏ nội dung không liên quan, bảo đảm chỉ chunk chất lượng cao được gửi cho LLM để trả lời câu hỏi người dùng.",
+    "sha256En": "0230d185aff2f1f7b671333a59715e59a61222b19519e3c7b5bdde09daaa9ed0",
+    "sha256Vi": "0230d185aff2f1f7b671333a59715e59a61222b19519e3c7b5bdde09daaa9ed0"
+  },
+  {
+    "id": "fig-10-8",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/hau-xu-ly",
+    "figCodes": [
+      "10.8"
+    ],
+    "srcEn": "/figs/ch10/fig-10-8.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-8.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.8 Reciprocal Rank Fusion Workflow: Multiple queries are generated from the initial user question. Each query retrieves a set of results, such as from a vector store. All results are then reranked using RRF scores, with only the top results sent to the LLM for final answer synthesis.",
+    "captionVi": "Hình 10.8 Workflow Reciprocal Rank Fusion: nhiều truy vấn được sinh từ câu hỏi ban đầu. Mỗi truy vấn lấy một tập kết quả, ví dụ từ vector store. Mọi kết quả sau đó được xếp lại bằng điểm RRF, chỉ các kết quả đầu được gửi cho LLM tổng hợp đáp án cuối.",
+    "sha256En": "2b888852e9ee83d5e27e3cc3e5003b88d1976cb38da37f3319f219afe8219e27",
+    "sha256Vi": "2b888852e9ee83d5e27e3cc3e5003b88d1976cb38da37f3319f219afe8219e27"
+  },
+  {
+    "id": "fig-10-2",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/sql-co-cau",
+    "figCodes": [
+      "10.2"
+    ],
+    "srcEn": "/figs/ch10/fig-10-2.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.2 Entity-Relationship diagram of the UkBooking DB",
+    "captionVi": "Hình 10.2 Biểu đồ thực thể–quan hệ của CSDL UkBooking",
+    "sha256En": "77d8fa5cbb8d7cb2ca315d7fdc9268b513a051d30d595d664eee97342c9e8f7c",
+    "sha256Vi": "77d8fa5cbb8d7cb2ca315d7fdc9268b513a051d30d595d664eee97342c9e8f7c"
+  },
+  {
+    "id": "fig-10-3",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/sql-co-cau",
+    "figCodes": [
+      "10.3"
+    ],
+    "srcEn": "/figs/ch10/fig-10-3.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.3 RAG with SQL Workflow: The LLM converts the natural language question into a SQL query, which is executed on the SQL database. The database returns records that are then processed by the LLM to generate the final answer.",
+    "captionVi": "Hình 10.3 Workflow RAG với SQL: LLM chuyển câu hỏi ngôn ngữ tự nhiên thành truy vấn SQL để chạy trên CSDL SQL. CSDL trả về các bản ghi để LLM xử lý sinh đáp án cuối.",
+    "sha256En": "c0ba76d35c4279d1c202949ebf8821092dbe2aa2df6c336caadb3007f53f90bd",
+    "sha256Vi": "c0ba76d35c4279d1c202949ebf8821092dbe2aa2df6c336caadb3007f53f90bd"
+  },
+  {
+    "id": "fig-10-4",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/sql-ngu-nghia-graph",
+    "figCodes": [
+      "10.4"
+    ],
+    "srcEn": "/figs/ch10/fig-10-4.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.4 Graph Representation of data: Nodes represent entities such as \"Roberto\" and \"InterMilan,\" while edges like `hasOccupation` and `isFanOf` depict their relationships.",
+    "captionVi": "Hình 10.4 Biểu diễn đồ thị của dữ liệu: các node biểu diễn thực thể như \"Roberto\" và \"InterMilan\", còn các cạnh như `hasOccupation` và `isFanOf` mô tả quan hệ của chúng.",
+    "sha256En": "2086af0163040565efb07c75507805abf610b1c0f0c4b27e23bec56e7b371719",
+    "sha256Vi": "2086af0163040565efb07c75507805abf610b1c0f0c4b27e23bec56e7b371719"
+  },
+  {
+    "id": "fig-10-5",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/sql-ngu-nghia-graph",
+    "figCodes": [
+      "10.5"
+    ],
+    "srcEn": "/figs/ch10/fig-10-5.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.5 Knowledge Graph RAG Architecture (KG-RAG): Similar to vector-store-based RAG setups, but using a SPARQL generator. The generator converts a natural language question into SPARQL, which is executed on the Knowledge Graph database. The retrieved graph data is then provided to the LLM, along with the original question, to synthesize the answer.",
+    "captionVi": "Hình 10.5 Kiến trúc RAG đồ thị tri thức (KG-RAG): tương tự thiết lập RAG dựa trên vector store nhưng dùng một bộ sinh SPARQL. Bộ sinh chuyển câu hỏi ngôn ngữ tự nhiên thành SPARQL để chạy trên CSDL đồ thị tri thức. Dữ liệu đồ thị lấy về sau đó được đưa cho LLM cùng câu hỏi gốc để tổng hợp đáp án.",
+    "sha256En": "1ad0b14bb0b131d4e5be7b5967ded508c4c8a736edf57a00d46a7cd935e48af3",
+    "sha256Vi": "1ad0b14bb0b131d4e5be7b5967ded508c4c8a736edf57a00d46a7cd935e48af3"
+  },
+  {
+    "id": "fig-10-1",
+    "chapter": "ch10",
+    "pageUrl": "/ch10/truy-van-csdl",
+    "figCodes": [
+      "10.1"
+    ],
+    "srcEn": "/figs/ch10/fig-10-1.jpg",
+    "srcVi": "/figs-vi/ch10/fig-10-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 10.1 Self-querying workflow: the original question turns into a semantic query with an embedded metadata filter. When this enriched query runs on the vector store, it first selects chunks matching the metadata filter, then applies semantic search on this refined set.",
+    "captionVi": "Hình 10.1 Workflow self-querying: câu hỏi gốc biến thành truy vấn ngữ nghĩa kèm bộ lọc metadata. Khi truy vấn bổ sung này chạy trên vector store, nó trước tiên chọn các chunk khớp bộ lọc metadata, rồi áp tìm kiếm ngữ nghĩa trên tập đã mài này.",
+    "sha256En": "5228c315a8a6319056d78bcf7c669dee4e9223d108b4d087e3039c3f07c608e5",
+    "sha256Vi": "5228c315a8a6319056d78bcf7c669dee4e9223d108b4d087e3039c3f07c608e5"
+  },
+  {
+    "id": "fig-11-1",
+    "chapter": "ch11",
+    "pageUrl": "/ch11/agent-mot-cong-cu",
+    "figCodes": [
+      "11.1"
+    ],
+    "srcEn": "/figs/ch11/fig-11-1.jpg",
+    "srcVi": "/figs-vi/ch11/fig-11-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 11.1 The ReAct pattern alternates between reasoning (\"Re\") and action (\"Act\"), enabling the agent to process a user question by thinking, calling tools as needed, and following up with further reasoning before delivering the final answer.",
+    "captionVi": "Hình 11.1 Mẫu ReAct luân phiên giữa suy luận (\"Re\") và hành động (\"Act\"), cho phép agent xử lý câu hỏi bằng cách suy nghĩ, gọi tool khi cần và tiếp tục suy luận thêm trước khi đưa đáp án cuối.",
+    "sha256En": "af6804e6fd0990037d82cd629ede565528ab6438c2821995d5c4b5ffab563f40",
+    "sha256Vi": "af6804e6fd0990037d82cd629ede565528ab6438c2821995d5c4b5ffab563f40"
+  },
+  {
+    "id": "fig-11-2",
+    "chapter": "ch11",
+    "pageUrl": "/ch11/ghep-do-thi",
+    "figCodes": [
+      "11.2"
+    ],
+    "srcEn": "/figs/ch11/fig-11-2.jpg",
+    "srcVi": "/figs-vi/ch11/fig-11-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 11.2 Conditional graph logic routes each user query through the LLM node, then dynamically directs flow to the tools node or ends the process, depending on whether tool calls are required",
+    "captionVi": "Hình 11.2 Logic đồ thị điều kiện đưa mỗi truy vấn người dùng qua node LLM, rồi động chuyển luồng tới node tools hay kết thúc, tùy có cần tool call không",
+    "sha256En": "1b1789c41ebbe16258bef23a2e4d7456275992bf86f1e56e3b282b2cc7f3a72e",
+    "sha256Vi": "1b1789c41ebbe16258bef23a2e4d7456275992bf86f1e56e3b282b2cc7f3a72e"
+  },
+  {
+    "id": "fig-11-3",
+    "chapter": "ch11",
+    "pageUrl": "/ch11/ghep-do-thi",
+    "figCodes": [
+      "11.3"
+    ],
+    "srcEn": "/figs/ch11/fig-11-3.jpg",
+    "srcVi": "/figs-vi/ch11/fig-11-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 11.3 Output at startup, during vector store creation",
+    "captionVi": "Hình 11.3 Kết quả lúc khởi động, trong khi tạo vector store",
+    "sha256En": "9c0a8a60c605ddc462fee8fcb24ad82b75d2d4594467ebef01b31968242242d1",
+    "sha256Vi": "9c0a8a60c605ddc462fee8fcb24ad82b75d2d4594467ebef01b31968242242d1"
+  },
+  {
+    "id": "fig-11-4",
+    "chapter": "ch11",
+    "pageUrl": "/ch11/mo-rong-prebuilt",
+    "figCodes": [
+      "11.4"
+    ],
+    "srcEn": "/figs/ch11/fig-11-4.jpg",
+    "srcVi": "/figs-vi/ch11/fig-11-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 11.4 LangSmith agent execution trace: this trace visualizes each step of the agent's workflow—including LLM calls, tool invocations, and message flow—when answering the question, \"Suggest two Cornwall beach towns with nice weather.\"",
+    "captionVi": "Hình 11.4 Trace thực thi agent trong LangSmith: trace này trực quan hóa từng bước workflow của agent — gồm các gọi LLM, lần gọi tool và luồng message — khi trả lời câu hỏi \"Suggest two Cornwall beach towns with nice weather.\"",
+    "sha256En": "c5b509293f38bd0a83d6c2df0d4a864ca5e2a071455679445ceda02f70d760fa",
+    "sha256Vi": "c5b509293f38bd0a83d6c2df0d4a864ca5e2a071455679445ceda02f70d760fa"
+  },
+  {
+    "id": "fig-12-1",
+    "chapter": "ch12",
+    "pageUrl": "/ch12/booking-router",
+    "figCodes": [
+      "12.1"
+    ],
+    "srcEn": "/figs/ch12/fig-12-1.jpg",
+    "srcVi": "/figs-vi/ch12/fig-12-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 12.1 Router-based multi-agent Travel assistant: the router agent dispatches user queries to either the travel information agent or the accommodation booking agent, each equipped with their own specialized tools",
+    "captionVi": "Hình 12.1 Trợ lý du lịch đa agent dùng router: router agent chuyển truy vấn người dùng cho agent thông tin du lịch hay agent đặt chỗ ở, mỗi agent có các tool chuyên riêng",
+    "sha256En": "1d8e5700746dabfa05bf3537091f1a56ffe8cb9e9ce2b905ff74a1128510c3e9",
+    "sha256Vi": "1d8e5700746dabfa05bf3537091f1a56ffe8cb9e9ce2b905ff74a1128510c3e9"
+  },
+  {
+    "id": "fig-12-2",
+    "chapter": "ch12",
+    "pageUrl": "/ch12/booking-router",
+    "figCodes": [
+      "12.2"
+    ],
+    "srcEn": "/figs/ch12/fig-12-2.jpg",
+    "srcVi": "/figs-vi/ch12/fig-12-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 12.2 LangSmith execution trace of a travel information question",
+    "captionVi": "Hình 12.2 Trace thực thi LangSmith của một câu hỏi thông tin du lịch",
+    "sha256En": "a459ec8ebf0986aac27f6eb06bf19ea1fed193dfeff6aa1fa93ef214a944e888",
+    "sha256Vi": "a459ec8ebf0986aac27f6eb06bf19ea1fed193dfeff6aa1fa93ef214a944e888"
+  },
+  {
+    "id": "fig-12-3",
+    "chapter": "ch12",
+    "pageUrl": "/ch12/supervisor",
+    "figCodes": [
+      "12.3"
+    ],
+    "srcEn": "/figs/ch12/fig-12-3.jpg",
+    "srcVi": "/figs-vi/ch12/fig-12-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 12.3 Supervisor-based multi-agent Travel assistant: the supervisor dispatches user queries to the travel information agent and the accommodation booking agent, coordinating them as needed to answer complex requests",
+    "captionVi": "Hình 12.3 Trợ lý du lịch đa agent dùng supervisor: supervisor chuyển truy vấn người dùng cho agent thông tin du lịch và agent đặt chỗ ở, phối hợp chúng khi cần để trả lời các yêu cầu phức tạp",
+    "sha256En": "a70b5c0c51e7abe61eefcf4fe3f6c4d320d45fde105e9f94f66528ace6ca5240",
+    "sha256Vi": "a70b5c0c51e7abe61eefcf4fe3f6c4d320d45fde105e9f94f66528ace6ca5240"
+  },
+  {
+    "id": "fig-12-4",
+    "chapter": "ch12",
+    "pageUrl": "/ch12/supervisor",
+    "figCodes": [
+      "12.4"
+    ],
+    "srcEn": "/figs/ch12/fig-12-4.jpg",
+    "srcVi": "/figs-vi/ch12/fig-12-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 12.4 LangSmith execution trace of a combined travel information and booking question",
+    "captionVi": "Hình 12.4 Trace thực thi LangSmith của một câu hỏi kết hợp thông tin du lịch và đặt phòng",
+    "sha256En": "a51f5bd9d70abe4cb7bb124113018a54cfd0b6a5989da9eed80e5e53cae7535a",
+    "sha256Vi": "a51f5bd9d70abe4cb7bb124113018a54cfd0b6a5989da9eed80e5e53cae7535a"
+  },
+  {
+    "id": "fig-13-1",
+    "chapter": "ch13",
+    "pageUrl": "/ch13/xay-dung-mcp-server",
+    "figCodes": [
+      "13.1"
+    ],
+    "srcEn": "/figs/ch13/fig-13-1.jpg",
+    "srcVi": "/figs-vi/ch13/fig-13-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 13.1 MCP host process connecting to multiple local and remote MCP servers via MCP clients, each exposing tools backed by various resources. This architecture enables agents to flexibly access both local documents and online services through standardized tool interfaces",
+    "captionVi": "Hình 13.1 Tiến trình MCP host nối tới nhiều MCP server cục bộ và từ xa qua MCP client, mỗi server phơi các tool dựa trên nhiều tài nguyên khác nhau. Kiến trúc này cho phép agent linh hoạt truy cập cả tài liệu cục bộ lẫn dịch vụ trực tuyến qua các giao diện tool chuẩn",
+    "sha256En": "48678cf35fddd7146ff2eedb0fd7fdefb1c0c2baa19121de27093448568342e0",
+    "sha256Vi": "48678cf35fddd7146ff2eedb0fd7fdefb1c0c2baa19121de27093448568342e0"
+  },
+  {
+    "id": "fig-14-1",
+    "chapter": "ch14",
+    "pageUrl": "/ch14/bo-nho",
+    "figCodes": [
+      "14.1"
+    ],
+    "srcEn": "/figs/ch14/fig-14-1.jpg",
+    "srcVi": "/figs-vi/ch14/fig-14-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 14.1 Sequence diagram of the travel assistant with checkpoints saved after each node execution, allowing state restoration across turns using a shared thread_id.",
+    "captionVi": "Hình 14.1 Biểu đồ tuần tự của trợ lý du lịch với checkpoint lưu sau mỗi lần chạy node, cho phép khôi phục state qua các lượt bằng một thread_id chung.",
+    "sha256En": "5b1829cbd066afa379d7a28f69f17905eaa67cdbab8d26d3159b1ebf07fa91a6",
+    "sha256Vi": "5b1829cbd066afa379d7a28f69f17905eaa67cdbab8d26d3159b1ebf07fa91a6"
+  },
+  {
+    "id": "fig-14-2",
+    "chapter": "ch14",
+    "pageUrl": "/ch14/guardrails",
+    "figCodes": [
+      "14.2"
+    ],
+    "srcEn": "/figs/ch14/fig-14-2.jpg",
+    "srcVi": "/figs-vi/ch14/fig-14-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 14.2 Updated travel assistant workflow: A guardrail checks if the user's question is in scope. Irrelevant queries are routed to guardrail_refusal, which sends them directly to END, bypassing all other agents.",
+    "captionVi": "Hình 14.2 Workflow trợ lý du lịch cập nhật: một guardrail kiểm tra câu hỏi người dùng có trong phạm vi không. Các truy vấn không liên quan được chuyển cho guardrail_refusal để đưa thẳng tới END, bỏ qua mọi agent khác.",
+    "sha256En": "3242bf5594957210e36deefe50e0ab8c19bdecdc68b398fbbfc9e98b3a446b7e",
+    "sha256Vi": "3242bf5594957210e36deefe50e0ab8c19bdecdc68b398fbbfc9e98b3a446b7e"
+  },
+  {
+    "id": "fig-14-3",
+    "chapter": "ch14",
+    "pageUrl": "/ch14/guardrails",
+    "figCodes": [
+      "14.3"
+    ],
+    "srcEn": "/figs/ch14/fig-14-3.jpg",
+    "srcVi": "/figs-vi/ch14/fig-14-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 14.3 Flowchart of updated router logic with guardrail check: queries first pass a relevance filter, and irrelevant ones are sent with a refusal message directly to the guardrail_refusal node.",
+    "captionVi": "Hình 14.3 Lưu đồ logic router cập nhật với kiểm tra guardrail: các truy vấn trước tiên qua một bộ lọc liên quan, và các truy vấn không liên quan được gửi kèm message từ chối thẳng tới node guardrail_refusal.",
+    "sha256En": "6604d283aac5705b952b75adc8659cadc3a029f89534960d5d0838596c36d5dd",
+    "sha256Vi": "6604d283aac5705b952b75adc8659cadc3a029f89534960d5d0838596c36d5dd"
+  },
+  {
+    "id": "fig-B-1",
+    "chapter": "ch16",
+    "pageUrl": "/ch16/cai-dat-jupyter",
+    "figCodes": [
+      "B.1"
+    ],
+    "srcEn": "/figs/ch16/fig-B-1.jpg",
+    "srcVi": "/figs-vi/ch16/fig-B-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. B.1 Creating a new Jupyter notebook: create the notebook with the menu File > New > Notebook and then rename the file to langchain_examples.ipynb",
+    "captionVi": "Hình B.1 Tạo một Jupyter notebook mới: tạo notebook bằng menu File > New > Notebook rồi đổi tên file thành langchain_examples.ipynb",
+    "sha256En": "6d898e0e6e67ee92df7fb84c0da02a35cf346def8f27b4be4284162f89406034",
+    "sha256Vi": "6d898e0e6e67ee92df7fb84c0da02a35cf346def8f27b4be4284162f89406034"
+  },
+  {
+    "id": "fig-C-1",
+    "chapter": "ch17",
+    "pageUrl": "/ch17/chon-mo-hinh",
+    "figCodes": [
+      "C.1"
+    ],
+    "srcEn": "/figs/ch17/fig-C-1.jpg",
+    "srcVi": "/figs-vi/ch17/fig-C-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. C.1 Flowchart for selecting an LLM for a Python coding assistant designed to generate code for trading strategies. The process begins with choosing between a general-purpose and a specialized model, with a preference for LLMs tailored for code generation, particularly in Python. The next step focuses on selecting open-source models to comply with strict IT policies requiring all proprietary code to remain confidential. The final decision balances speed and accuracy, leading to the selection of Qwen2.5 Coder 32b based on its strong performance, including a high Python HumanEval score for accurate Python code generation.",
+    "captionVi": "Hình C.1 Lưu đồ chọn một LLM cho trợ lý code Python thiết kế để sinh code cho chiến lược giao dịch. Quy trình bắt đầu bằng chọn giữa mô hình đa dụng và mô hình chuyên, ưu tiên các LLM chuyên cho sinh code, nhất là Python. Bước tiếp tập trung chọn mô hình mã nguồn mở để tuân thủ chính sách IT nghiêm đòi mọi code độc quyền phải bảo mật. Quyết định cuối cân bằng tốc độ và chính xác, dẫn tới chọn Qwen2.5 Coder 32b nhờ hiệu năng mạnh, gồm điểm Python HumanEval cao cho sinh code Python chính xác.",
+    "sha256En": "c4f2b92c2afb77aafabfd557bbcf0a730635ca65d122ef77caaa7904f07c7f53",
+    "sha256Vi": "c4f2b92c2afb77aafabfd557bbcf0a730635ca65d122ef77caaa7904f07c7f53"
+  },
+  {
+    "id": "fig-E-1",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-1",
+    "figCodes": [
+      "E.1"
+    ],
+    "srcEn": "/figs/ch19/fig-E-1.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-1.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.1 Lineage and functionality of local inference engines",
+    "captionVi": "Hình E.1 Dòng dõi và chức năng của các engine suy luận cục bộ",
+    "sha256En": "be189e1a64e71d28e2e749f32715ac37448eb4023e004e5fa782490c6ea55225",
+    "sha256Vi": "be189e1a64e71d28e2e749f32715ac37448eb4023e004e5fa782490c6ea55225"
+  },
+  {
+    "id": "fig-E-2",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-1",
+    "figCodes": [
+      "E.2"
+    ],
+    "srcEn": "/figs/ch19/fig-E-2.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-2.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. 11.2 Screenshot of ollama terminal while installing the Mistral LLM",
+    "captionVi": "Hình 11.2 Ảnh chụp terminal ollama khi đang cài LLM Mistral",
+    "sha256En": "25815005103c8497da642c9d105747bfdb353ad5b2f24b82a2055e87a5453d1a",
+    "sha256Vi": "25815005103c8497da642c9d105747bfdb353ad5b2f24b82a2055e87a5453d1a"
+  },
+  {
+    "id": "fig-E-3",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-2",
+    "figCodes": [
+      "E.3"
+    ],
+    "srcEn": "/figs/ch19/fig-E-3.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-3.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.3 llamafile chat web UI pointing to the local web server communicating with the local open-source LLM",
+    "captionVi": "Hình E.3 Giao diện chat web llamafile trỏ tới web server cục bộ đang giao tiếp với LLM mở cục bộ",
+    "sha256En": "48ae444a42b521bd8f4fc6bd0cd7877e37687ad67caa387f57d4ee1e03192e12",
+    "sha256Vi": "48ae444a42b521bd8f4fc6bd0cd7877e37687ad67caa387f57d4ee1e03192e12"
+  },
+  {
+    "id": "fig-E-4",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-2",
+    "figCodes": [
+      "E.4"
+    ],
+    "srcEn": "/figs/ch19/fig-E-4.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-4.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.4 GGUF Search Screen: 1) search for a model using the search box (in our case, Mistral), 2) select a model variant from the left panel, and download a specific quantized version from the right panel by clicking the \"Download\" button (not shown in the screenshot). After downloading a model, you can either chat directly through the chat screen or activate the backend server for programmatic interaction.",
+    "captionVi": "Hình E.4 Màn hình tìm GGUF: 1) tìm một mô hình bằng ô tìm kiếm (trong trường hợp ta là Mistral), 2) chọn một biến thể mô hình từ panel trái, và tải một bản lượng tử cụ thể từ panel phải bằng cách bấm nút \"Download\" (không hiện trong ảnh chụp). Sau khi tải một mô hình, bạn có thể chat thẳng qua màn hình chat hay bật server backend để tương tác bằng code.",
+    "sha256En": "2c20a2d9c954b8c3215e7a6fb15fabd044ce94ca00638e0fbb0b5d4da7e11448",
+    "sha256Vi": "2c20a2d9c954b8c3215e7a6fb15fabd044ce94ca00638e0fbb0b5d4da7e11448"
+  },
+  {
+    "id": "fig-E-5",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-2",
+    "figCodes": [
+      "E.5"
+    ],
+    "srcEn": "/figs/ch19/fig-E-5.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-5.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.5 Chat Screen: Select the chat menu on the left, choose the model from the dropdown at the top, and type a prompt in the text box at the bottom.",
+    "captionVi": "Hình E.5 Màn hình chat: chọn menu chat ở bên trái, chọn mô hình từ dropdown ở trên, và gõ một prompt vào ô text ở dưới.",
+    "sha256En": "2fb68726ac2676aa5cefaa3c37405f784ea2d17a6675920274da60f6e993ed59",
+    "sha256Vi": "2fb68726ac2676aa5cefaa3c37405f784ea2d17a6675920274da60f6e993ed59"
+  },
+  {
+    "id": "fig-E-6",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-2",
+    "figCodes": [
+      "E.6"
+    ],
+    "srcEn": "/figs/ch19/fig-E-6.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-6.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.6 Prompt Response: The time to receive an answer depends on the model, its quantization, and your computer's hardware.",
+    "captionVi": "Hình E.6 Câu trả lời prompt: thời gian nhận đáp án tùy thuộc mô hình, lượng tử hóa của nó và phần cứng máy bạn.",
+    "sha256En": "05b0cb44ed723a220e1a5b328a9bbe4078fe035d046771502649fe6e03e8ed4c",
+    "sha256Vi": "05b0cb44ed723a220e1a5b328a9bbe4078fe035d046771502649fe6e03e8ed4c"
+  },
+  {
+    "id": "fig-E-7",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-2",
+    "figCodes": [
+      "E.7"
+    ],
+    "srcEn": "/figs/ch19/fig-E-7.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-7.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.7 Activating the Local HTTP Server: click the Server menu on the left, enter (or accept) the port number and click the Start Server button.",
+    "captionVi": "Hình E.7 Bật HTTP server cục bộ: bấm menu Server ở bên trái, nhập (hay chấp nhận) số cổng và bấm nút Start Server.",
+    "sha256En": "cb7c9dc0e28f6712a494d8fe694827856e9278953a4c33c8cabf5deecb04ef04",
+    "sha256Vi": "cb7c9dc0e28f6712a494d8fe694827856e9278953a4c33c8cabf5deecb04ef04"
+  },
+  {
+    "id": "fig-E-8",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-2",
+    "figCodes": [
+      "E.8"
+    ],
+    "srcEn": "/figs/ch19/fig-E-8.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-8.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.1 LocalAI Architecture: LocalAI routes OpenAI-like REST API calls to inference engines like llama.cpp, vLLM, or other custom backends.",
+    "captionVi": "Hình E.1 Kiến trúc LocalAI: LocalAI chuyển các gọi REST API kiểu OpenAI tới các engine suy luận như llama.cpp, vLLM hay các backend tùy chỉnh khác.",
+    "sha256En": "244c78cb1b9e87604d31ecbbca1b9cc85a1cb1ffb8da47eff0a2c2046def948e",
+    "sha256Vi": "244c78cb1b9e87604d31ecbbca1b9cc85a1cb1ffb8da47eff0a2c2046def948e"
+  },
+  {
+    "id": "fig-E-9",
+    "chapter": "ch19",
+    "pageUrl": "/ch19/engine-suy-luan-2",
+    "figCodes": [
+      "E.9"
+    ],
+    "srcEn": "/figs/ch19/fig-E-9.jpg",
+    "srcVi": "/figs-vi/ch19/fig-E-9.jpg",
+    "viStatus": "pending",
+    "captionEn": "Fig. E.2 GPT4All desktop application home screen",
+    "captionVi": "Hình E.2 Màn hình chính ứng dụng desktop GPT4All",
+    "sha256En": "a2d05e9d0ac089b1773476a9aeede473d0b4d4d78554602cf159926856189c60",
+    "sha256Vi": "a2d05e9d0ac089b1773476a9aeede473d0b4d4d78554602cf159926856189c60"
+  }
+]
